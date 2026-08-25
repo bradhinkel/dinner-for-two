@@ -1,0 +1,734 @@
+{
+  "restaurant": "Sushi Zen",
+  "neighborhood": "Greenwood",
+  "cuisine": "Japanese / Sushi",
+  "venue_format": "full-menu",
+  "menu_completeness": "full",
+  "source_url": "https://irp.cdn-website.com/3cc86233/files/uploaded/2026+Dining+Menu+FINAL+Sushizen+7-13-26.pdf",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "static",
+  "extraction_method": "html (rendered)",
+  "notes": "Full lunch and dinner menu captured from Sushi Zen in Arlington, VA (address/branding differ from Greenwood, Seattle — possible chain or mis-matched location). Some column bleed between lunch/dinner sections; prices reconstructed by context. No alcohol/beverage list present beyond non-alcoholic drinks.",
+  "dishes": [
+    {
+      "course_type": "entree",
+      "name": "Unaju",
+      "description": "Broiled fresh water eel with sauce over bowl of rice",
+      "price_cents": 2700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Katsu",
+      "description": "Breaded chicken fried to a crisp texture served with raw cabbage, tomato & cucumber, tonkatsu sauce and rice",
+      "price_cents": 2250,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Katsu-Don",
+      "description": "Deep fried breaded chicken with onion, oshinko radish, special sauce and egg, served over rice",
+      "price_cents": 2395,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Udon (Dinner)",
+      "description": "Hot thick noodle soup with fish cake, seaweed & scallions. Served with GF garden salad. Add shrimp and vegetable tempura +$9.50; add shrimp only tempura (5 pc) +$10.50",
+      "price_cents": 1550,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Moriwase (Dinner)",
+      "description": "9 pc. assorted nigiri sushi with 6 pc. California roll",
+      "price_cents": 3100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chirashi (Dinner)",
+      "description": "Variety of fresh raw fish, tobiko, and vegetables served over sushi rice. Substitute ikura +$3.95; organic brown rice +$3.95",
+      "price_cents": 3600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Sashimi (Dinner)",
+      "description": "Assortment of fresh raw fish with white rice",
+      "price_cents": 4100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Sushi & Sashimi Combo (Dinner)",
+      "description": "6 pc. sushi & California roll with assorted sashimi",
+      "price_cents": 4600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Teriyaki (Dinner)",
+      "description": "Pan fried chicken with house-made GF teriyaki & shiitake mushroom sauce with rice & mixed vegetables",
+      "price_cents": 2295,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Shrimp Teriyaki (Dinner)",
+      "description": "Pan fried shrimp with house-made GF teriyaki & shiitake mushroom sauce with rice & mixed vegetables",
+      "price_cents": 2495,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Salmon Teriyaki (Dinner)",
+      "description": "Pan fried salmon with house-made GF teriyaki & shiitake mushroom sauce with rice & mixed vegetables",
+      "price_cents": 2795,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Ribeye Angus Beef Teriyaki (Dinner)",
+      "description": "Pan fried ribeye Angus beef with house-made GF teriyaki & shiitake mushroom sauce with rice & mixed vegetables",
+      "price_cents": 3095,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Shrimp Only Tempura (Dinner)",
+      "description": "12 pc shrimp lightly coated in tempura batter & deep fried. Served with rice",
+      "price_cents": 2550,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Shrimp & Vegetable Tempura (Dinner)",
+      "description": "Shrimp and vegetables lightly coated in tempura batter & deep fried. Served with rice",
+      "price_cents": 2350,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Vegetable Assortment Tempura (Dinner)",
+      "description": "Assorted vegetables lightly coated in tempura batter & deep fried. Served with rice",
+      "price_cents": 2150,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Kids Sushi Roll(s)",
+      "description": "Choice of roll: California (no roe), Crabstick, Cucumber, Avocado, or Cucumber & Avocado. 1 roll $10.50, 2 rolls $15.50. Organic brown rice substitute +$1.25/roll. For age 11 and under; includes miso soup",
+      "price_cents": 1050,
+      "price_note": "1 roll $10.50; 2 rolls $15.50",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Kids Yakitori",
+      "description": "Two chicken & scallion yakitori skewers with GF teriyaki sauce. For age 11 and under; includes miso soup",
+      "price_cents": 1250,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Kids Gyoza",
+      "description": "Six piece fried chicken dumplings. For age 11 and under; includes miso soup",
+      "price_cents": 1150,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Kids Shrimp Shumai",
+      "description": "Six piece steamed shrimp dumplings. For age 11 and under; includes miso soup",
+      "price_cents": 1150,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Kids Chicken Teriyaki",
+      "description": "Pan fried chicken with GF teriyaki & shiitake mushroom sauce. Served with rice & mixed vegetables. For age 11 and under; includes miso soup",
+      "price_cents": 1650,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Sushi-Zen Salad",
+      "description": "Fresh garden lettuce, spring mix, tomatoes, cucumbers, onions, asparagus, avocado and organic tofu with Sushi-Zen GF signature house dressing",
+      "price_cents": 1650,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Aki Salad",
+      "description": "Mixed greens, microgreens, organic carrots, tomatoes, cucumbers & organic spiced pumpkin seeds with a shallot vinaigrette",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Garden Tossed Salad",
+      "description": "Fresh garden lettuce, assorted greens, tomatoes, cucumbers, shredded purple cabbage and carrots with Sushi-Zen GF signature house dressing",
+      "price_cents": 550,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Maki Roll Combo",
+      "description": "Three rolls (6 pc each) — California, Tuna & Salmon",
+      "price_cents": 2275,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Spicy Roll Combo",
+      "description": "Three rolls (6 pc each) — Spicy California, Spicy Tuna & Spicy Salmon",
+      "price_cents": 2375,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Vegetarian Roll Combo",
+      "description": "Three rolls (6 pc each) — Sweet Potato, Cucumber & Avocado",
+      "price_cents": 1725,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Moriwase (Lunch)",
+      "description": "7 pc. assorted nigiri sushi & 6 pc. California roll",
+      "price_cents": 2395,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chirashi (Lunch)",
+      "description": "Variety of fresh raw fish, tobiko, and vegetables served over sushi rice. Substitute ikura +$3.95; organic brown rice +$3.95",
+      "price_cents": 2575,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Sashimi (Lunch)",
+      "description": "Assortment of fresh raw fish with white rice",
+      "price_cents": 2695,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Sushi Special Combo (Lunch)",
+      "description": "3 pc. each of nigiri sushi, sashimi, and 6 pc. California roll with vegetables",
+      "price_cents": 2295,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Sashimi Bento Box Combo A (Lunch)",
+      "description": "6 pc. sashimi with vegetables, rice, and choice of: (a) shrimp and vegetable tempura, (b) chicken teriyaki GF, (c) salmon teriyaki GF +$3.95, or (d) shrimp only tempura +$2.95",
+      "price_cents": 2350,
+      "price_note": "Base price; some protein choices add $2.95–$3.95",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Sushi Bento Box Combo B (Lunch)",
+      "description": "3 pc. nigiri sushi and 6 pc. California roll with rice, vegetables, and choice of: (a) shrimp and vegetable tempura, (b) chicken teriyaki GF, (c) salmon teriyaki GF +$3.95, or (d) shrimp only tempura +$2.95",
+      "price_cents": 2095,
+      "price_note": "Base price; some protein choices add $2.95–$3.95",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Special Bento Box Combo C (Lunch)",
+      "description": "Shrimp and vegetable tempura with rice, vegetables, and choice of: (a) chicken teriyaki GF, (b) salmon teriyaki GF +$3.95, or (c) shrimp only tempura +$2.95",
+      "price_cents": 2075,
+      "price_note": "Base price; some protein choices add $2.95–$3.95",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Teriyaki (Lunch)",
+      "description": "Pan fried chicken with house-made GF teriyaki & shiitake mushroom sauce with rice and mixed vegetables",
+      "price_cents": 1595,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Shrimp Teriyaki (Lunch)",
+      "description": "Pan fried shrimp with house-made GF teriyaki & shiitake mushroom sauce with rice and mixed vegetables",
+      "price_cents": 1695,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Salmon Teriyaki (Lunch)",
+      "description": "Pan fried salmon with house-made GF teriyaki & shiitake mushroom sauce with rice and mixed vegetables",
+      "price_cents": 1895,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Shrimp Only Tempura (Lunch)",
+      "description": "9 pc shrimp lightly coated in tempura batter & deep fried. Served with rice",
+      "price_cents": 1750,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Shrimp & Vegetable Tempura (Lunch)",
+      "description": "Shrimp and vegetables lightly coated in tempura batter & deep fried. Served with rice",
+      "price_cents": 1650,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Vegetable Assortment Tempura (Lunch)",
+      "description": "Assorted vegetables lightly coated in tempura batter & deep fried. Served with rice",
+      "price_cents": 1450,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Udon (Lunch)",
+      "description": "Hot thick noodle soup with fish cake, seaweed & scallions. Served with GF garden salad. Add shrimp and vegetable tempura +$8.95; add shrimp only tempura (5 pc) +$9.95",
+      "price_cents": 1350,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Salmon Sashimi (Lunch à la carte)",
+      "description": "6 pc salmon sashimi",
+      "price_cents": 1895,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Assorted Raw Fish Sashimi (Lunch à la carte)",
+      "description": "Assorted raw fish",
+      "price_cents": 1995,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Edamame",
+      "description": "Boiled soybeans with a dash of kosher salt",
+      "price_cents": 750,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Shrimp Tempura (à la carte)",
+      "description": "Shrimp only tempura, 6 pc",
+      "price_cents": 1450,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Seaweed Salad",
+      "description": "Seaweed in marinated dressing",
+      "price_cents": 750,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Shrimp & Vegetable Tempura (à la carte)",
+      "description": "Shrimp and vegetable tempura",
+      "price_cents": 1350,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Yakitori",
+      "description": "2 pc skewers of chicken cubes & scallions with GF teriyaki sauce",
+      "price_cents": 995,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Vegetable Tempura (à la carte)",
+      "description": "Assorted vegetable tempura",
+      "price_cents": 1195,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Gyoza",
+      "description": "6 pc fried chicken dumplings",
+      "price_cents": 895,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Age-Tofu",
+      "description": "Deep fried organic tofu served with special sauce, bonito fish flakes, ginger & scallions",
+      "price_cents": 950,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Shrimp Shumai",
+      "description": "6 pc steamed shrimp dumplings",
+      "price_cents": 850,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Panko Fried Oysters",
+      "description": "6 pc panko fried oysters with pickled veggie & citrus tartar sauce",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Takoyaki",
+      "description": "5 pc savory deep fried octopus pancake balls topped with Asian BBQ sauce, spicy mayo, nori, tempura bits & bonito fish flakes",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Miso Soup",
+      "description": "GF miso soup with organic tofu, non-GMO miso, seaweed & scallions",
+      "price_cents": 395,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Premium White Rice",
+      "description": "Steamed premium white rice",
+      "price_cents": 325,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Sushi Rice",
+      "description": "Seasoned sushi rice",
+      "price_cents": 375,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Organic Brown Rice",
+      "description": "Steamed organic brown rice",
+      "price_cents": 450,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Mochi Ice Cream",
+      "description": "2 pc mochi ice cream — Strawberry or Green Tea — served with strawberry sauce & whipped cream",
+      "price_cents": 575,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "na",
+      "name": "Ramune Sparkling Drink",
+      "style": "Japanese sparkling soda",
+      "glass_cents": 450,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Canned Soda",
+      "style": "Carbonated soft drink",
+      "glass_cents": 350,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    }
+  ]
+}

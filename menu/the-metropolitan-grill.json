@@ -1,0 +1,81 @@
+{
+  "restaurant": "The Metropolitan Grill",
+  "neighborhood": "Downtown",
+  "cuisine": "Steakhouse",
+  "venue_format": "full-menu",
+  "menu_completeness": "partial",
+  "source_url": "https://www.themetropolitangrill.com/",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "unknown",
+  "extraction_method": "image (vision OCR)",
+  "notes": "Images show food photography and a partially visible lunch menu. Only fragmentary text is legible from the menu card in the second image — enough to identify section headers and a few dish names but not complete descriptions or prices. No usable price data is visible. Long bottle list skipped as not present.",
+  "dishes": [
+    {
+      "course_type": "salad",
+      "name": "Caesar Salad",
+      "description": "Partially visible; classic Caesar preparation inferred from label only.",
+      "price_cents": null,
+      "price_note": "Price not legible in image",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "House Salad",
+      "description": "Partially visible; details not legible.",
+      "price_cents": null,
+      "price_note": "Price not legible in image",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Entree Salad — Steak Salad (visually depicted)",
+      "description": "Grilled steak sliced over romaine, cherry tomatoes, radish, blue cheese crumbles, crispy onion strings; visible in food photo alongside menu card. Listed under Entree Salads section on menu.",
+      "price_cents": null,
+      "price_note": "Price not legible in image",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Grilled Ribeye (visually depicted)",
+      "description": "Large grilled ribeye steak served on a wooden board on a silver platter, crosshatch grill marks, accompanied by a glass of red wine. Exact cut/weight not confirmed from text.",
+      "price_cents": null,
+      "price_note": "Price not legible; market/menu pricing typical for Metropolitan Grill steaks",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "wine",
+      "name": "Red Wine (unidentified)",
+      "style": "Red — variety not legible",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Dirty Martini (visually depicted)",
+      "style": "Classic martini with green olives on pick",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    }
+  ]
+}

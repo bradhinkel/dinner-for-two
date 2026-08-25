@@ -71,13 +71,15 @@ async function withRetry<T>(fn: () => Promise<T>): Promise<T> {
 }
 
 /** messages.create() behind the concurrency gate + transient-retry. Use this for
- *  every non-streaming call (parse, compose retry, enrich, extract). */
+ *  every one-shot call (parse, compose retry, enrich, extract). Runs as a stream
+ *  under the hood and accumulates the final message: the SDK refuses non-streaming
+ *  requests whose max_tokens implies a >10-min worst case (extract at 24000). */
 export async function guardedCreate(
   params: Anthropic.MessageCreateParamsNonStreaming
 ): Promise<Anthropic.Message> {
   await acquire();
   try {
-    return await withRetry(() => anthropic().messages.create(params));
+    return await withRetry(() => anthropic().messages.stream(params).finalMessage());
   } finally {
     release();
   }

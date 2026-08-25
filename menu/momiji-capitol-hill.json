@@ -1,0 +1,1861 @@
+{
+  "restaurant": "Momiji Capitol Hill",
+  "neighborhood": "Capitol Hill",
+  "cuisine": "Japanese / Sushi",
+  "venue_format": "share-plate",
+  "menu_completeness": "full",
+  "source_url": "https://www.momijiseattle.com/_files/ugd/3cc5e9_4ed1877751ea4db8b32af55a2750881b.pdf",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Full menu captured including raw bar, appetizers, grilled/fried/pan-fried items, noodles, salads, soups, sushi (nigiri, sashimi, specialty rolls, standard rolls, vegetarian). Sashimi pricing extracted from parallel column layout (3pc / 6pc per fish type). No beverage list present in source text. Omakase chef's choice offered at multiple price tiers.",
+  "dishes": [
+    {
+      "course_type": "plate",
+      "name": "Poke",
+      "description": "Diced tuna or salmon tossed w/ onions & cucumber on a bed of wakame w/ 7-spice sesame soy",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Jalapeño Hamachi",
+      "description": "Yellowtail sashimi, jalapeño, cilantro, tosaka & garlic paste w/ yuzu citrus ponzu",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Usuzukuri",
+      "description": "Choice of thinly sliced salmon or yellowtail in yuzu citrus ponzu w/ micro greens, jalapeño & tobiko",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Rainbow Tartare",
+      "description": "Finely chopped tuna, yellowtail & salmon w/ shrimp, avocado, tobiko & scallions over sushi rice w/ wasabi aioli & spicy ponzu",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Momiji Ceviche",
+      "description": "Choice of thinly sliced amberjack or sockeye salmon sashimi w/ pico de gallo in yuzu citrus ponzu",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "King Crab Ceviche",
+      "description": "King crab, snow crab & avocado topped w/ pico de gallo, tobiko, wasabi aioli & yuzu citrus ponzu",
+      "price_cents": 2700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "7-Spice Tuna Tataki",
+      "description": "Shichimi dusted tuna, lightly seared w/ micro-greens, tobiko, wasabi aioli & garlic ponzu",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Crispy Rice — Uni",
+      "description": "Crispy rice w/ salmon roe, wasabi aioli & aonori topped w/ uni",
+      "price_cents": 2000,
+      "price_note": "3pc $20 / 4pc $25",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Crispy Rice — Scallop",
+      "description": "Crispy rice w/ salmon roe, wasabi aioli & aonori topped w/ scallop, soy glaze, spicy aioli, tobiko & scallions",
+      "price_cents": 1800,
+      "price_note": "3pc $18 / 4pc $22",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Crispy Rice — Spicy Tuna",
+      "description": "Crispy rice w/ salmon roe, wasabi aioli & aonori topped w/ spicy tuna, soy glaze, spicy aioli, tobiko & scallions",
+      "price_cents": 1400,
+      "price_note": "3pc $14 / 4pc $18",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Kurobuta no Kakuni",
+      "description": "Braised pork shoulder, fried shishito & karashi in a ginger-soy marinade",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Seasonal Mushroom Sauté",
+      "description": "Shiitake, maitake, shimeji & oyster mushrooms w/ asparagus sautéed batayaki style w/ sesame seeds",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Octopus Carpaccio",
+      "description": "Thinly sliced octopus sashimi, mustard soy & capers in a mignonette w/ wasabi aioli & 7-spice granita",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Momiji Sashimi",
+      "description": "Two piece each of tuna, salmon, yellowtail & albacore sashimi",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Ankimo",
+      "description": "Monkfish liver, scallions, tobiko, wasabi aioli & ponzu",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Ikura Somen",
+      "description": "House-marinated ikura, sockeye salmon sashimi & thin noodles in dashi broth",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Tako Wasabi",
+      "description": "Seasoned raw baby octopus in a wasabi marinade w/ scallions & grated ginger",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Oyster Shooter",
+      "description": "Pacific oyster in 7-spice granita w/ tobiko, pico de gallo & scallions",
+      "price_cents": 500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Sunomono",
+      "description": "Cucumber, wakame & onions w/ sanbaizu; choice of octopus, surf clam, snow crab or shrimp (+$4)",
+      "price_cents": 900,
+      "price_note": "Base $9; add protein +$4",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Chawan Mushi",
+      "description": "Steamed egg custard, scallop, shrimp, kamaboko & scallions",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Asari Sakamushi",
+      "description": "Sake-steamed manila clams w/ sake, ginger & butter",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Yasai Tem Zaru",
+      "description": "Chilled green tea soba noodles w/ vegetable tempura",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Flat Iron Steak",
+      "description": "6oz grass fed beef, green onions & diced jalapeño w/ garlic ponzu",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Garlic Short Ribs",
+      "description": "Garlic-soy marinated beef short ribs grilled w/ a side of taro chips",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Special Kama",
+      "description": "Choice of grilled kanpachi, hamachi, sake, sockeye salmon or king salmon collar w/ garlic ponzu, dressed wild greens & ponzu; sub wild greens w/ shishito peppers +$2",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Crispy Calamari",
+      "description": "Fried squid w/ a spinach, lime & green curry aioli & tossed wild greens in sweet aioli",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Ebi & Vegetable Tempura",
+      "description": "Lightly battered & flash-fried shrimp & assorted vegetables w/ house tempura sauce",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Maitake no Tempura",
+      "description": "Maitake mushrooms battered & fried w/ green tea sea salt",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Soft Shell Crab",
+      "description": "Fried blue crab served w/ wild greens & ponzu",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Panko Fried Oysters",
+      "description": "Fried Japanese oysters w/ katsu sauce",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "7-Spice Grilled King Crab",
+      "description": "Shichimi dusted grilled Alaskan king crab w/ wild greens & ponzu",
+      "price_cents": 2800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Enoki Yaki",
+      "description": "Grilled enoki mushrooms on a bed of kaiso & wakame seaweed w/ garlic ponzu",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Shishito Yaki",
+      "description": "Japanese peppers w/ sea salt & lemon",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Portabella Yaki",
+      "description": "House-marinated grilled portabella mushroom & sesame seeds",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Spicy Ginger Chicken",
+      "description": "Sautéed chicken, spinach & onions w/ spicy ginger sauce",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Chicken Karaage",
+      "description": "Chicken marinated in sesame-mirin-tamari, lightly battered & fried",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Agedashi Tofu",
+      "description": "Fried tofu in dashi broth topped w/ daikon, ginger, nori, scallions & bonito flakes",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Spicy Tomato Tofu",
+      "description": "Fried tofu, tomato & okra w/ sweet & spicy sauce",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Spicy Ginger Tofu",
+      "description": "Fried tofu w/ bell pepper, spinach & onions in ginger-chili-soy",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Black Cod Kasuzuke",
+      "description": "Marinated in sake kasu w/ sesame seeds & saikyo miso glaze",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Halibut Cheeks",
+      "description": "Marinated in sea salt & honey, served over diced pear and portabella mushroom, topped w/ fried yamagobo",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Yakisoba",
+      "description": "Choice of chicken, seafood, tofu or veggie, stir fried w/ wheat-egg noodles and vegetables",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Yakiudon",
+      "description": "Choice of chicken, seafood, tofu or veggie, stir fried w/ buckwheat noodles & vegetables",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Nabeyaki Udon",
+      "description": "Buckwheat noodle soup w/ king crab, shrimp, scallop, clam, shrimp tempura, chicken, kamaboko & vegetables",
+      "price_cents": 2600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tempura Udon",
+      "description": "Buckwheat noodle soup w/ tempura shrimp & vegetables, kamaboko",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Beet & Arugula Salad",
+      "description": "Poached beets, arugula & shiso w/ lemon vinaigrette",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "House Spring Mix",
+      "description": "Mixed greens, cherry tomatoes & cucumber w/ spicy garlic ponzu",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Tofu Salad",
+      "description": "Tofu, micro greens, tosaka seaweed & umeboshi w/ mustard soy, yuzu ponzu & wasabi aioli",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Asparagus Su Miso",
+      "description": "Blanched asparagus w/ miso vinaigrette",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Anago Kabayaki",
+      "description": "Sea eel broiled & basted w/ sweet soy glaze",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Seafood Gyoza",
+      "description": "House-made pan fried shrimp & scallop dumplings w/ ponzu & chili oil",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Ika Shoga",
+      "description": "Whole squid sauteed w/ bok choy & jalapeños batayaki",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Miso Soup",
+      "description": "Tofu, shiitake, wakame & scallions",
+      "price_cents": 400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Asari Miso",
+      "description": "Manila clams, enoki mushroom, spinach & scallions",
+      "price_cents": 600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Spicy King Crab Soup",
+      "description": "Alaskan king crab & onions simmered in a savory dashi broth, garnished w/ lemon, cilantro & habañero tobiko",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Sashimi Salad",
+      "description": "Salmon, yellowtail, albacore, tuna, topped w/ avocado, onions, cherry tomatoes & spring greens, dressed w/ a spicy miso vinaigrette",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Wakame Salad",
+      "description": "Seaweed medley of wakame, kaiso & nori w/ sanbaizu & chili oil",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Ohitashi Spinach",
+      "description": "Blanched spinach w/ choice of sesame dressing or konbu dashi, garnished with bonito flakes",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Tsukemono",
+      "description": "Pickled takuan, shibazuke & yamagobo",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Nigiri — Maguro (Tuna)",
+      "description": "1 piece nigiri",
+      "price_cents": 500,
+      "price_note": "per piece",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Nigiri — Sake (Salmon)",
+      "description": "1 piece nigiri",
+      "price_cents": 400,
+      "price_note": "per piece",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Nigiri — Hamachi (Yellowtail)",
+      "description": "1 piece nigiri",
+      "price_cents": 400,
+      "price_note": "per piece",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Nigiri — Kani (Snow Crab)",
+      "description": "1 piece nigiri",
+      "price_cents": 600,
+      "price_note": "per piece",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Nigiri — Shiro Maguro (Albacore)",
+      "description": "1 piece nigiri",
+      "price_cents": 400,
+      "price_note": "per piece",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Nigiri — Ebi (Shrimp)",
+      "description": "1 piece nigiri",
+      "price_cents": 400,
+      "price_note": "per piece",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Nigiri — Amaebi (Sweet Shrimp)",
+      "description": "1 piece nigiri",
+      "price_cents": 600,
+      "price_note": "per piece",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Nigiri — Hotate (Scallop)",
+      "description": "1 piece nigiri",
+      "price_cents": 600,
+      "price_note": "per piece",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Nigiri — Tarabagani (King Crab)",
+      "description": "1 piece nigiri",
+      "price_cents": 1000,
+      "price_note": "per piece",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Nigiri — Hokkigai (Surf Clam)",
+      "description": "1 piece nigiri",
+      "price_cents": 600,
+      "price_note": "per piece",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Nigiri — Tako (Octopus)",
+      "description": "1 piece nigiri",
+      "price_cents": 400,
+      "price_note": "per piece",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Nigiri — Ika (Squid)",
+      "description": "1 piece nigiri",
+      "price_cents": 400,
+      "price_note": "per piece",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Nigiri — Tobiko (Flying Fish Roe)",
+      "description": "1 piece nigiri",
+      "price_cents": 400,
+      "price_note": "per piece",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Nigiri — Ikura (Salmon Roe)",
+      "description": "1 piece nigiri",
+      "price_cents": 500,
+      "price_note": "per piece",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Nigiri — Tamago (Egg Omelet)",
+      "description": "1 piece nigiri",
+      "price_cents": 300,
+      "price_note": "per piece",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Nigiri — Saba (Mackerel)",
+      "description": "1 piece nigiri",
+      "price_cents": 400,
+      "price_note": "per piece",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Nigiri — Unagi (Eel)",
+      "description": "1 piece nigiri",
+      "price_cents": 500,
+      "price_note": "per piece",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Nigiri — Uzura (Quail Egg)",
+      "description": "1 piece nigiri",
+      "price_cents": 200,
+      "price_note": "per piece",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Sashimi — Maguro (Tuna)",
+      "description": "Sliced tuna sashimi",
+      "price_cents": 1200,
+      "price_note": "3pc $12 / 6pc $22",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Sashimi — Sake (Salmon)",
+      "description": "Sliced salmon sashimi",
+      "price_cents": 1000,
+      "price_note": "3pc $10 / 6pc $18",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Sashimi — Hamachi (Yellowtail)",
+      "description": "Sliced yellowtail sashimi",
+      "price_cents": 1000,
+      "price_note": "3pc $10 / 6pc $18",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Sashimi — Kani (Snow Crab)",
+      "description": "Sliced snow crab sashimi",
+      "price_cents": 1400,
+      "price_note": "3pc $14 / 6pc $26",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Sashimi — Shiro Maguro (Albacore)",
+      "description": "Sliced albacore sashimi",
+      "price_cents": 1000,
+      "price_note": "3pc $10 / 6pc $18",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Sashimi — Ebi (Shrimp)",
+      "description": "Sliced shrimp sashimi",
+      "price_cents": 1000,
+      "price_note": "3pc $10 / 6pc $18",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Sashimi — Amaebi (Sweet Shrimp)",
+      "description": "Sliced sweet shrimp sashimi",
+      "price_cents": 1400,
+      "price_note": "3pc $14 / 6pc $26",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Sashimi — Hotate (Scallop)",
+      "description": "Sliced scallop sashimi",
+      "price_cents": 1400,
+      "price_note": "3pc $14 / 6pc $26",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Sashimi — Tarabagani (King Crab)",
+      "description": "Sliced king crab sashimi",
+      "price_cents": 2200,
+      "price_note": "3pc $22 / 6pc $42",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Sashimi — Hokkigai (Surf Clam)",
+      "description": "Sliced surf clam sashimi",
+      "price_cents": 1400,
+      "price_note": "3pc $14 / 6pc $26",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Sashimi — Tako (Octopus)",
+      "description": "Sliced octopus sashimi",
+      "price_cents": 1000,
+      "price_note": "3pc $10 / 6pc $18",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Sashimi — Ika (Squid)",
+      "description": "Sliced squid sashimi",
+      "price_cents": 1000,
+      "price_note": "3pc $10 / 6pc $18",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Sashimi — Tobiko (Flying Fish Roe)",
+      "description": "Flying fish roe sashimi",
+      "price_cents": 1000,
+      "price_note": "3pc $10 / 6pc $18",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Sashimi — Ikura (Salmon Roe)",
+      "description": "Salmon roe sashimi",
+      "price_cents": 1200,
+      "price_note": "3pc $12 / 6pc $22",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Sashimi — Saba (Mackerel)",
+      "description": "Sliced mackerel sashimi",
+      "price_cents": 800,
+      "price_note": "3pc $8 / 6pc $14",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Sashimi — Unagi (Eel)",
+      "description": "Sliced eel sashimi",
+      "price_cents": 1000,
+      "price_note": "3pc $10 / 6pc $18",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Omakase — Chef's Choice Sashimi",
+      "description": "Chef's choice sashimi selection at three price tiers",
+      "price_cents": 6500,
+      "price_note": "$65 / $100 / $150",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Omakase — Chef's Choice Sushi",
+      "description": "Chef's choice sushi selection at three price tiers",
+      "price_cents": 6500,
+      "price_note": "$65 / $100 / $150",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chirashi Bowl",
+      "description": "Sashimi assortment over sushi rice & soy glaze w/ miso soup",
+      "price_cents": 3800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Donburi Bowl",
+      "description": "Choice of salmon, tuna, yellowtail or albacore over sushi rice w/ pickled veggies & soy glaze; sockeye or unagi +$4",
+      "price_cents": 2200,
+      "price_note": "Sockeye or unagi +$4",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "12th Ave Roll",
+      "description": "Shrimp tempura, avocado & cucumber topped w/ spicy tuna, tobiko & spicy aioli",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Momiji Roll",
+      "description": "Creamy scallop & cucumber topped w/ tuna, avocado & tobiko",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Casino Royale",
+      "description": "Spicy tuna, avocado, cucumber & cilantro topped w/ yellowtail, lime, jalapeño & shishito peppers",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "007",
+      "description": "Spicy tuna, avocado, cucumber & cilantro topped w/ salmon, lime, jalapeño & shishito peppers; sub salmon w/ ivory or sockeye salmon +$2",
+      "price_cents": 2200,
+      "price_note": "Sub sockeye or ivory salmon +$2",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Ponyo",
+      "description": "Spicy yellowtail mix, cucumber & takuan topped w/ yellowtail, avocado, tobiko & spicy ponzu",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Crunchy Lizard",
+      "description": "Shrimp tempura, avocado & cream cheese, topped w/ eel, sesame seed & soy glaze",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Rockstar (fried)",
+      "description": "Creamy scallop roll topped w/ spicy snow crab mix, tobiko & soy glaze",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Sounder Roll",
+      "description": "Spicy yellowtail, avocado & asparagus topped w/ seared crab & creamy scallop mix, wasabi & yuzu tobiko, wasabi aioli & spicy ponzu",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Pine Street Roll",
+      "description": "Shrimp tempura, avocado, cucumber & cream cheese topped w/ smoked salmon, tobiko, sesame seeds, spicy mayo & soy glaze",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Gladiator",
+      "description": "Shrimp tempura, avocado & spring mix topped w/ seared albacore belly, scallions & spicy ginger ponzu",
+      "price_cents": 2600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Mr. Perfect",
+      "description": "Spicy tuna, cucumber, yamagobo & cilantro topped w/ 7-spice seared albacore, scallions & garlic ponzu",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Poke Roll",
+      "description": "Spicy tuna, avocado & cucumber topped w/ tuna, white onions, cilantro & 7-spice sesame soy",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "El Diablo",
+      "description": "Shrimp tempura, shibazuke & asparagus topped w/ seared snow crab legs, pico de gallo & chipotle",
+      "price_cents": 2500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Caterpillar",
+      "description": "Eel & cucumber topped w/ tobiko, avocado, sesame seeds & soy glaze",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Moonraker",
+      "description": "Spicy yellowtail, cucumber & cilantro, topped w/ seared spicy snow crab mix, black tobiko, scallions & jalapeño-citrus-truffle oil",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Street Fighter",
+      "description": "Spicy snow crab mix, cucumber & cilantro topped w/ 7-spice seared tuna, jalapeño, shishito peppers & garlic ponzu",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Hotter than Hell!!!",
+      "description": "Spicy tuna, yamagobo & cilantro topped w/ 7-spice seared tuna, scallions, habañero tobiko & habañero-citrus-truffle oil",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Pike Place Roll",
+      "description": "Salmon skin & cucumber topped w/ avocado, smoked salmon, scallions, sesame seeds & soy glaze",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Sea Monster",
+      "description": "Scallop, avocado & asparagus wrapped w/ albacore, kaiso seaweed & garlic ponzu",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Capitol Hill Roll",
+      "description": "Snow crab mix, avocado & cucumber topped w/ seared salmon, scallions, tobiko, sweet aioli, sweet chili & soy glaze",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Angel Roll",
+      "description": "Creamy scallop & cucumber topped w/ albacore, salmon, avocado & tobiko",
+      "price_cents": 2500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Three Devils",
+      "description": "Spicy tuna, cucumber & cilantro topped w/ salmon, yellowtail, scallions, tobiko & strawberry-habañero sauce",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Matador",
+      "description": "Snow crab leg tempura & asparagus topped w/ seared albacore belly, pico de gallo, habañero tobiko & habañero-citrus-truffle oil",
+      "price_cents": 2600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Legend of Kaiju",
+      "description": "Shrimp tempura, avocado & cucumber topped w/ seared crab & creamy scallop mix, tobiko & soy glaze",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Geisha Roll",
+      "description": "Spicy yellowtail, avocado & cucumber topped w/ salmon, mango, tobiko, habañero-citrus-truffle oil & yuzu citrus ponzu",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Spicy Cassidy",
+      "description": "Spicy yellowtail & cucumber topped w/ salmon, avocado, jalapeño & spicy aioli",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Bird of Paradise",
+      "description": "Spicy yellowtail, shibazuke, asparagus & cilantro wrapped in soy paper & topped w/ sockeye salmon, king salmon, Atlantic salmon, lime, jalapeño & shishito peppers",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Ultimate Dragon",
+      "description": "Snow crab mix, avocado & cucumber topped w/ half an eel, tobiko, sesame seeds & soy glaze",
+      "price_cents": 2800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Tarantula Extreme",
+      "description": "Blue crab tempura & cucumber topped w/ spicy snow crab mix, avocado, jalapeño, tobiko & spicy aioli",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "King of Fighters",
+      "description": "Snow crab legs, roasted bell pepper & portabella mushroom, topped w/ sockeye salmon, albacore, tobiko, chipotle aioli & ponzu",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Spicy Rainbow",
+      "description": "Spicy snow crab mix & cucumber topped w/ tuna, salmon, yellowtail, shrimp, avocado, tobiko & spicy aioli",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Mango Tango",
+      "description": "Mango, cilantro & bell pepper topped w/ tuna & mango-shiso sauce",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Panda Roll",
+      "description": "Salmon skin, avocado & cucumber topped w/ 7-spice seared albacore, scallions & a black sesame reduction",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Tropical Paradise",
+      "description": "Mango, avocado & cucumber topped w/ tuna, salmon, strawberry, tobiko & spicy blueberry soy",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Samurai Spirit",
+      "description": "Spicy yellowtail, white onions topped w/ albacore, scallions & yuzu citrus ponzu",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "King Ghidorah",
+      "description": "Spicy snow crab mix, tempura scallions & avocado topped w/ spicy tuna, tempura unagi, sesame & scallions w/ spicy aioli, sweet chili & soy glaze",
+      "price_cents": 2800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Neverland",
+      "description": "Sockeye salmon, cilantro & asparagus topped w/ avocado, micro greens & 7-spice soy",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Knockout Roll",
+      "description": "Spicy yellowtail, cilantro & shibazuke topped w/ seared spicy snow crab mix, scallions, habañero tobiko & habañero-jalapeño-citrus-truffle oil",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Demon Slayer",
+      "description": "Scallop, enoki, asparagus, cilantro & ume paste topped w/ Amberjack, roasted habanero & garlic ponzu",
+      "price_cents": 2500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Hottie Roll",
+      "description": "Spicy creamy scallop & cucumber topped w/ salmon, avocado, tobiko & spicy aioli",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Flaming Tuna",
+      "description": "Spicy tuna, avocado & cucumber topped w/ spicy yellowtail, black tobiko & spicy aioli",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Pretty in Pink",
+      "description": "Creamy scallop, snow crab mix & cucumber wrapped in soy paper & topped w/ avocado, tobiko, sweet aioli & soy glaze",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Madison Roll",
+      "description": "Spicy salmon, shibazuke & takuan topped w/ sockeye salmon, lime, cilantro, jalapeño & shishito peppers",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Four Kings",
+      "description": "Creamy scallops & cilantro topped w/ Atlantic salmon, sockeye salmon, king salmon, smoked salmon & ikura",
+      "price_cents": 2800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Badboy Roll (fried)",
+      "description": "Eel, avocado, cream cheese & snow crab mix roll fried w/ spicy aioli & soy glaze",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Crunchy Cali (fried)",
+      "description": "Snow crab mix, avocado & cream cheese roll fried w/ soy glaze & sweet aioli",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Crunchy Seattle (fried)",
+      "description": "Salmon, avocado & cream cheese roll fried w/ soy glaze & sweet aioli",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "California Roll",
+      "description": "Snow crab mix, avocado, cucumber, tobiko & sesame seeds",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Spider Roll",
+      "description": "Blue crab tempura, snow crab mix, avocado, cucumber & tobiko",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Seattle Roll",
+      "description": "Salmon, avocado, cucumber, tobiko & sesame seeds",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Unagi Roll",
+      "description": "Eel, avocado, cucumber, sesame seeds & soy glaze",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Salmon Skin Roll",
+      "description": "Salmon skin, avocado, cucumber, tobiko & soy glaze",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Spicy Tuna Roll",
+      "description": "Spicy tuna, avocado, cucumber & sesame seeds",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Philadelphia Roll",
+      "description": "Smoked salmon, cream cheese & avocado topped w/ sesame seeds",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Shrimp Tempura Roll",
+      "description": "Shrimp tempura, avocado, cucumber, tobiko & sesame seeds",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Veggie Roll",
+      "description": "Avocado, cucumber, takuan, yamagobo, shibazuke & sesame seeds",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Futomaki",
+      "description": "Tamago, spinach, takuan & kanpyo",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Tuna Roll",
+      "description": "Standard tuna roll",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Salmon Roll",
+      "description": "Standard salmon roll",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Negi Hama Roll",
+      "description": "Yellowtail and scallion roll",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Veggie Sushi Sampler",
+      "description": "Nigiri omakase and veggie roll",
+      "price_cents": 2500,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Wonderland Roll",
+      "description": "Asparagus, shibazuki & fried tofu topped w/ grilled portabella, red bell pepper & mango w/ cucumber-citrus sauce",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Green Decadence",
+      "description": "Asparagus & green onion tempura topped w/ avocado, cherry tomatoes & sweet aioli",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Tottoroll",
+      "description": "Grilled portabella & asparagus topped w/ roasted red pepper, mango & mango-shiso sauce",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Lucky Leprechaun",
+      "description": "Takuan, shibazuke, yamagobo, cucumber & cilantro topped w/ mango, avocado & mango-shiso sauce",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Rising Sun",
+      "description": "Sweet potato & asparagus tempura, yamagobo topped w/ roasted red pepper, avocado, cilantro & habañero pumpkin purée",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

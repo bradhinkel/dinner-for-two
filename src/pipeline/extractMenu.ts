@@ -95,11 +95,11 @@ function buildMenuFile(r: any, meta: ExtractMeta): MenuFile {
 
 export async function extractMenu(rawText: string, meta: ExtractMeta): Promise<MenuFile> {
   // A large à la carte menu can overflow the JSON output; 8000 tokens truncated
-  // mid-object on big rooms (e.g. Barking Dog) and broke JSON.parse. 16000 covers
-  // the 24000-char input cap comfortably.
+  // mid-object on big rooms (e.g. Barking Dog), and 16000 still truncated the
+  // biggest sushi menus (Momiji, Sushi Zen) — and Tamarind Tree needed 32000.
   const msg = await guardedCreate({
     model: config.composeModel,
-    max_tokens: 16000,
+    max_tokens: 32000,
     system: SYSTEM,
     messages: [
       {
@@ -164,7 +164,7 @@ export async function extractMenuFromVision(sources: VisionSource[], meta: Extra
 
   const msg = await guardedCreate({
     model: config.composeModel,
-    max_tokens: 16000,
+    max_tokens: 32000,
     system: SYSTEM,
     messages: [{ role: "user", content }],
   });

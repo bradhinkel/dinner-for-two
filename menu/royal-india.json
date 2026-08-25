@@ -1,0 +1,293 @@
+{
+  "restaurant": "Royal India",
+  "neighborhood": "Queen Anne",
+  "cuisine": "Indian",
+  "venue_format": "full-menu",
+  "menu_completeness": "full",
+  "source_url": "https://www.royalindiaseattle.com/",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "static",
+  "extraction_method": "html (rendered)",
+  "notes": "Full à la carte menu captured from restaurant website covering appetizers, tandoori specialties, curries, vegetarian/vegan dishes, biryani, breads, desserts, and beverages. No alcohol or bottle list present. HALAL tags noted but not mapped to dietary_tags (not a standard dietary classification). 'Mild' labels on several items appear to be UI spice-level indicators, not dish names.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Vegetable Samosa",
+      "description": "Crispy golden pastry stuffed with spiced potatoes and green peas, served with tamarind chutney.",
+      "price_cents": 795,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Paneer Pakora",
+      "description": "Fresh paneer cubes marinated in spiced chickpea batter, deep-fried until crisp. Served with mint chutney.",
+      "price_cents": 895,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Royal Appetizer Platter",
+      "description": "A generous assortment of samosa, pakora, chicken tikka, and kebab with three house chutneys.",
+      "price_cents": 1695,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tandoori Chicken",
+      "description": "Whole leg quarter marinated in yogurt and 14 spices, roasted in our clay tandoor. Served with basmati rice.",
+      "price_cents": 1895,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Tikka Kebab",
+      "description": "Tender chicken breast cubes marinated in saffron and herbs, char-grilled on skewers.",
+      "price_cents": 1995,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Paneer Tikka",
+      "description": "Cubes of cottage cheese marinated in spiced yogurt with peppers and onions, grilled in the tandoor.",
+      "price_cents": 1695,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Butter Chicken",
+      "description": "Tandoor-roasted chicken simmered in a velvety tomato-cashew gravy with a hint of fenugreek.",
+      "price_cents": 1995,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lamb Rogan Josh",
+      "description": "Slow-cooked Kashmiri lamb curry with aromatic spices, yogurt, and a deep red chili base.",
+      "price_cents": 2195,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Goan Shrimp Curry",
+      "description": "Plump shrimp in a coastal coconut curry with curry leaves, tamarind, and toasted spices.",
+      "price_cents": 2295,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Dum Aloo",
+      "description": "Baby potatoes simmered in a rich cashew-tomato gravy with whole spices.",
+      "price_cents": 1595,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Palak Paneer",
+      "description": "Cottage cheese cubes in a creamy spinach gravy tempered with cumin and garlic.",
+      "price_cents": 1695,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Royal Veg Thali",
+      "description": "A complete platter: paneer curry, dal, basmati rice, naan, raita, and dessert.",
+      "price_cents": 2495,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Biryani",
+      "description": "Basmati rice layered with marinated chicken, saffron, and fried onions, sealed and slow-cooked dum-style.",
+      "price_cents": 1895,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lamb Biryani",
+      "description": "Tender lamb and fragrant basmati with whole spices, mint, and rose water.",
+      "price_cents": 2195,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Paneer Biryani",
+      "description": "Vegetarian dum biryani with paneer, vegetables, and aromatic spices. Served with raita.",
+      "price_cents": 1795,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Butter Naan",
+      "description": "Soft tandoor-baked leavened bread brushed with ghee. The perfect companion to any curry.",
+      "price_cents": 395,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Garlic Naan",
+      "description": "Fresh naan topped with minced garlic and cilantro, baked to order.",
+      "price_cents": 450,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Lachha Paratha",
+      "description": "Flaky, multi-layered whole wheat flatbread baked in the tandoor.",
+      "price_cents": 495,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Gulab Jamun",
+      "description": "Warm milk-solid dumplings soaked in cardamom-rose syrup. Served with vanilla bean ice cream.",
+      "price_cents": 795,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Royal Sweets Platter",
+      "description": "An assortment of traditional Indian sweets: gulab jamun, imarti, and kheer.",
+      "price_cents": 995,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "na",
+      "name": "Masala Chai",
+      "style": "spiced milk tea",
+      "glass_cents": 395,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Chai for Two",
+      "style": "spiced milk tea pot service",
+      "glass_cents": 795,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    }
+  ]
+}

@@ -2115,5 +2115,233 @@
     "longitude": -122.32668159999999,
     "business_status": "CLOSED_PERMANENTLY",
     "curation": "use"
+  },
+  "joule": {
+    "name": "Joule",
+    "neighborhood": "Wallingford",
+    "website_url": "https://joulerestaurant.com",
+    "cuisine_primary": "Korean-Inspired Steakhouse",
+    "cuisine_secondary": "Steakhouse",
+    "price_tier": 3,
+    "tags": [
+      "fun",
+      "chef-driven",
+      "energetic"
+    ],
+    "description": "Joule is a Wallingford gem where Korean culinary tradition meets steakhouse confidence — a playground of bold, chef-driven share plates designed for two people leaning into the meal together. The room pulses with energy and style, making it ideal for a date who loves adventurous flavor and doesn't mind a lively, convivial room. Come hungry, come curious, and let the kitchen set the tempo.",
+    "reservation_platform": null,
+    "serves_vegetarian": true,
+    "serves_vegan": true,
+    "serves_gluten_free": true,
+    "ambiance_tags": [
+      "Chef-Driven",
+      "Energetic",
+      "Stylish",
+      "Share-Plate",
+      "Bold Flavors",
+      "Lively"
+    ],
+    "noise_level": "Loud",
+    "date_night_score": 3,
+    "enrichment_status": "Imported",
+    "latitude": null,
+    "longitude": null,
+    "business_status": null,
+    "curation": "use"
+  },
+  "momijicapitolhill": {
+    "name": "Momiji Capitol Hill",
+    "neighborhood": "Capitol Hill",
+    "website_url": "https://momijiseattle.com",
+    "cuisine_primary": "Japanese / Sushi",
+    "cuisine_secondary": "Japanese Small Plates",
+    "price_tier": 3,
+    "tags": [
+      "romantic",
+      "cozy",
+      "patio"
+    ],
+    "description": "Momiji draws you in with a serene interior garden that feels like a world apart from Capitol Hill's bustle — all soft light and lacquered warmth. The share-plate format invites a leisurely, exploratory pace, moving through elegant crudo, delicate sashimi, and creative small bites that reward curiosity and conversation alike. It's the kind of room where an evening slips away gracefully.",
+    "reservation_platform": "OpenTable",
+    "serves_vegetarian": true,
+    "serves_vegan": false,
+    "serves_gluten_free": true,
+    "ambiance_tags": [
+      "Romantic",
+      "Cozy",
+      "Garden",
+      "Intimate",
+      "Candlelit",
+      "Date Night"
+    ],
+    "noise_level": "Moderate",
+    "date_night_score": 4,
+    "enrichment_status": "Imported",
+    "latitude": null,
+    "longitude": null,
+    "business_status": null,
+    "curation": "use"
+  },
+  "musang": {
+    "name": "Musang",
+    "neighborhood": "Beacon Hill",
+    "website_url": "https://musangseattle.com",
+    "cuisine_primary": "Filipino",
+    "cuisine_secondary": null,
+    "price_tier": 3,
+    "tags": [
+      "romantic",
+      "community",
+      "unique"
+    ],
+    "description": "Musang brings the warmth of Filipino home cooking into a quietly intimate Beacon Hill dining room that feels like being welcomed into someone's most cherished table. The menu moves thoughtfully from playful snacks to deeply layered braises and slow-cooked centerpieces, offering a genuine sense of discovery for couples willing to linger. It is the kind of place where conversation comes easily and the food gives you plenty to talk about.",
+    "reservation_platform": "Resy",
+    "serves_vegetarian": true,
+    "serves_vegan": true,
+    "serves_gluten_free": true,
+    "ambiance_tags": [
+      "Romantic",
+      "Cozy",
+      "Soulful",
+      "Intimate",
+      "Community",
+      "Unique"
+    ],
+    "noise_level": "Moderate",
+    "date_night_score": 4,
+    "enrichment_status": "Imported",
+    "latitude": null,
+    "longitude": null,
+    "business_status": null,
+    "curation": "use"
+  },
+  "royalindia": {
+    "name": "Royal India",
+    "neighborhood": "Queen Anne",
+    "website_url": "https://royalindiaseattle.com",
+    "cuisine_primary": "Indian",
+    "cuisine_secondary": null,
+    "price_tier": 2,
+    "tags": [
+      "casual",
+      "reliable",
+      "neighborhood"
+    ],
+    "description": "A dependable Queen Anne staple where aromatic curries and tandoor-kissed proteins arrive with genuine hospitality. The menu spans classic northern Indian comforts to coastal Goan seafood, making it easy to share and explore together. It won't dazzle with drama, but its unhurried warmth makes for an effortlessly relaxed evening.",
+    "reservation_platform": "Walk-in",
+    "serves_vegetarian": true,
+    "serves_vegan": false,
+    "serves_gluten_free": true,
+    "ambiance_tags": [
+      "Cozy",
+      "Neighborhood Gem",
+      "Warm",
+      "Casual",
+      "Intimate"
+    ],
+    "noise_level": "Moderate",
+    "date_night_score": 3,
+    "enrichment_status": "Imported",
+    "latitude": null,
+    "longitude": null,
+    "business_status": null,
+    "curation": "use"
+  },
+  "sushizen": {
+    "name": "Sushi Zen",
+    "neighborhood": "Greenwood",
+    "website_url": "https://sushizen.com",
+    "cuisine_primary": "Japanese / Sushi",
+    "cuisine_secondary": "Japanese Comfort",
+    "price_tier": 2,
+    "tags": [
+      "casual",
+      "neighborhood",
+      "reliable"
+    ],
+    "description": "Sushi Zen is the kind of dependable Greenwood neighborhood spot that earns its loyal following through honest, well-executed Japanese classics — from delicate sashimi to comforting teriyaki — in an unhurried, low-key setting. It suits an easy, unpretentious date where the focus stays on good conversation over thoughtfully prepared food. A solid choice when you want something reliably satisfying without the noise or fanfare of a downtown destination.",
+    "reservation_platform": null,
+    "serves_vegetarian": true,
+    "serves_vegan": true,
+    "serves_gluten_free": true,
+    "ambiance_tags": [
+      "Casual",
+      "Neighborhood",
+      "Cozy",
+      "Relaxed",
+      "Intimate"
+    ],
+    "noise_level": "Moderate",
+    "date_night_score": 3,
+    "enrichment_status": "Imported",
+    "latitude": null,
+    "longitude": null,
+    "business_status": null,
+    "curation": "use"
+  },
+  "tamarindtree": {
+    "name": "Tamarind Tree",
+    "neighborhood": "International District",
+    "website_url": "https://tamarindtreerestaurant.com",
+    "cuisine_primary": "Vietnamese",
+    "cuisine_secondary": null,
+    "price_tier": 2,
+    "tags": [
+      "romantic",
+      "garden",
+      "classic"
+    ],
+    "description": "Tamarind Tree is one of the International District's most enchanting secrets — a sprawling garden patio softens the evening air while the kitchen sends out deeply aromatic Vietnamese classics rooted in regional tradition. The satay-forward menu invites a leisurely, shared-plate pace that gives conversation room to breathe. It's the kind of place that feels discovered rather than stumbled upon, and all the better for it.",
+    "reservation_platform": "Walk-in",
+    "serves_vegetarian": true,
+    "serves_vegan": true,
+    "serves_gluten_free": false,
+    "ambiance_tags": [
+      "Romantic",
+      "Garden Patio",
+      "Cozy",
+      "Classic",
+      "Hidden Gem"
+    ],
+    "noise_level": "Moderate",
+    "date_night_score": 4,
+    "enrichment_status": "Imported",
+    "latitude": null,
+    "longitude": null,
+    "business_status": null,
+    "curation": "use"
+  },
+  "themetropolitangrill": {
+    "name": "The Metropolitan Grill",
+    "neighborhood": "Downtown",
+    "website_url": "https://themetropolitangrill.com",
+    "cuisine_primary": "Steakhouse",
+    "cuisine_secondary": "American",
+    "price_tier": 4,
+    "tags": [
+      "classic",
+      "special-occasion",
+      "dark-wood"
+    ],
+    "description": "A Seattle institution cloaked in dark mahogany and white tablecloths, The Metropolitan Grill carries the unhurried gravitas of a classic American steakhouse — the kind of room where a long evening together feels entirely justified. Prime cuts and old-school service set the tone for a date that leans into timeless elegance rather than trend. It is the rare Downtown room that rewards dressing up.",
+    "reservation_platform": "OpenTable",
+    "serves_vegetarian": true,
+    "serves_vegan": false,
+    "serves_gluten_free": false,
+    "ambiance_tags": [
+      "Classic",
+      "Special Occasion",
+      "Romantic",
+      "Intimate",
+      "Sophisticated",
+      "Dark Wood"
+    ],
+    "noise_level": "Moderate",
+    "date_night_score": 4,
+    "enrichment_status": "Imported",
+    "latitude": null,
+    "longitude": null,
+    "business_status": null,
+    "curation": "use"
   }
 }

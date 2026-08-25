@@ -1,0 +1,275 @@
+{
+  "restaurant": "Musang",
+  "neighborhood": "Beacon Hill",
+  "cuisine": "Filipino",
+  "venue_format": "full-menu",
+  "menu_completeness": "full",
+  "source_url": "https://www.musangseattle.com/musang",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Full dinner menu captured as of July 7th, 2026; bar and wine menus referenced but not included in raw text — beverages skipped. Some column bleed visible in raw text but dish names and prices reconstructed cleanly.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Sinigang Chips",
+      "description": "Tamarind dusted potato chips",
+      "price_cents": 500,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Musang Olives",
+      "description": "\"Adobo\" castelvetrano olives",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Lumpiang Shanghai",
+      "description": "Fried pork and shrimp eggroll, spiced sawsawan",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Kinilaw",
+      "description": "King salmon, toyomansi ponzu oranges, pickled fresnos, shiso",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Tinapa Tonnato",
+      "description": "Heirloom and cherry tomatoes, smoked tinapa tonnato, red onions, mint, pandesal crumbs",
+      "price_cents": 1800,
+      "price_note": "Can be made gluten free",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Ensaladang Pinakbet",
+      "description": "Okra, eggplant, sitaw, kabocha puree, cherry tomato vinaigrette, pickled ampalaya, pink bagoong",
+      "price_cents": 1800,
+      "price_note": "Can be made vegan",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pancit Canton",
+      "description": "Canton noodles, summer squash, carrots, edamame, mushrooms, negi scallions",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Mushroom Sisig",
+      "description": "Roasted mushrooms, bell pepper, calamansi, thai chili, poached egg, negi scallions, garlic bits",
+      "price_cents": 2200,
+      "price_note": "Can be made vegan",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Fried Chicken Joy",
+      "description": "Double fried buttermilk chicken thighs, Kiki's gravy",
+      "price_cents": 3000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Adobo Ribs",
+      "description": "Grilled St. Louis pork ribs, brown sugar, tamari adobo glaze, negi scallions, fried garlic",
+      "price_cents": 3200,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Escabeche",
+      "description": "Grilled mackerel, sweet and sour sauce, pickled carrots and alliums",
+      "price_cents": 3600,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Arroz Valenciana",
+      "description": "Turmeric arborio rice, coconut, manila clams, shrimp, bell peppers, edamame, negi scallions",
+      "price_cents": 4200,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Beef Cheek Kare Kare",
+      "description": "Braised beef cheek, sitaw, eggplant, greens, peanut butter and ginisang bagoong, fried garlic, annatto oil",
+      "price_cents": 4400,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bistek",
+      "description": "Grilled New York steak, onion jam, calamansi, tamari, pickled pearl onions, chive oil",
+      "price_cents": 4200,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Steamed Rice",
+      "description": "Steamed white rice",
+      "price_cents": 500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Garlic Rice",
+      "description": "Garlic fried rice",
+      "price_cents": 700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "House Pickled Atchara",
+      "description": "House pickled atchara (Filipino pickled green papaya condiment)",
+      "price_cents": 600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Tsokolate Mousse",
+      "description": "Valrhona dark chocolate, coconut milk, olive oil and Maldon salt",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Mango Float Custard Pie",
+      "description": "Mango custard, fresh mangoes, cashew and nilla wafer crust",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Turon Banana Pudding",
+      "description": "Fried banana, jackfruit, whipped cream and banana pudding, caramelized lumpia chips",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "OG Bibingka",
+      "description": "Grilled coconut and corn rice cakes with salted duck egg, whipped honey butter and Maldon salt",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

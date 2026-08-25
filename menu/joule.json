@@ -1,0 +1,199 @@
+{
+  "restaurant": "Joule",
+  "neighborhood": "Wallingford",
+  "cuisine": "Korean-Inspired Steakhouse",
+  "venue_format": "share-plate",
+  "menu_completeness": "full",
+  "source_url": "https://order.toasttab.com/online/joulerestaurant",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Menu captured from online ordering page; sections include small/medium plates, rice cake & noodles, meat, seafood, and desserts. A few items lack descriptions (Heirloom Tomato Salad, Lillikoi Cheesecake, Scallion Noodle fully). No beverage list present beyond brief pairing callouts in dish descriptions; no bottle/glass list to capture.",
+  "dishes": [
+    {
+      "course_type": "plate",
+      "name": "Kimchi",
+      "description": "Cup of Joule Napa cabbage Kimchi",
+      "price_cents": 400,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Napa Kimchi, Grilled",
+      "description": "Grilled house made traditional Napa cabbage kimchi, 6oz",
+      "price_cents": 400,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Seasonal Kimchi",
+      "description": "Seasonal kimchi of the day",
+      "price_cents": 500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Scallion Pancake",
+      "description": "House made Chinese scallion pancake (1) with sesame and chili oil",
+      "price_cents": 600,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Smoked Tofu",
+      "description": "Smoked tofu, honshimeji mushroom, soy truffle vinaigrette",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Chinese Broccoli",
+      "description": "Grilled Chinese broccoli with walnut pesto and garlic confit",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Heirloom Tomato Salad",
+      "description": "",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Spicy Rice Cakes",
+      "description": "Spicy rice cake, chorizo, fermented mustard green",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Scallion Noodle",
+      "description": "Nettle, ramp, lemon panko",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "\"That\" Short Rib Steak",
+      "description": "OG. 6oz Kalbi marinated short rib steak",
+      "price_cents": 3500,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Grassfed Striploin (creamy Sichuan peppercorn)",
+      "description": "12oz grassfed rib eye steak, kabocha curry, shiitake, pickled daikon",
+      "price_cents": 5000,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Kalbi Burger",
+      "description": "8oz burger, horseradish, giardiniera",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Mackerel",
+      "description": "Kombu cured and broiled mackerel, green curry chimichurri, green papaya, Meyer lemon",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Paper Cake",
+      "description": "Miso maple S'mores, maple caramel, salty marshmallow",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Lillikoi Cheesecake",
+      "description": "",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

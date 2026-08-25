@@ -1,0 +1,1711 @@
+{
+  "restaurant": "Tamarind Tree",
+  "neighborhood": "International District",
+  "cuisine": "Vietnamese",
+  "venue_format": "full-menu",
+  "menu_completeness": "full",
+  "source_url": "https://tamarindtreerestaurant.com/menu/",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Full menu captured including satay, salad rolls, specialty appetizers, salads, seven-course beef (prix fixe), specialty dishes, steamed rice paper, rice dishes, vegetable dishes, seafood, meat, soups, pho, specialty noodles, and cocktails. Many items have dual lunch/dinner pricing; dinner price used as primary. Long wine/beer/sake list is minimal detail — beers and sakes listed by name only, wine described as rotating. Bottle list skipped as no bottle pricing was provided.",
+  "dishes": [
+    {
+      "course_type": "plate",
+      "name": "Nấm Tàu lụi – Shiitake mushroom satay",
+      "description": "Fresh shiitake mushroom marinated in lemongrass, onion, garlic, and seasoning served with mixed herb soy sauce. 2-3 skewers with pickled carrots.",
+      "price_cents": 1200,
+      "price_note": "$10 lunch / $12 dinner",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Đậu hủ lụi – Lemongrass tofu satay",
+      "description": "Local fresh tofu marinated in lemongrass, onion, garlic, and seasoning served with mixed herb soy sauce. 2-3 skewers with pickled carrots.",
+      "price_cents": 1200,
+      "price_note": "$10 lunch / $12 dinner",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Dậu bắp lụi – Okra lemongrass satay",
+      "description": "Fresh okra marinated in lemongrass, onion, garlic, and seasoning served with tamarind soy sauce. 2-3 skewers with pickled carrots.",
+      "price_cents": 1100,
+      "price_note": "$9 lunch / $11 dinner",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Cà tím lụi – Asian eggplant satay",
+      "description": "Fresh Asian eggplant marinated in lemongrass, onion, garlic, and seasoning served with vegetarian soy sauce (mixed herb fish sauce upon request). 2-3 skewers with pickled carrots.",
+      "price_cents": 1200,
+      "price_note": "$10 lunch / $12 dinner",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Tôm me lụi – Tamarind prawns satay",
+      "description": "Shelled Pacific prawns marinated with onion, garlic, and seasoning served with tamarind fish sauce (pepper, lime, and salt upon request). 2-3 skewers with pickled carrots.",
+      "price_cents": 1250,
+      "price_note": "$10.50 lunch / $12.50 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Bò xã lụi – Lemongrass beef satay",
+      "description": "Ground beef marinated with lemongrass, onion, garlic, and seasoning served with hoisin and chili sauce. 2-3 skewers with pickled carrots.",
+      "price_cents": 1400,
+      "price_note": "$12 lunch / $14 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Heo lụi Ðà Nẵng – Ðà Nẵng pork satay",
+      "description": "Pork slices marinated with onion, garlic, and seasoning in Ðà Nẵng style served with peanut sauce. 2-3 skewers with pickled carrots.",
+      "price_cents": 1300,
+      "price_note": "$11 lunch / $13 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Nem nướng Sài Gòn – Sài Gòn meatballs satay",
+      "description": "Ground pork marinated with onion, garlic, and seasoning in Sài Gòn style served with peanut sauce. 2-3 skewers with pickled carrots.",
+      "price_cents": 1300,
+      "price_note": "$11 lunch / $13 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Gà lụi lá lốt – Lá lốt chicken satay",
+      "description": "Chicken filet marinated in lemongrass, lá lốt leaves, onion, garlic, and seasoning served with mixed herb fish sauce. 2-3 skewers with pickled carrots.",
+      "price_cents": 1300,
+      "price_note": "$10.50 lunch / $13 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Chao tom – Grilled shrimp mousse on sugarcane",
+      "description": "Grilled ground shrimp, onion, garlic, and seasoning served with mixed herb fish sauce. 2-3 skewers with pickled carrots.",
+      "price_cents": 1350,
+      "price_note": "$11.50 lunch / $13.50 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Gỏi cuốn đậu hủ – Tofu rolls",
+      "description": "Salad roll with fresh herbs and fried tofu served with vegetarian soy sauce.",
+      "price_cents": 1250,
+      "price_note": "$10.50 lunch / $12.50 dinner",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Gỏi cuốn Cây Me – Tamarind Tree rolls",
+      "description": "Salad roll with fresh herbs, fried tofu, roasted peanut, fresh coconut, jicama, and carrots served with vegetarian soy sauce.",
+      "price_cents": 1250,
+      "price_note": "$10.50 lunch / $12.50 dinner",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Gỏi cuốn – Spring rolls",
+      "description": "Salad roll with fresh herbs and rice noodles served with peanut sauce. Choice of steamed prawns, pork slices, or both.",
+      "price_cents": 1250,
+      "price_note": "$10.50 lunch / $12.50 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Gỏi cuốn thịt nướng – Skewered grilled pork rolls",
+      "description": "Salad roll with fresh herbs and skewered grilled pork slices served with peanut sauce.",
+      "price_cents": 1350,
+      "price_note": "$11.50 lunch / $13.50 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Gỏi cuốn nem nướng – Grilled pork meatball rolls",
+      "description": "Salad roll with fresh herbs and grilled pork meatball served with peanut sauce.",
+      "price_cents": 1350,
+      "price_note": "$11.50 lunch / $13.50 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Gỏi cuốn gà nướng – Skewered grilled chicken rolls",
+      "description": "Salad roll with fresh herbs and skewered grilled chicken served with peanut sauce.",
+      "price_cents": 1350,
+      "price_note": "$11.50 lunch / $13.50 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Gỏi cuốn bò xã lụi – Lemongrass beef rolls",
+      "description": "Salad roll with fresh herbs and ground beef marinated with lemongrass served with peanut sauce.",
+      "price_cents": 1350,
+      "price_note": "$11.50 lunch / $13.50 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Chả giò chay hoặc mặn – Egg rolls",
+      "description": "Deep fried egg roll with taro root, carrot, onion, garlic, black mushroom, and eggs. Choice of minced pork with mixed herb fish sauce or minced tofu with vegetarian soy sauce.",
+      "price_cents": 1350,
+      "price_note": "$11.50 lunch / $13.50 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Chả quế cớm xanh – Cinnamon pork rice balls",
+      "description": "Cinnamon ground pork coated with early harvested green rice, deep-fried served with tamarind fish sauce.",
+      "price_cents": 1400,
+      "price_note": "$12 lunch / $14 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Bánh mì tôm bột chiên – Crispy prawns baguette",
+      "description": "Deep fried Pacific prawns and fresh baguette coated with seasoned batter served with hoisin and chili sauce.",
+      "price_cents": 1300,
+      "price_note": "$11 lunch / $13 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Bò lá lốt – Grilled lá lốt beef roll",
+      "description": "Beef roll wrapped in lá lốt leaves served with mixed herb and fresh pineapple anchovy sauce.",
+      "price_cents": 1500,
+      "price_note": "$13 lunch / $15 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Ốc nhồi thịt – Stuffed escargot",
+      "description": "Ground pork and shredded escargot wrapped around lemongrass stalk served with ginger sauce.",
+      "price_cents": 1600,
+      "price_note": "$14 lunch / $16 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Mực nhồi thịt – Stuffed squid (appetizer)",
+      "description": "Marinated ground pork, clear vermicelli noodle, and black mushrooms stuffed in grilled squid served with fresh lime chili sauce.",
+      "price_cents": 1550,
+      "price_note": "$12.50 lunch / $15.50 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Hến Xúc bánh đa – Baby clams rice cracker",
+      "description": "Baby clams marinated with onions, garlic, chili pepper, fresh herbs, and roasted peanuts served with black sesame rice cracker and fresh pineapple anchovy sauce.",
+      "price_cents": 1650,
+      "price_note": "$14 lunch / $16.50 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Cút nướng me – Quail grilled in tamarind",
+      "description": "Grilled marinated quail in tamarind sauce served with fresh lime chili sauce.",
+      "price_cents": 1350,
+      "price_note": "$11.50 lunch / $13.50 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Bánh tráng đập miền Trung – Central crushed rice cracker",
+      "description": "Fresh steamed rice paper sandwiched between white sesame rice crackers served with fresh pineapple anchovy sauce.",
+      "price_cents": 1250,
+      "price_note": "$10.50 lunch / $12.50 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Gỏi xoài – Green mango salad",
+      "description": "Julienned green mango, freshly pickled jicama carrot, roasted peanuts, and fresh herbs served with tamarind sauce. Choice of grilled prawns, grilled chicken, or grilled lemongrass tofu.",
+      "price_cents": 2100,
+      "price_note": "$17.50 lunch / $21 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Gỏi đu đủ – Green papaya salad",
+      "description": "Shredded green papaya, steamed prawns, freshly pickled jicama, carrot, roasted peanuts, and fresh herbs served with soy sauce.",
+      "price_cents": 2100,
+      "price_note": "$17.50 lunch / $21 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Gỏi vịt – Duck salad",
+      "description": "Shredded cabbage, carrot, and fresh herbs, pickled onion, roasted peanuts topped with skinless/boneless duck in house dressing served with ginger sauce.",
+      "price_cents": 2100,
+      "price_note": "$17.50 lunch / $21 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Gỏi gà – Chicken salad",
+      "description": "Shredded cabbage, carrot, and fresh herbs, pickled onion, roasted peanuts topped with skinless/boneless chicken in house dressing served with ginger sauce.",
+      "price_cents": 2100,
+      "price_note": "$17.50 lunch / $21 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Gỏi bò – Beef salad",
+      "description": "Shredded cabbage, carrot, and fresh herbs, pickled onion, roasted peanuts topped with steamed beef slices in house dressing served with fresh herb fish sauce.",
+      "price_cents": 2100,
+      "price_note": "$17.50 lunch / $21 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Gỏi thơm tươi – Fresh pineapple salad",
+      "description": "Fresh pineapple, lightly pickled jicama, carrot, fresh herbs, and roasted peanuts served with tamarind sauce. Choice of grilled prawns, grilled chicken, or grilled lemongrass tofu.",
+      "price_cents": 2100,
+      "price_note": "$17.50 lunch / $21 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Gỏi củ sen – Fresh lotus root salad",
+      "description": "Pickled fresh lotus root, jicama, carrot, roasted peanuts and fresh herbs served with tamarind sauce. Choice of grilled prawns, grilled chicken, or grilled lemongrass tofu.",
+      "price_cents": 2100,
+      "price_note": "$17.50 lunch / $21 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Gỏi xả sò điệp – Fresh lemongrass scallop salad",
+      "description": "Pan-fried Pacific scallops, freshly pickled lemongrass, sweet onion, and fresh herbs topped with roasted peanuts, browned onion in-house dressing. Served with tamarind fish sauce.",
+      "price_cents": 2550,
+      "price_note": "$22.50 lunch / $25.50 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Seven Courses of Beef",
+      "description": "Prix fixe for two. Includes beef salad, beef vinegar broth, grilled marinated beef slices rolled with Vietnamese bacon, grilled ground beef in lá lốt leaves, grilled ground beef in fat sheet, steamed beef patty with egg and vegetables, and beef rice soup. Served with green vegetables, herbs, pickles, rice noodles, rice paper, roasted peanuts, and anchovy sauce.",
+      "price_cents": 7000,
+      "price_note": "$60 lunch / $70 dinner (for two)",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bánh khọt – Tumeric coconut rice cake",
+      "description": "Rice cake topped with shrimp served with lettuce, green herbs, and mixed herb fish sauce.",
+      "price_cents": 2300,
+      "price_note": "$19 lunch / $23 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bánh xèo Cây Me – Tamarind Tree crepe",
+      "description": "Prawns, pork slices, shiitake mushroom, and bean sprouts in fried rice batter topped with coconut milk served with green vegetable platter.",
+      "price_cents": 2400,
+      "price_note": "$20 lunch / $24 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bánh xèo chay – Vegetarian crepe",
+      "description": "Shiitake mushroom, bean sprouts, and tofu in fried rice batter topped with coconut milk served with green vegetable platter and vegetarian soy sauce.",
+      "price_cents": 2300,
+      "price_note": "$19 lunch / $23 dinner",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bánh mặn củ cải tôm – Steamed prawn coconut rice cake",
+      "description": "Steamed coconut rice cake topped with minced prawns, daikon, jicama, and onion served with mixed herb fish sauce.",
+      "price_cents": 2000,
+      "price_note": "$17 lunch / $20 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bánh tôm Cổ Ngư – Cổ Ngư crispy shrimp",
+      "description": "Deep fried sweet potato and shrimp served with lettuce, green herbs, and mixed herb fish sauce.",
+      "price_cents": 2000,
+      "price_note": "$18 lunch / $20 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bánh bèo chén – Huế steamed rice plate",
+      "description": "Steamed rice batter topped with shrimp bits and green onions served with mixed herb fish sauce.",
+      "price_cents": 2100,
+      "price_note": "$18 lunch / $21 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bột chiên – Pan fried rice cake",
+      "description": "Steamed rice cake cubes pan fried with green onion and egg served with pickled green papaya, carrot, and cu kieu with house soy sauce.",
+      "price_cents": 2000,
+      "price_note": "$17 lunch / $20 dinner",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bánh tráng đập thịt nướng – Central broken rice crackers",
+      "description": "Grilled marinated pork slices and broken white sesame rice crackers sandwiched between fresh steamed rice paper served with fresh pineapple anchovy sauce.",
+      "price_cents": 2300,
+      "price_note": "$20 lunch / $23 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bánh cuốn dặc biệt – Special steamed roll",
+      "description": "Marinated ground pork, onion, and mushroom filling, Co Ngu crispy shrimp, grilled pork, and Vietnamese pork roll slices. Handmade freshly steamed rice paper served with steamed bean sprouts, fresh basil, and mixed herb fish sauce.",
+      "price_cents": 2100,
+      "price_note": "$18 lunch / $21 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bánh cuốn chay dặc biệt – Special vegetarian steamed roll",
+      "description": "Marinated shiitake mushroom, carrot, onion, and tofu filling, Co Ngu crispy tofu, Vietnamese vegetarian roll slices served with vegetarian soy sauce. Handmade freshly steamed rice paper served with steamed bean sprouts and fresh basil.",
+      "price_cents": 2100,
+      "price_note": "$18 lunch / $21 dinner",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bánh ướt dặc biệt – Special steamed rice paper",
+      "description": "Co Ngu crispy shrimp, grilled pork and Vietnamese pork roll slices. Handmade freshly steamed rice paper served with steamed bean sprouts, fresh basil, and mixed herb fish sauce.",
+      "price_cents": 2100,
+      "price_note": "$18 lunch / $21 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cơm tấm – Broken rice",
+      "description": "Steamed broken rice with pork chop, egg pie, shredded pork, and pork rind served with mixed herbs fish sauce.",
+      "price_cents": 2200,
+      "price_note": "$19 lunch / $22 dinner; add sunny-side-up egg $1",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cơm đặc biệt – Tamarind Tree traditional rice",
+      "description": "Combination of grilled pork, chicken, deep fried egg roll, grilled shrimp on sugar cane, and grilled prawns served with mixed herbs fish sauce.",
+      "price_cents": 2400,
+      "price_note": "$21 lunch / $24 dinner; add sunny-side-up egg $1",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cơm Bò xào xã ớt – Chili lemongrass beef rice",
+      "description": "Steamed rice with stir-fried lemongrass beef, chili and white onion.",
+      "price_cents": 2050,
+      "price_note": "$18 lunch / $20.50 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cơm sườn bò nướng – Grilled beef short ribs rice",
+      "description": "Steamed rice with grilled beef short ribs served with mixed herbs fish sauce.",
+      "price_cents": 2100,
+      "price_note": "$19 lunch / $21 dinner; add sunny-side-up egg $1",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cơm gà tươi Hải Nam – Hải Nam chicken rice pot",
+      "description": "Rice cooked in chicken broth and fresh coconut juice topped with steamed chicken served with ginger fish sauce.",
+      "price_cents": 2200,
+      "price_note": "$19 lunch / $22 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cơm gà xào xả ớt – Chili lemongrass chicken rice",
+      "description": "Steamed rice with stir fried lemongrass chicken with chili and white onion.",
+      "price_cents": 2100,
+      "price_note": "$18 lunch / $21 dinner; add sunny-side-up egg $1",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cơm chay đặt biệt – Vegetarian Tamarind Tree rice",
+      "description": "Combination of grilled lemongrass tofu, shiitake mushroom, okra, and vegetarian eggroll served with vegetarian soy sauce.",
+      "price_cents": 2300,
+      "price_note": "$20 lunch / $23 dinner",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cơm đậu hủ nướng xả – Grilled lemongrass tofu rice",
+      "description": "Steamed rice with grilled lemongrass tofu served with house soy sauce.",
+      "price_cents": 2000,
+      "price_note": "$17 lunch / $20 dinner",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cơm kho thố La Vang – La Vang pot rice",
+      "description": "Steamed rice served with a clay pot of braised fresh local tofu, fresh shiitake mushroom, black mushroom, oyster mushroom, fresh carrot, and fresh chayote. Served with vegetarian soy sauce.",
+      "price_cents": 2100,
+      "price_note": "$18 lunch / $21 dinner",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cơm đậu hủ xào xả ớt – Chili lemongrass tofu rice",
+      "description": "Steamed rice with stir fried lemongrass tofu with chili and white onion.",
+      "price_cents": 2000,
+      "price_note": "$17 lunch / $20 dinner",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cơm sườn heo nướng xả – Grilled pork chop rice",
+      "description": "Steamed rice with grilled pork chop served with mixed herbs fish sauce.",
+      "price_cents": 2100,
+      "price_note": "$18 lunch / $21 dinner; add sunny-side-up egg $1",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cơm Bò kho – Beef stew rice",
+      "description": "Steamed rice with beef stew, served with fresh lime, pepper and salt.",
+      "price_cents": 2000,
+      "price_note": "$17 lunch / $20 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cơm Gà cà ri – Curry chicken rice",
+      "description": "Steamed rice with curry chicken and potatoes, served with fresh lime, pepper and salt.",
+      "price_cents": 2000,
+      "price_note": "$17 lunch / $20 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cơm gà chiên xả – Deep fried lemongrass chicken rice",
+      "description": "Steamed rice with deep fried lemongrass chicken (skin and bone intact).",
+      "price_cents": 2100,
+      "price_note": "$18 lunch / $21 dinner; add sunny-side-up egg $1",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cơm gà lụi nướng xả – Grilled lá lốt lemongrass chicken rice",
+      "description": "Steamed rice with grilled lemongrass chicken (boneless and skinless) wrapped in lá lốt leaves.",
+      "price_cents": 2100,
+      "price_note": "$18 lunch / $21 dinner; add sunny-side-up egg $1",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cơm chiên hải sản – Seafood fried rice",
+      "description": "Fried Jasmine rice with fresh scallop, prawns, cuttlefish, onion, garlic, black pepper, topped with mint green onions.",
+      "price_cents": 2350,
+      "price_note": "$21 lunch / $23.50 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cơm chiên heo nướng – Grilled pork fried rice",
+      "description": "Fried Jasmine rice with grilled pork, egg, onion, garlic, black pepper, topped with cilantro, green and red onions served with mixed herbs fish sauce.",
+      "price_cents": 2000,
+      "price_note": "$17 lunch / $20 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cơm chiên tôm – Prawn fried rice",
+      "description": "Fried Jasmine rice with prawns, egg, onion, garlic, black pepper, topped with cilantro, green and red onions served with mixed herbs fish sauce.",
+      "price_cents": 2300,
+      "price_note": "$20 lunch / $23 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cơm chiên gà nướng – Grilled chicken fried rice",
+      "description": "Fried Jasmine rice with grilled chicken, egg, onion, garlic, black pepper, topped with cilantro, green and red onions served with mixed herbs fish sauce.",
+      "price_cents": 2200,
+      "price_note": "$19 lunch / $22 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cơm chiên mắm ruốc thịt – Lemongrass shrimp paste fried rice",
+      "description": "Fried Jasmine rice with shrimp paste, lemongrass, and Vietnamese bacon bits, topped with fresh spicy mint.",
+      "price_cents": 2100,
+      "price_note": "$18 lunch / $21 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cơm chiên tau hu – Grilled tofu fried rice",
+      "description": "Fried Jasmine rice with grilled tofu, onion, garlic, black pepper, topped with cilantro, green and red onions served with house soy sauce.",
+      "price_cents": 2000,
+      "price_note": "$17 lunch / $20 dinner",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Đậu que xào – Garlic green beans",
+      "description": "Green beans stir fried with garlic. Optional add-ons: shrimp +$5, or beef/grilled chicken/tofu/shiitake mushrooms/green beans and carrots +$4.",
+      "price_cents": 2200,
+      "price_note": "$20 lunch / $22 dinner",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Thơm tươi xào hải sản – Pineapple seafood",
+      "description": "Fresh pineapple, cucumber, tomato, sweet onion, and Vietnamese celery stir fried with prawns, squid, and scallops served with fresh chili and soy sauce.",
+      "price_cents": 2700,
+      "price_note": "$24 lunch / $27 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Đậu hủ xào xả ớt – Chili pepper lemongrass tofu",
+      "description": "Tofu stir fried with fresh lemongrass, freshly chopped pepper, white onion, and served with house soy sauce.",
+      "price_cents": 2200,
+      "price_note": "$20 lunch / $22 dinner",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Nấm xào giá – Bean sprout mushroom",
+      "description": "Bean sprout stir fried with shiitake mushrooms, oyster mushrooms, white onion, and garlic.",
+      "price_cents": 2200,
+      "price_note": "$20 lunch / $22 dinner",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Xào su su – Tender Chayote",
+      "description": "Chayote stir-fried with garlic. Optional add-ons: shrimp +$5, or beef/grilled chicken/tofu/shiitake mushrooms/green beans and carrots +$4.",
+      "price_cents": 2200,
+      "price_note": "$20 lunch / $22 dinner",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cà tím nướng – Grilled eggplant",
+      "description": "Grilled eggplant topped with green onions and roasted peanuts served with mixed herb fish sauce. Fishless sauce available upon request.",
+      "price_cents": 2200,
+      "price_note": "$20 lunch / $22 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Rau muống xào tỏi – Morning glory garlic (seasonal)",
+      "description": "Vietnamese water spinach stir fried with garlic. Optional add-ons: shrimp +$5, or beef/grilled chicken/tofu/shiitake mushrooms/green beans and carrots +$4.",
+      "price_cents": 2200,
+      "price_note": "$20 lunch / $22 dinner; seasonal",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cá kho tộ nước dừa – Braised fish pot",
+      "description": "Catfish filet braised with fresh coconut juice.",
+      "price_cents": 2450,
+      "price_note": "$22 lunch / $24.50 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cà ri tôm – Coconut curry prawns",
+      "description": "Shelled prawns, coconut milk, potato, and sweet potato in curry broth served with fresh lime and chili salt.",
+      "price_cents": 2700,
+      "price_note": "$23 lunch / $27 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tôm rim tộ – Braised pink prawns",
+      "description": "Shelled Pacific prawns in prawns cream, onion, garlic, and pepper.",
+      "price_cents": 2700,
+      "price_note": "$23 lunch / $27 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Mực nhồi thịt – Stuffed squid (entrée)",
+      "description": "Grilled squid stuffed with marinated ground pork, black mushroom, onion, and clear vermicelli noodles.",
+      "price_cents": 2450,
+      "price_note": "$22.50 lunch / $24.50 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Sườn bò nướng – Grilled beef short ribs",
+      "description": "Grilled beef short ribs served with mixed herbs fish sauce.",
+      "price_cents": 2400,
+      "price_note": "$21 lunch / $24 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Thịt gà xào xả ớt – Chili chicken lemon leaves",
+      "description": "Chicken slices stir fried with fresh lemongrass, freshly chopped chili peppers, white onion, fresh lemon leaves, and green onion.",
+      "price_cents": 2300,
+      "price_note": "$20 lunch / $23 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Thịt kho trứng nước dừa – Braised pork coconut juice",
+      "description": "Pork and boiled egg braised with fresh coconut juice served with pickled cabbage and carrot.",
+      "price_cents": 2300,
+      "price_note": "$20 lunch / $23 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cà ri gà – Curry chicken",
+      "description": "Curry chicken braised with potato served with fresh lime and chili salt.",
+      "price_cents": 2100,
+      "price_note": "$18 lunch / $21 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Đậu hủ nhồi thịt – Black mushroom pork stuffed tofu",
+      "description": "Fried tofu stuffed with marinated ground pork and black mushroom in fresh garlic tomato sauce.",
+      "price_cents": 2300,
+      "price_note": "$20 lunch / $23 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bò kho – Beef stew",
+      "description": "Beef stew and carrots served with fresh lime, pepper, and salt.",
+      "price_cents": 2100,
+      "price_note": "$18 lunch / $21 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Thịt bò xào xả ớt – Chili beef lemongrass",
+      "description": "Beef slices stir fried with fresh lemongrass, freshly chopped chili peppers, white onion, and green onion.",
+      "price_cents": 2400,
+      "price_note": "$21 lunch / $24 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Canh chua Cây Me – Tamarind Tree soup",
+      "description": "Fresh pineapple, bean sprouts, fresh tomato, and bac ha in seafood-tamarind broth topped with ngo-om and Vietnamese basil. Choice of catfish filet, shelled prawns, scallops, or combination.",
+      "price_cents": 2800,
+      "price_note": "$24 lunch / $28 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Canh chua chay – Vegetarian Tamarind Tree soup",
+      "description": "Fresh pineapple, bean sprouts, tomato, oyster mushroom, shiitake mushroom, and fried tofu in a vegetarian broth topped with ngo-om, Vietnamese basil, and green onion.",
+      "price_cents": 2400,
+      "price_note": "$20 lunch / $24 dinner",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Canh chay – Pagoda garden soup",
+      "description": "Chayote, carrot, shiitake mushroom, and fried tofu in vegetarian broth topped with green onion.",
+      "price_cents": 2300,
+      "price_note": "$20 lunch / $23 dinner",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún riêu – Shrimp patty noodles",
+      "description": "Vermicelli rice noodle in Sai Gon style tomato broth with house shrimp patty and fresh tomato served with fresh bean sprouts, shredded morning glory, and banana blossoms.",
+      "price_cents": 2000,
+      "price_note": "$18 lunch / $20 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Hủ tiếu bò kho – Beef stew noodles",
+      "description": "Vermicelli rice or egg noodle in beef stew served with fresh bean sprouts and basil. Also available dry style.",
+      "price_cents": 2000,
+      "price_note": "$18 lunch / $20 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún ốc – Escargot meatballs noodles",
+      "description": "Vermicelli rice noodle in tomato broth with escargot meatballs served with fresh bean sprouts, shredded morning glory, banana blossoms and ginger sauce.",
+      "price_cents": 2000,
+      "price_note": "$18 lunch / $20 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Hủ tiếu Mỹ Tho – Mỹ Tho noodles",
+      "description": "Vermicelli rice or egg noodle with seafood, pork slices, and ground pork in light broth served with tomato sauce, fresh bean sprouts and basil. Also available dry style.",
+      "price_cents": 2000,
+      "price_note": "$18 lunch / $20 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Hủ tiếu chay – Vegetarian noodles",
+      "description": "Rice noodle or egg noodle and fried tofu in vegetarian broth served with fresh bean sprouts and basil. Also available dry style.",
+      "price_cents": 2000,
+      "price_note": "$18 lunch / $20 dinner",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún chả cá chay – Oyster mushroom tomato noodle",
+      "description": "Vermicelli rice noodle with pan fried local tofu, sautéed oyster mushroom, morning glory, fresh can-nuoc (seasonal) in light tomato vegetarian broth topped with fresh dill.",
+      "price_cents": 2000,
+      "price_note": "$18 lunch / $20 dinner",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún chả cá – Fried fish tomato noodles",
+      "description": "Vermicelli rice noodle with pan fried catfish fillet, fried dill fish patty, and morning glory, can-nuoc (seasonal) in light tomato broth topped with fresh dill.",
+      "price_cents": 2050,
+      "price_note": "$17.50 lunch / $20.50 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún Mắm – Bạc Liêu seafood noodles",
+      "description": "Large round rice noodle in anchovy broth with seafood and pork slices served with fresh bean sprouts, shredded morning glory, and banana blossoms.",
+      "price_cents": 2050,
+      "price_note": "$17.50 lunch / $20.50 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún măng vịt – Bamboo duck noodles",
+      "description": "Vermicelli rice noodle with fresh and dried young bamboo shoots broth and tender duck served with shredded cabbage duck salad and ginger fish sauce.",
+      "price_cents": 2150,
+      "price_note": "$18.50 lunch / $21.50 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún măng gà – Bamboo chicken noodles",
+      "description": "Vermicelli rice noodle with fresh and dried young bamboo shoots broth and tender chicken served with shredded cabbage chicken salad and ginger fish sauce.",
+      "price_cents": 2050,
+      "price_note": "$17.50 lunch / $20.50 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún bò Huế – Huế spicy noodles",
+      "description": "Large round rice noodle in spicy broth with beef and pork slices, shrimp patty, and house meatball slices served with fresh bean sprouts, shredded morning glory, and banana blossoms.",
+      "price_cents": 2000,
+      "price_note": "$18 lunch / $20 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cháo dồi heo chiên – Lemongrass sausage rice soup",
+      "description": "Homemade fried lemongrass pork sausage in roasted rice soup with a touch of green onion and black pepper served with fried dough and fresh bean sprout.",
+      "price_cents": 2000,
+      "price_note": "$18 lunch / $20 dinner",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Phở – Pho noodle soups",
+      "description": "Rice noodle soups served with fresh bean sprouts, lime, Asian chili, and basil. Options: chicken, fried tofu, rare beef, well done beef, beef meatball, rare beef with tendon, well done beef with tendon, well done beef and tripe, rare beef and tripe, tendon and tripe.",
+      "price_cents": 1650,
+      "price_note": "$14.50 small / $16 large (lunch); $16.50 small / $18 large (dinner). Extra noodles/meat/soup/meatballs $3 each.",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún thịt gà xào xả ớt – Chili lemongrass chicken noodles",
+      "description": "Boneless chicken stir fried with fresh lemongrass, freshly chopped chili peppers, white onion served with mixed herb fish sauce over vermicelli rice noodles.",
+      "price_cents": 2100,
+      "price_note": "$18.50 lunch / $21 dinner; add $4 for platter",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún thịt bò lụi xã – Grilled lemongrass beef noodles",
+      "description": "Grilled lemongrass beef rolls served with mixed herb fish sauce over vermicelli rice noodles.",
+      "price_cents": 2100,
+      "price_note": "$18 lunch / $21 dinner; add $4 for platter",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún tôm xào xã ớt – Chili lemongrass prawns noodles",
+      "description": "Prawns stir fried with fresh lemongrass, freshly chopped chili peppers, white onion served with mixed herb fish sauce over vermicelli rice noodles.",
+      "price_cents": 2300,
+      "price_note": "$20 lunch / $23 dinner; add $4 for platter",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún đặc biệt – Tamarind Tree noodles",
+      "description": "Combination of skewered grilled pork and chicken, deep fried egg rolls, grilled shrimp on sugarcane, and grilled prawns served with mixed herb fish sauce over vermicelli rice noodles.",
+      "price_cents": 2400,
+      "price_note": "$21.50 lunch / $24 dinner; add $4 for platter",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún thịt nướng – Skewered grilled pork noodles",
+      "description": "Skewered grilled pork served with mixed herb fish sauce over vermicelli rice noodles.",
+      "price_cents": 2100,
+      "price_note": "$18 lunch / $21 dinner; add $4 for platter",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún thịt gà nướng – Skewered grilled chicken noodles",
+      "description": "Skewered grilled chicken served with mixed herb fish sauce over vermicelli rice noodles.",
+      "price_cents": 2100,
+      "price_note": "$18 lunch / $21 dinner; add $4 for platter",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún nem nướng Sài Gòn – Sài Gòn pork grill noodles",
+      "description": "Grilled pork meatballs served with peanut sauce over vermicelli rice noodles.",
+      "price_cents": 2100,
+      "price_note": "$18 lunch / $21 dinner; add $4 for platter",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún chả giò – Deep fried eggrolls noodles",
+      "description": "Deep fried eggrolls served with mixed herb fish sauce over vermicelli rice noodles.",
+      "price_cents": 2175,
+      "price_note": "$18.75 lunch / $21.75 dinner; add $4 for platter",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún đậu hủ xào xả ớt – Chili lemongrass tofu noodles",
+      "description": "Chili lemongrass tofu served with vegetarian soy sauce over vermicelli rice noodles.",
+      "price_cents": 2100,
+      "price_note": "$18.50 lunch / $21 dinner; add $4 for platter",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún đậu hủ nướng – Grilled lemongrass tofu noodles",
+      "description": "Grilled lemongrass tofu served with vegetarian soy sauce over vermicelli rice noodles.",
+      "price_cents": 2100,
+      "price_note": "$18 lunch / $21 dinner; add $4 for platter",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún nấm Tàu nướng – Grilled shiitake mushroom noodles",
+      "description": "Grilled shiitake mushrooms served with vegetarian soy sauce over vermicelli rice noodles.",
+      "price_cents": 2150,
+      "price_note": "$18.50 lunch / $21.50 dinner; add $4 for platter",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún chay đặc biệt – Grilled vegetarian noodles",
+      "description": "Combination of shiitake mushroom, tofu, okra seasoned with lemongrass and garlic served with vegetarian soy sauce over vermicelli rice noodles.",
+      "price_cents": 2400,
+      "price_note": "$21 lunch / $24 dinner; add $4 for platter",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún thịt nướng chả giò – Grilled pork and eggrolls noodles",
+      "description": "Skewered grilled pork and deep-fried eggrolls served with mixed herb fish sauce over vermicelli rice noodles.",
+      "price_cents": 2250,
+      "price_note": "$19.50 lunch / $22.50 dinner; add $4 for platter",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún thịt lụi Đà Nẵng – Đà Nẵng grilled pork noodles",
+      "description": "Đà Nẵng style grilled pork served with Da Nang sauce over vermicelli rice noodles.",
+      "price_cents": 2150,
+      "price_note": "$18.50 lunch / $21.50 dinner; add $4 for platter",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún thịt bò lụi xã – Chili lemongrass beef noodles",
+      "description": "Grilled lemongrass beef served with mixed herb fish sauce over vermicelli rice noodles.",
+      "price_cents": 2250,
+      "price_note": "$19.50 lunch / $22.50 dinner; add $4 for platter",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún chả Hà Nội – Hà Nội grilled pork noodles",
+      "description": "Grilled pork slices, pork patty, pickled kohlrabi, green papaya served in mixed herb fish sauce over vermicelli rice noodles.",
+      "price_cents": 2300,
+      "price_note": "$20 lunch / $23 dinner; add $4 for platter",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún bò lá lốt – Lá lốt beef roll noodles",
+      "description": "Beef roll wrapped in lá lốt leaves served with fresh pineapple anchovy sauce over vermicelli rice noodles.",
+      "price_cents": 2250,
+      "price_note": "$19.50 lunch / $22.50 dinner; add $4 for platter",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún chạo tôm – Grilled shrimp on sugarcane noodles",
+      "description": "Grilled shrimp on sugarcane served with peanut sauce over vermicelli rice noodles.",
+      "price_cents": 2400,
+      "price_note": "$21 lunch / $24 dinner; add $4 for platter",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bún tôm nướng – Grilled prawns noodles",
+      "description": "Grilled prawns served with mixed herb fish sauce over vermicelli rice noodles.",
+      "price_cents": 2300,
+      "price_note": "$20 lunch / $23 dinner; add $4 for platter",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "cocktail",
+      "name": "Lychee martini",
+      "style": "martini",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Banana blossom colada",
+      "style": "tropical",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Lemongrass martini",
+      "style": "martini",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Classic mojito",
+      "style": "mojito",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Pineapple mojito",
+      "style": "mojito",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Roasted chili martini",
+      "style": "martini",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Palm coconut martini",
+      "style": "martini",
+      "glass_cents": 1700,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Dead rabbit",
+      "style": "whiskey cocktail",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Tangerine martini (seasonal)",
+      "style": "martini",
+      "glass_cents": 1650,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Nail glitter",
+      "style": "whiskey cocktail",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Long Provincial tea",
+      "style": "long island style",
+      "glass_cents": 2050,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Tropical fruit cocktail",
+      "style": "tropical punch",
+      "glass_cents": 1950,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Absent-minded",
+      "style": "absinthe cocktail",
+      "glass_cents": 1850,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Spicy watermelon martini (seasonal)",
+      "style": "martini",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Café sửa Buì Vịên",
+      "style": "coffee cocktail",
+      "glass_cents": 1550,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Bamboo",
+      "style": "cognac cocktail",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Kumquat crush (seasonal)",
+      "style": "gin cocktail",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Pandan martini",
+      "style": "martini",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Basil lemon drop",
+      "style": "lemon drop",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Lychee foam",
+      "style": "sparkling cocktail",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Sparkling Tamarind",
+      "style": "sparkling cocktail",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Passion fruit pineapple fizz",
+      "style": "sparkling cocktail",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Sapporo",
+      "style": "lager",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": "Japan",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Tsingtao",
+      "style": "lager",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": "China",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Heineken",
+      "style": "lager",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": "Netherlands",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Corona",
+      "style": "lager",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": "Mexico",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Budweiser",
+      "style": "lager",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": "USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "sake",
+      "name": "Kikkoman Plum",
+      "style": "plum sake",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": "Japan",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "sake",
+      "name": "Nigori Coarse",
+      "style": "nigori",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": "Japan",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "sake",
+      "name": "Hakutsura Excellent",
+      "style": "junmai",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": "Japan",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "sake",
+      "name": "Joto One Cup",
+      "style": "futsu-shu",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": "Japan",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Coconut juice",
+      "style": "non-alcoholic",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    }
+  ]
+}
