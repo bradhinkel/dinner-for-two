@@ -1,4 +1,5 @@
 "use client";
+import { useState } from "react";
 import type { ComposedEvening } from "@/types";
 import { usd, type EveningHeader } from "@/lib/api";
 
@@ -31,6 +32,7 @@ export function EveningCard({
   onShare: () => void;
 }) {
   const { header, rationale, evening, status } = state;
+  const [menuOpen, setMenuOpen] = useState(false);
   const meta = [tierStr(header.price_tier), header.cuisine, header.neighborhood]
     .filter(Boolean)
     .join(" · ");
@@ -79,12 +81,25 @@ export function EveningCard({
         {evening && evening.courses.length > 0 && (
           <div className="mt-5">
             <hr className="hairline" />
-            <div className="mt-3 flex items-baseline justify-between">
+            <button
+              onClick={() => setMenuOpen((o) => !o)}
+              aria-expanded={menuOpen}
+              className="mt-3 flex w-full items-baseline justify-between text-left"
+            >
               <span className="font-serif text-[22px] italic text-ink">The menu</span>
-              <span className="label">
+              <span className="label flex items-center gap-1.5">
                 {evening.courses.length} courses · for two
+                <span
+                  aria-hidden
+                  className={`inline-block text-[13px] text-oxblood transition-transform ${
+                    menuOpen ? "rotate-90" : ""
+                  }`}
+                >
+                  ›
+                </span>
               </span>
-            </div>
+            </button>
+            {menuOpen && (
             <ul className="mt-2">
               {evening.courses.map((c, i) => (
                 <li
@@ -117,6 +132,7 @@ export function EveningCard({
                 </li>
               ))}
             </ul>
+            )}
           </div>
         )}
 
