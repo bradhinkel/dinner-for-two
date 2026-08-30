@@ -14,7 +14,8 @@
     "liveness": "node scripts/liveness.mjs",
     "ingest": "tsx src/pipeline/ingest.ts",
     "enrich": "tsx src/pipeline/enrich.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "discover": "tsx src/pipeline/discover.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.65.0",

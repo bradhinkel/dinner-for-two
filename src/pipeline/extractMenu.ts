@@ -118,23 +118,39 @@ export async function extractMenu(rawText: string, meta: ExtractMeta): Promise<M
 const UA =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36";
 
+// Identify an image by its magic bytes. Content-type headers lie (CDNs serve webp
+// labeled image/jpeg, or octet-stream) and Anthropic validates the actual bytes, so
+// the sniffed type is authoritative. Null = unknown or unsupported (avif/heic/svg/
+// an HTML error page) — attaching those 400s the whole request.
+function sniffImageType(buf: Buffer): string | null {
+  if (buf.length < 12) return null;
+  if (buf[0] === 0xff && buf[1] === 0xd8 && buf[2] === 0xff) return "image/jpeg";
+  if (buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4e && buf[3] === 0x47) return "image/png";
+  if (buf.toString("ascii", 0, 4) === "GIF8") return "image/gif";
+  if (buf.toString("ascii", 0, 4) === "RIFF" && buf.toString("ascii", 8, 12) === "WEBP") return "image/webp";
+  return null;
+}
+
 // Download an image to a base64 block. URL-source images are fetched by Anthropic's
 // server, which 400s on hosts with hotlink protection / odd headers (e.g. some CDNs);
-// fetching the bytes ourselves (with a browser UA) is host-independent. Returns null
-// on failure or if too large (>4.5MB encoded — under the 5MB/image cap) so the caller
-// can fall back to a URL source.
-async function imageBlockFromUrl(url: string): Promise<any | null> {
+// fetching the bytes ourselves (with a browser UA) is host-independent. Returns
+// "skip" when the image must not be attached at all — unsupported format, or a host
+// that refuses even our browser-UA fetch (Anthropic's fetch fares no better, and a
+// URL fallback 400s the WHOLE request, killing sibling images). Returns null only
+// for oversize (>4.5MB encoded — under the 5MB/image cap), where a URL source may
+// still work because Anthropic fetches and budgets the bytes itself.
+async function imageBlockFromUrl(url: string): Promise<any | "skip" | null> {
   try {
     const res = await fetch(url, { headers: { "User-Agent": UA, Referer: new URL(url).origin }, redirect: "follow" });
-    if (!res.ok) return null;
-    const ct = (res.headers.get("content-type") || "").split(";")[0]!.trim();
-    if (!/^image\/(png|jpe?g|gif|webp)$/.test(ct)) return null;
+    if (!res.ok) return "skip";
     const buf = Buffer.from(await res.arrayBuffer());
+    const media_type = sniffImageType(buf);
+    if (!media_type) return "skip";
     const data = buf.toString("base64");
     if (data.length > 4_500_000) return null;
-    return { type: "image", source: { type: "base64", media_type: ct, data } };
+    return { type: "image", source: { type: "base64", media_type, data } };
   } catch {
-    return null;
+    return "skip";
   }
 }
 
@@ -152,8 +168,9 @@ export async function extractMenuFromVision(sources: VisionSource[], meta: Extra
       });
     } else if (s.kind === "image_url" && s.url) {
       // Prefer fetching the bytes ourselves (host-independent); fall back to URL source.
-      const block = (await imageBlockFromUrl(s.url)) ?? { type: "image", source: { type: "url", url: s.url } };
-      content.push(block);
+      const block = await imageBlockFromUrl(s.url);
+      if (block === "skip") continue;
+      content.push(block ?? { type: "image", source: { type: "url", url: s.url } });
     }
   }
   if (!content.length) throw new Error("no usable vision sources");
