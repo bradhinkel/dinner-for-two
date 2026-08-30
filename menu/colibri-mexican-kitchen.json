@@ -1,0 +1,428 @@
+{
+  "restaurant": "Colibri Mexican Kitchen",
+  "neighborhood": "",
+  "cuisine": "Mexican",
+  "venue_format": "full-menu",
+  "menu_completeness": "full",
+  "source_url": "https://colibrikitchenseattle.com/menu/",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "static",
+  "extraction_method": "html (rendered)",
+  "notes": "Captured lunch, dinner, and happy hour menus in full. Lunch includes breakfast-style dishes served until 3 PM. Happy Hour runs daily 3–6 PM. No extensive bottle wine list present; only cocktail and draft beer happy hour beverages captured.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Chips & Salsa (Lunch)",
+      "description": "Freshly fried chips served with housemade salsa roja.",
+      "price_cents": 499,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Guacamole (Lunch)",
+      "description": "Fresh Hass avocados mashed with lime juice, onions, tomatoes, cilantro, and a pinch of salt. Served with house tortilla chips.",
+      "price_cents": 799,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Taquitos (Lunch)",
+      "description": "Crispy mini corn tortillas filled with shredded chicken or shredded beef. Served with guacamole and sour cream.",
+      "price_cents": 1099,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Nachos Colibrí (Lunch)",
+      "description": "Corn tortilla chips layered with beans, melted cheese, and choice of ground beef, shredded beef, or chicken. Topped with sour cream, guacamole, onions, and tomatoes. Add Asada or Pork +$6.00.",
+      "price_cents": 1399,
+      "price_note": "Add Asada or Pork +$6.00",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Quesadilla (Lunch)",
+      "description": "Flour tortilla served with guacamole and sour cream. Choice of ground beef, shredded beef, or chicken. Add Asada or Pork +$6.00.",
+      "price_cents": 1299,
+      "price_note": "Add Asada or Pork +$6.00",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chilaquiles",
+      "description": "Crispy fried tortilla chips sautéed in housemade green or red sauce, topped with sour cream, queso fresco, and sliced onions. Served with rice and beans.",
+      "price_cents": 1699,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Breakfast Burrito",
+      "description": "Flour tortilla wrapped and filled with eggs, chorizo, bell peppers, and onions. Topped with red sauce and melted cheese.",
+      "price_cents": 1899,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chorizo Huevos",
+      "description": "Scrambled eggs mixed with Mexican sausage and pico de gallo. Served with rice and beans.",
+      "price_cents": 1799,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Huevos a la Mexicana",
+      "description": "Scrambled eggs with tomatoes, onions, and chile verde. Served with rice and beans.",
+      "price_cents": 1799,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Huevos Rancheros",
+      "description": "Two eggs over-easy, topped with red sauce and melted cheese. Served with rice and beans.",
+      "price_cents": 1899,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chile Relleno",
+      "description": "One poblano pepper stuffed with cheese, dipped in egg batter, fried, and topped with house sauce. Served with rice and beans.",
+      "price_cents": 1699,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Torta de Pierna",
+      "description": "Toasted bolillo roll filled with shredded pork, sour cream, lettuce, tomato, onion, avocado, and jalapeños. Served with French fries.",
+      "price_cents": 1850,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Fajitas (Lunch)",
+      "description": "Choice of grilled chicken or steak sautéed with bell peppers and onions. Served with rice, beans, sour cream, guacamole, and warm tortillas.",
+      "price_cents": 2099,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Chips & Salsa (Dinner)",
+      "description": "Freshly fried chips with housemade salsa.",
+      "price_cents": 699,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Guacamole (Dinner)",
+      "description": "Avocados mashed with lime juice, onions, tomatoes, cilantro, and salt. Served with tortilla chips.",
+      "price_cents": 899,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Queso Dip (Dinner)",
+      "description": "Creamy blend of Oaxaca cheese. Served with tortilla chips. Add Chorizo +$6.00.",
+      "price_cents": 1299,
+      "price_note": "Add Chorizo +$6.00",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Nachos Colibrí (Dinner)",
+      "description": "Tortilla chips layered with beans, melted cheese, choice of meat, sour cream, guacamole, jalapeños, onions, and tomatoes. Add Asada or Pork +$6.00.",
+      "price_cents": 1799,
+      "price_note": "Add Asada or Pork +$6.00",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Vampiros",
+      "description": "Two corn tostadas with melted cheese and topped with choice of asada or chorizo.",
+      "price_cents": 1699,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Mar y Tierra",
+      "description": "Grilled steak or chicken paired with garlic prawns. Served with rice, beans, guacamole, pico de gallo, and sour cream.",
+      "price_cents": 3300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Carne Asada",
+      "description": "Flame-broiled skirt steak served with rice and beans, one enchilada, guacamole, pico de gallo, and cactus salad.",
+      "price_cents": 2999,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tacos al Carbon",
+      "description": "Three marinated corn tortillas filled with grilled steak or chicken, onions, tomatoes, and cilantro. Served with guacamole and beans.",
+      "price_cents": 2799,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pork Carnitas",
+      "description": "Slow-roasted pork shoulder served with rice, beans, and guacamole.",
+      "price_cents": 2900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pollo Chipotle",
+      "description": "Tender grilled chicken breast strips and mushrooms simmered in a creamy, smoky chipotle sauce. Served with rice and beans.",
+      "price_cents": 2900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Camarones a la Diabla",
+      "description": "Sautéed prawns and mushrooms in a spicy or mild housemade red sauce. Served with rice and salad.",
+      "price_cents": 2799,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Camarones al Ajillo",
+      "description": "Prawns and mushrooms sautéed in garlic butter. Served with rice and salad.",
+      "price_cents": 2799,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Fish or Shrimp Tacos",
+      "description": "Three grilled fish or prawn tacos with pico de gallo, cabbage, and creamy yogurt dressing. Served with rice and beans.",
+      "price_cents": 2799,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Burrito del Mar",
+      "description": "Fish and prawns wrapped in a soft tortilla with pico de gallo, cheese, and chipotle sauce. Served with rice and beans.",
+      "price_cents": 2599,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Queso Dip (Happy Hour)",
+      "description": "Creamy blend of Oaxaca cheese. Served with house chips. Add Chorizo +$6.00.",
+      "price_cents": 800,
+      "price_note": "Happy Hour only, daily 3–6 PM. Add Chorizo +$6.00",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Nachos Colibrí (Happy Hour)",
+      "description": "Corn tortilla chips layered with beans, melted cheese, and choice of ground beef, shredded chicken, or shredded beef. Topped with sour cream, guacamole, jalapeños, onions, and tomatoes.",
+      "price_cents": 800,
+      "price_note": "Happy Hour only, daily 3–6 PM",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Quesadilla (Happy Hour)",
+      "description": "Flour tortilla served with sour cream and choice of ground beef, shredded chicken, or shredded beef. Add Asada +$6.00.",
+      "price_cents": 800,
+      "price_note": "Happy Hour only, daily 3–6 PM. Add Asada +$6.00",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Taquitos (Happy Hour)",
+      "description": "Crispy mini corn tortillas rolled and filled with chicken. Served with sour cream and guacamole.",
+      "price_cents": 800,
+      "price_note": "Happy Hour only, daily 3–6 PM",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Wings (Happy Hour)",
+      "description": "Traditional-style chicken wings tossed in mango habanero sauce.",
+      "price_cents": 800,
+      "price_note": "Happy Hour only, daily 3–6 PM",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Tacos de la Calle (Happy Hour)",
+      "description": "Two tacos filled with pollo asado or carnitas.",
+      "price_cents": 800,
+      "price_note": "Happy Hour only, daily 3–6 PM",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "cocktail",
+      "name": "Colibrí Margarita",
+      "style": "Margarita",
+      "glass_cents": 850,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Well Drinks",
+      "style": "Well cocktail",
+      "glass_cents": 750,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Draft Beer",
+      "style": "Draft — Modelo Especial, Modelo Negra, Bodhizafa",
+      "glass_cents": 650,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Draft Mug",
+      "style": "Large draft mug — Modelo Especial, Modelo Negra, Bodhizafa",
+      "glass_cents": 1200,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    }
+  ]
+}

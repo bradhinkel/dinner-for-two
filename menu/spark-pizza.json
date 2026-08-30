@@ -1,0 +1,839 @@
+{
+  "restaurant": "Spark Pizza",
+  "neighborhood": "Redmond",
+  "cuisine": "Pizza",
+  "venue_format": "full-menu",
+  "menu_completeness": "full",
+  "source_url": "https://www.sparkpizzaredmond.com/menus",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Full menu captured including pizzas (Classic, Legend, Special, NY 18\", Detroit Style), salads, appetizers, kids menu, desserts, cocktails, beer/cider, wine by the glass, and happy hour. Bottle wine list skipped beyond by-the-glass pricing; add-ons and dipping sauces captured as notes rather than individual dishes.",
+  "dishes": [
+    {
+      "course_type": "entree",
+      "name": "Honey & Spice & Everything Nice",
+      "description": "Tomato Sauce, Pepperoni Cups, Basil, Ferndale Mozzarella, Spicy Honey, Parsley",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "The Classic Margherita",
+      "description": "Tomato Sauce, Ferndale Mozzarella, Basil. Substitute Burrata +$4.",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Homage to Frankie's",
+      "description": "Tomato Sauce, Shredded Mozzarella, Italian Sausage, Pepperoni Cups, Basil, Pickled Peppers, Cremini Mushrooms, Red Onions",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "The Fun-Gal",
+      "description": "Mix of Sno-Valley Local Mushrooms, Confit Garlic Base, Chili Flake, Thyme, Fontinella, Fior Di Latte, Crispy Garlic",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Turf & Turf (Meat Lovers)",
+      "description": "Tomato Sauce, Ferndale Mozzarella, Pepperoni, Sausage, Prosciutto Cotto, Bacon, Basil",
+      "price_cents": 2500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Buffy the Vegetarian Slayer",
+      "description": "Sundried Tomato Pesto Base, Ferndale Mozzarella, Shaved Garlic, Artichokes, Roasted Red Bell Peppers, Black Olives, Basil, Oregano, Parsley, Pickled Red Onions",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Fire in the Hole",
+      "description": "Tomato Sauce, House-Made Chicken Sausage, Ferndale Mozzarella, Onion, Calabrian Chili, Basil, Chili Oil, Mama Lil's Peppers, Broccoli Rabe, Parsley. Spicy.",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "The Sardinian",
+      "description": "Confit Garlic Base, Ferndale Mozzarella, Red Onion, Prosciutto Cotto, Pineapple, Jalapeno Sherry Bacon Jam, Parsley. Spicy.",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Mama Mia!",
+      "description": "Confit Garlic Base, Fresh Garlic, Ferndale Mozzarella, Mama Lil's Peppers, Italian Sausage, Rosemary Sherry Vinegar Reduction, Parsley, Chili Flake, Thyme. Spicy.",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Princess Peach",
+      "description": "Garlic Base, Peaches, Prosciutto Ruliano, Burrata, Spicy Honey, Micro Basil, Thyme",
+      "price_cents": 2800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Children of the Corn",
+      "description": "Corn Puree, Oaxaca Cheese, Cotija, Roasted Corn, Shishito Peppers, Parmesan, Tomatillo Salsa, Micro Cilantro, Espelette",
+      "price_cents": 2500,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lamb! Bam! Thank You Ma'am!",
+      "description": "Confit Garlic Base, Ferndale Mozzarella, Feta, Uli's Merguez Sausage (Lamb and Beef), Pickled Red Onions, Tzatziki Sauce, Mint",
+      "price_cents": 2800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Everyday I'm Trufflin'",
+      "description": "Black Truffle Puree, Chopped Truffles, Yukon Gold Potatoes, Truffle Oil, Parmesan, Parsley. Pro Tip: Add Burrata +$8.",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "La Catrina",
+      "description": "Garlic Base, Cotija, Oaxaca, Marinated Skirt Steak, Pico De Gallo, Pickled Red Onions, Cilantro, Lime",
+      "price_cents": 2800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "The City Cheese (NY 18\")",
+      "description": "Sunday only, dine-in only, limited quantity. House Red Sauce, Shaved Garlic, Mozzarella, Oregano, Chili Flakes, Parmesan",
+      "price_cents": 2800,
+      "price_note": "Sunday only, dine-in only",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "King Kong Pepp (NY 18\")",
+      "description": "Sunday only, dine-in only, limited quantity. House Red Sauce, Mozzarella, Pepperoni, Shaved Garlic, Oregano, Thyme, Chili Flakes. Add Spicy Honey +$2.",
+      "price_cents": 3000,
+      "price_note": "Sunday only, dine-in only",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Little Italy's Bianca (NY 18\")",
+      "description": "Sunday only, dine-in only, limited quantity. Classic White Pie: Olive Oil, Shaved Garlic, Mozzarella, Ricotta, Thyme, Oregano, Chili Flakes",
+      "price_cents": 3000,
+      "price_note": "Sunday only, dine-in only",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Motor City Pepperoni (Detroit Style)",
+      "description": "Tuesday–Saturday, dine-in only, limited quantity, no add-ons. Tomato Sauce, Wisconsin Brick Cheese, Pepperoni Cups, Garlic, Thyme, Oregano, Chili Flakes",
+      "price_cents": 2400,
+      "price_note": "Tuesday–Saturday, dine-in only",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "8-Mile Cheese (Detroit Style)",
+      "description": "Tuesday–Saturday, dine-in only, limited quantity, no add-ons. Tomato Sauce, Wisconsin Brick Cheese, Garlic, Thyme, Oregano, Chili Flakes",
+      "price_cents": 2200,
+      "price_note": "Tuesday–Saturday, dine-in only",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Traditional Caesar",
+      "description": "Romaine, House Caesar Dressing, Garlic Croutons, Boquerones",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Chopped Wedge",
+      "description": "Chopped Iceberg Lettuce, Maytag Bleu Cheese Dressing, Cherry Tomatoes, Red Onions, Candied Bacon, Gorgonzola",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Drop Those BEETS",
+      "description": "Smoked Braised Beets, Arugula, Goat Cheese, Hazelnuts, Pickled Onions, Orange-Thyme Vinaigrette",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Not Your Grandma's (Meat) Balls",
+      "description": "3 Big Veal, Pork & Beef Meatballs, Parmesan, Spicy Tomato Sauce, House Focaccia Bread. Add meatball +$4.",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "The Burrata",
+      "description": "Burrata Di Andria, Pistachio Crémeux, Crispy Garlic, Pine Nuts, Spicy Honey, Espelette, Micro Basil, House Focaccia Bread",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Pickles, Pickles, Pickles",
+      "description": "Rotating Mix of Farmers Market Vegetables, Calabrian Romesco",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Kids Cheese Pizza",
+      "description": "Kids cheese pizza",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Kids Pepperoni Pizza",
+      "description": "Kids pepperoni pizza",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chedda Believe It!",
+      "description": "White Cheddar Mac N' Cheese Topped with Rustic Garlic Bread Crumbs. Add bacon +$4, add chicken +$4.",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pasta With Marinara",
+      "description": "Kids pasta with marinara sauce",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pasta With Butter And Cheese",
+      "description": "Kids pasta with butter and cheese",
+      "price_cents": 700,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Butterscotch Budino",
+      "description": "Butterscotch Pudding, Woodblock Barrel Pick Whiskey Caramel, Hazelnuts, Chantilly. Contains less than 1% alcohol by weight. Contains nuts.",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Earl Grey Cheesecake",
+      "description": "Brulee'd Cheesecake with Blackberry Sauce",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Rotating Olympic Mountain Ice Cream and Sorbet",
+      "description": "Rotating selection of Olympic Mountain Ice Cream and Sorbet",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Madame Marge (Happy Hour Pizza)",
+      "description": "Happy Hour item (Tue–Sun 3–5pm, dine-in only). Mozzarella, Basil, Tomato Sauce. Vegetarian, vegan-modifiable.",
+      "price_cents": 1500,
+      "price_note": "Happy hour only",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Feelin' Peppi (Happy Hour Pizza)",
+      "description": "Happy Hour item (Tue–Sun 3–5pm, dine-in only). Pepperoni Cups, Tomato Sauce, Mozzarella, Spicy Honey.",
+      "price_cents": 1600,
+      "price_note": "Happy hour only",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "The Happy-Gal (Happy Hour Pizza)",
+      "description": "Happy Hour item (Tue–Sun 3–5pm, dine-in only). Cremini Mushrooms, Garlic Confit, Fontinella, Mozzarella, Pecorino, Crispy Garlic, Chile Flake. Vegetarian.",
+      "price_cents": 1500,
+      "price_note": "Happy hour only",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "cocktail",
+      "name": "Walk the Block",
+      "style": "stirred whiskey cocktail",
+      "glass_cents": 1900,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Lost in Tijuana",
+      "style": "margarita riff",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Margarita",
+      "style": "classic margarita",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Negroni",
+      "style": "classic negroni",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Old Fashioned",
+      "style": "classic old fashioned",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Red Sangria",
+      "style": "sangria",
+      "glass_cents": 1300,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Choose Your Own Mule",
+      "style": "moscow mule riff",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Rainier",
+      "style": "american lager",
+      "glass_cents": 500,
+      "bottle_cents": null,
+      "region": "Pacific Northwest",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Lost Coast Tangerine Wheat",
+      "style": "wheat beer",
+      "glass_cents": 600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "ILK (Rotating Selection)",
+      "style": "rotating",
+      "glass_cents": 1000,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Fast Fashion Rotating IPA",
+      "style": "IPA",
+      "glass_cents": 1000,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Obec Czech Granat Amber",
+      "style": "amber ale",
+      "glass_cents": 900,
+      "bottle_cents": null,
+      "region": "Czech",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Pfriem Japanese Lager",
+      "style": "lager",
+      "glass_cents": 900,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Chainline Polaris Pilsner",
+      "style": "pilsner",
+      "glass_cents": 700,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Georgetown Bodhizafa IPA",
+      "style": "IPA",
+      "glass_cents": 700,
+      "bottle_cents": null,
+      "region": "Seattle, WA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Wheelie Pop Powerslide Stout",
+      "style": "stout",
+      "glass_cents": 800,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Watt's Leafcutter Kolsch",
+      "style": "kölsch",
+      "glass_cents": 900,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Stoup NW Red",
+      "style": "red ale",
+      "glass_cents": 900,
+      "bottle_cents": null,
+      "region": "Pacific Northwest",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Stoup Bavarian Hefe",
+      "style": "hefeweizen",
+      "glass_cents": 800,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Postdoc Hydrogen Blonde",
+      "style": "blonde ale",
+      "glass_cents": 600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Postdoc (Rotating Selection) Sour",
+      "style": "sour ale",
+      "glass_cents": 600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Paulaner Grapefruit Radler",
+      "style": "radler",
+      "glass_cents": 700,
+      "bottle_cents": null,
+      "region": "Germany",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Pacifico",
+      "style": "mexican lager",
+      "glass_cents": 500,
+      "bottle_cents": null,
+      "region": "Mexico",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Red Cap Cider",
+      "style": "cider",
+      "glass_cents": 1000,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Off Set-Off Dry Cider",
+      "style": "off-dry cider",
+      "glass_cents": 800,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Ghostfish (Rotating Selection)",
+      "style": "gluten-free rotating",
+      "glass_cents": 800,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Athletic Brewing N/A Beer",
+      "style": "non-alcoholic beer",
+      "glass_cents": 600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "La Luca Prosecco",
+      "style": "sparkling / prosecco",
+      "glass_cents": 1200,
+      "bottle_cents": 4500,
+      "region": "Veneto, IT",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Santa Margherita Pinot Grigio",
+      "style": "white / pinot grigio",
+      "glass_cents": 1500,
+      "bottle_cents": 5500,
+      "region": "Alto Adige, IT",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Viberti Filebasse Chardonnay",
+      "style": "white / chardonnay",
+      "glass_cents": 1500,
+      "bottle_cents": 5500,
+      "region": "Piemonte, IT",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Flowerhead Rosé",
+      "style": "rosé",
+      "glass_cents": 1200,
+      "bottle_cents": 4500,
+      "region": "Columbia Valley, WA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Delille Chaleur Blanc",
+      "style": "white blend",
+      "glass_cents": 1500,
+      "bottle_cents": 5500,
+      "region": "Columbia Valley, WA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Spark's Select White",
+      "style": "white / house select",
+      "glass_cents": 1000,
+      "bottle_cents": 3500,
+      "region": "IT",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Spark's Select Red (Barbera)",
+      "style": "red / barbera",
+      "glass_cents": 1000,
+      "bottle_cents": 3500,
+      "region": "IT",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Gorman Tuscan Style Red Blend",
+      "style": "red blend",
+      "glass_cents": 1200,
+      "bottle_cents": 4500,
+      "region": "Columbia Valley, WA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Delille GSM",
+      "style": "red / GSM blend",
+      "glass_cents": 1200,
+      "bottle_cents": 4500,
+      "region": "Columbia Valley, WA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Illahe Cuvee Miette Pinot Noir",
+      "style": "red / pinot noir",
+      "glass_cents": 1400,
+      "bottle_cents": 5000,
+      "region": "Willamette Valley, OR",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Monkey Wrench Cabernet",
+      "style": "red / cabernet sauvignon",
+      "glass_cents": 1600,
+      "bottle_cents": 6000,
+      "region": "Columbia Valley, WA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Recess Mood Drink - Watermelon Mojito or Island Spritz",
+      "style": "zero-proof mood drink",
+      "glass_cents": 1000,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    }
+  ]
+}

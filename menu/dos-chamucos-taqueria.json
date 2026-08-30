@@ -1,0 +1,565 @@
+{
+  "restaurant": "Dos Chamucos Taqueria",
+  "neighborhood": "",
+  "cuisine": "Mexican",
+  "venue_format": "full-menu",
+  "menu_completeness": "full",
+  "source_url": "https://www.doschamucos.com/main-menu/#",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "static",
+  "extraction_method": "html (rendered)",
+  "notes": "Full menu captured including tacos & plates, chamuco bites, breakfast burritos (served 9 AM–1 PM), wings with pricing matrix, desserts, aguas frescas, margaritas, bottled/draft beer, and non-alcoholic beverages. Happy hour pricing noted but not itemized as separate dishes.",
+  "dishes": [
+    {
+      "course_type": "plate",
+      "name": "Street Taco",
+      "description": "Cilantro, onions and salsas. Choice of protein.",
+      "price_cents": 375,
+      "price_note": "Per taco; +$0.50/taco for Grilled Steak",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "3 Street Tacos with Rice & Beans",
+      "description": "Three street tacos with cilantro, onions and salsas, served with rice and beans.",
+      "price_cents": 1475,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Burrito",
+      "description": "Rice, beans, cheese, pico de gallo and salsas. Choice of protein.",
+      "price_cents": 1475,
+      "price_note": "+$1 for Grilled Steak",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bowl",
+      "description": "Rice, beans, cheese, lettuce, sour cream, pico de gallo and salsas. Choice of protein.",
+      "price_cents": 1475,
+      "price_note": "+$1 for Grilled Steak",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Torta",
+      "description": "Sandwich with lettuce, toasted cheese, pico de gallo, jalapeños, served with fries.",
+      "price_cents": 1450,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Quesadilla",
+      "description": "Toasted cheese, flour tortilla and salsas.",
+      "price_cents": 1250,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "2 Gringa Quesa-Taco",
+      "description": "Two corn tortilla quesa-tacos with toasted cheese, cilantro, onions and salsas.",
+      "price_cents": 1350,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Nachos",
+      "description": "Cheese, beans, pico de gallo, jalapeños.",
+      "price_cents": 1475,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Nacho Fries",
+      "description": "Fries topped with cheese, pico de gallo and jalapeños.",
+      "price_cents": 1425,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Beef Birria Tacos",
+      "description": "Two tacos loaded with cheese, served with consomé and rice.",
+      "price_cents": 1550,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Chipotle Shrimp Tacos",
+      "description": "Two chipotle shrimp tacos served with rice, black beans and pico de gallo.",
+      "price_cents": 1550,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Chicken Taquitos",
+      "description": "Three taquitos with cheese, pico de gallo, guacamole, sour cream and salsas, accompanied with rice and beans.",
+      "price_cents": 1525,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Chips and Guacamole",
+      "description": "House-made chips served with guacamole.",
+      "price_cents": 675,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Chips and Cheese Dip",
+      "description": "House-made chips served with cheese dip.",
+      "price_cents": 675,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Fries",
+      "description": "Classic french fries.",
+      "price_cents": 350,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Chips and Salsas",
+      "description": "House-made chips served with salsas.",
+      "price_cents": 450,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Takis Esquite",
+      "description": "Corn in a cup with sour cream, mayo, cotija cheese, Tajín, lime juice and Takis on top. Available in Habanero or Chipotle.",
+      "price_cents": 875,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Breakfast Burrito — One",
+      "description": "Single breakfast burrito with eggs, cheese, potato and gravy. Served daily 9 AM–1 PM. Choice of protein: bacon, steak, al pastor, chorizo, or poblano rajas (veggie).",
+      "price_cents": 600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Breakfast Burrito — Two",
+      "description": "Two breakfast burritos with eggs, cheese, potato and gravy. Served daily 9 AM–1 PM. Choice of protein: bacon, steak, al pastor, chorizo, or poblano rajas (veggie).",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Wings — 5 pc",
+      "description": "5 wings with choice of one flavor: Lemon Pepper, Mango Habanero, Jalapeño Tamarindo, BBQ del Chamuco, Diablo Buffalo, or Al Pastorcito.",
+      "price_cents": 900,
+      "price_note": "Wings only $9.00; with fries $11.25",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Wings — 10 pc",
+      "description": "10 wings with choice of flavors (one per 5 wings): Lemon Pepper, Mango Habanero, Jalapeño Tamarindo, BBQ del Chamuco, Diablo Buffalo, or Al Pastorcito.",
+      "price_cents": 1650,
+      "price_note": "Wings only $16.50; with fries $18.50",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Wings — 15 pc",
+      "description": "15 wings with choice of flavors (one per 5 wings): Lemon Pepper, Mango Habanero, Jalapeño Tamarindo, BBQ del Chamuco, Diablo Buffalo, or Al Pastorcito.",
+      "price_cents": 2275,
+      "price_note": "Wings only $22.75; with fries $25.25",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Wings — 20 pc",
+      "description": "20 wings with choice of flavors (one per 5 wings): Lemon Pepper, Mango Habanero, Jalapeño Tamarindo, BBQ del Chamuco, Diablo Buffalo, or Al Pastorcito.",
+      "price_cents": 2750,
+      "price_note": "Wings only $27.50; with fries $30.50",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Empanadas",
+      "description": "Sweet pastry empanadas.",
+      "price_cents": 600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Churros",
+      "description": "Classic churros.",
+      "price_cents": 600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "cocktail",
+      "name": "House Margarita",
+      "style": "Margarita — 100% agave",
+      "glass_cents": 1095,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Mango Margarita",
+      "style": "Margarita — 100% agave",
+      "glass_cents": 1195,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Strawberry Margarita",
+      "style": "Margarita — 100% agave",
+      "glass_cents": 1195,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Cadillac Margarita",
+      "style": "Margarita — 100% agave, premium",
+      "glass_cents": 1350,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Mezcal Margarita",
+      "style": "Margarita — 100% agave, mezcal base",
+      "glass_cents": 1400,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Jalapeño Margarita",
+      "style": "Margarita — 100% agave, spicy",
+      "glass_cents": 1250,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Jalapeño & Mango Chamoy Margarita",
+      "style": "Margarita — 100% agave, chamoy",
+      "glass_cents": 1325,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Corona",
+      "style": "Lager — bottle",
+      "glass_cents": 700,
+      "bottle_cents": null,
+      "region": "Mexico",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Corona Light",
+      "style": "Light Lager — bottle",
+      "glass_cents": 700,
+      "bottle_cents": null,
+      "region": "Mexico",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Pacífico",
+      "style": "Lager — bottle",
+      "glass_cents": 700,
+      "bottle_cents": null,
+      "region": "Mexico",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Tecate",
+      "style": "Lager — bottle",
+      "glass_cents": 700,
+      "bottle_cents": null,
+      "region": "Mexico",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Estrella",
+      "style": "Lager — bottle",
+      "glass_cents": 700,
+      "bottle_cents": null,
+      "region": "Mexico",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Coors Light",
+      "style": "Light Lager — bottle",
+      "glass_cents": 700,
+      "bottle_cents": null,
+      "region": "USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Seltzer",
+      "style": "Hard seltzer — bottle",
+      "glass_cents": 700,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Michelada",
+      "style": "Beer cocktail — bottle beer with lime, salt, hot sauce",
+      "glass_cents": 950,
+      "bottle_cents": null,
+      "region": "Mexico",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Mango Michelada",
+      "style": "Beer cocktail — mango variant",
+      "glass_cents": 1050,
+      "bottle_cents": null,
+      "region": "Mexico",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Negra Modelo",
+      "style": "Dark Lager — draft",
+      "glass_cents": 700,
+      "bottle_cents": null,
+      "region": "Mexico",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Modelo Especial",
+      "style": "Lager — draft",
+      "glass_cents": 700,
+      "bottle_cents": null,
+      "region": "Mexico",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Hazy IPA",
+      "style": "Hazy IPA — draft",
+      "glass_cents": 800,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Space Dust",
+      "style": "IPA — draft (Elysian Brewing)",
+      "glass_cents": 800,
+      "bottle_cents": null,
+      "region": "USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Jamaica — Medium",
+      "style": "Agua fresca — hibiscus",
+      "glass_cents": 450,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Jamaica — Large",
+      "style": "Agua fresca — hibiscus",
+      "glass_cents": 550,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Horchata — Medium",
+      "style": "Agua fresca — rice and cinnamon",
+      "glass_cents": 450,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Horchata — Large",
+      "style": "Agua fresca — rice and cinnamon",
+      "glass_cents": 550,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Fountain Drink — Medium",
+      "style": "Soft drink",
+      "glass_cents": 375,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Fountain Drink — Large",
+      "style": "Soft drink",
+      "glass_cents": 475,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Mexican Soda",
+      "style": "Mexican bottled soda",
+      "glass_cents": 500,
+      "bottle_cents": null,
+      "region": "Mexico",
+      "vintage": null,
+      "flavor_tags": []
+    }
+  ]
+}

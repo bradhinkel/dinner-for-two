@@ -1,0 +1,182 @@
+{
+  "restaurant": "Pancita",
+  "neighborhood": "",
+  "cuisine": "Mexican",
+  "venue_format": "full-menu",
+  "menu_completeness": "full",
+  "source_url": "https://static1.squarespace.com/static/6661d50230b93c1214204f9e/t/6a6aac8fd698116059376155/1785375887112/dinner+menu+07.24.26.pdf",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Full menu captured across starters, handheld masa bites, entrees, and sides. No beverage list present in source text; beverages section left empty. Daily beef selection and today's masa varieties indicate seasonal/rotating elements.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Maíz Sourdough",
+      "description": "Chac chob Rojo masa and amaranth flour sourdough, served with house cultured butter and raw wildflower honey.",
+      "price_cents": 1150,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Serrano Caesar",
+      "description": "Little gem and radicchio Lusia lettuces, tostada, cotija cheese, cilantro. Contains gluten; gluten can be omitted by request. Raw/undercooked advisory applies.",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "La Diosa Verde",
+      "description": "Avocado green goddess dressing, bibb red and green leaf lettuces, grilled snap pea and patty pan squash, mint, cilantro, tarragon, sesame cocoa nib crumble.",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Cherry Salmon Aguachile",
+      "description": "Cured Coho salmon, grilled and chilled cherries, avocado, habanero, cilantro, basil, purslane, olive oil. Served with two tostadas. Gluten can be omitted by request.",
+      "price_cents": 3200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Albacore Tuna Tostadas",
+      "description": "Raw albacore, morita Kewpie, burnt habanero oil, avocado, fried leeks, tostada. 2 per order. Gluten can be omitted by request.",
+      "price_cents": 2600,
+      "price_note": "2 per order",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Brisket Suadero Tacos",
+      "description": "21-day dry aged Pure Country brisket, habanada salsa verde, bell pepper salsa roja. 2 per order.",
+      "price_cents": 2200,
+      "price_note": "2 per order",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Tonnato Tomato Tostadas",
+      "description": "Heirloom tomato, tuna tonnato sauce, shallot blossoms, tostada. 2 per order. Gluten can be omitted by request.",
+      "price_cents": 2400,
+      "price_note": "2 per order",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Stuffed Trout a la Parrilla",
+      "description": "Beef chorizo stuffed Idaho trout, cherry tomatoes, recado negro vinaigrette, spring mixed greens, guacamole, lemon. Served with four maíz tortillas. Gluten can be omitted by request.",
+      "price_cents": 5100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Steak en Mole Negro",
+      "description": "Grilled 21-day dry aged 8oz daily beef selection, mole negro, asparagus, shiso leaf, toasted sesame seed. Served with four maíz tortillas. Please allow 45 minutes for beef preparation. Gluten can be omitted by request.",
+      "price_cents": 6500,
+      "price_note": "Daily beef selection; please allow 45 min for beef preparation",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Mushroom Enfrijoladas",
+      "description": "Maitake mushroom guisado in tortillas, pickled onions, fennel, amaranth, Alvarez Farm refried pinto beans, salsa macha, cotija cheese, avocado.",
+      "price_cents": 3000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Arroz",
+      "description": "Tomato jasmine rice.",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Frijoles Charros",
+      "description": "Alvarez Farm rosita beans, bell pepper sofrito.",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Tortillas",
+      "description": "Four maíz tortillas.",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Jalapeños en Curtido",
+      "description": "Pickled serrano, rainbow carrot, cauliflower, jalapeño, and onion.",
+      "price_cents": 700,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

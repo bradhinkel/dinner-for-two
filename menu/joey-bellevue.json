@@ -1,0 +1,592 @@
+{
+  "restaurant": "JOEY Bellevue",
+  "neighborhood": "Bellevue",
+  "cuisine": "Restaurant",
+  "venue_format": "full-menu",
+  "menu_completeness": "full",
+  "source_url": "https://joeyrestaurants.com/menu/joey-la-jolla",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Full food menu captured for JOEY Bellevue (text header references JOEY La Jolla but content appears to be the shared JOEY chain menu). Several mains (Truffle Udon Carbonara, Ravioli Bianco, Tuna Poke Bowl, Crispy Tofu Bowl) lacked explicit base prices in the raw text and are noted accordingly. Beverage/drinks and wine menus were not included in the raw text and are omitted.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Bang Bang Chicken",
+      "description": "Sake and soy marinated, korean chili caramel, pickled fresnos, watermelon radish",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Spicy Crab Dip",
+      "description": "Lump crab meat, shrimp, pickle fresnos, grilled artisan sourdough",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Scallop & Shrimp Ceviche",
+      "description": "Avocado, red onion, cilantro, mint, lemongrass–pineapple dressing, yellow corn tortilla chips",
+      "price_cents": 2600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Miso Roasted Mushrooms",
+      "description": "Button mushrooms, shallots, white wine",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Mini Short Rib French Dips",
+      "description": "Slow cooked short rib, gruyere cheese, garlic toast, au jus pour over",
+      "price_cents": null,
+      "price_note": "2 for $14.25 / 4 for $26",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Hummus",
+      "description": "Tzatziki, dill, olives, crispy pita",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Japanese Gyoza",
+      "description": "Pork dumplings with hot mustard",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Hibachi Wings",
+      "description": "Spice rubbed, parmesan dip",
+      "price_cents": 2500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Korean Fried Cauliflower",
+      "description": "Sweet & spicy korean chili glaze, pickled fresnos, watermelon radish",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Truffle Parmesan Fries",
+      "description": "Grainy mustard aioli",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Szechuan Chicken Lettuce Wraps",
+      "description": "Sweet soy ginger glaze, peanuts, crispy wontons, spicy aioli. Substitute shrimp +$3, substitute tofu no charge.",
+      "price_cents": 2600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Caviar",
+      "description": "1 oz royal osetra caviar with warm gaufrette chips, sour cream, shallots, chives",
+      "price_cents": 14000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Fire-Roasted Seafood Tower",
+      "description": "Butter and wine braised clams, grilled lobster tails, seared scallops, garlic lemon shrimp, spicy crab dip, grilled sourdough",
+      "price_cents": 15500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "JOEY Fajitas",
+      "description": "Choice of blackened chicken or shrimp, peanut salsa macha, roasted corn guacamole, sautéed peppers & onions, flour tortillas. Substitute steak +$7.",
+      "price_cents": 3550,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Truffle Udon Carbonara",
+      "description": "Egg yolk, bacon, dashi truffle cream sauce",
+      "price_cents": null,
+      "price_note": "Price not listed in menu text",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Parmesan",
+      "description": "Spaghetti pomodoro, mozzarella cheese, fresh basil",
+      "price_cents": 3800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Spaghetti Pomodoro",
+      "description": "Calabrian chili-spiked tomato sauce, whipped ricotta, fresh basil, parmesan",
+      "price_cents": 2900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Ravioli Bianco",
+      "description": "Shrimp, crispy onions, grana padano, truffle beurre blanc sauce",
+      "price_cents": null,
+      "price_note": "Price not listed in menu text",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Herb Crush Salmon",
+      "description": "Truffle beurre blanc, preserved tomatoes, creamy mashed potatoes, snap peas",
+      "price_cents": 4300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Sake Glazed Chilean Seabass",
+      "description": "Wok-fired vegetables, gold potatoes, dashi broth",
+      "price_cents": 5200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cajun Blackened Chicken",
+      "description": "Full breast of chicken, warm potato & bacon salad, creamy coleslaw",
+      "price_cents": 4100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lobster Spaghetti",
+      "description": "Atlantic lobster, prawns, white wine, shallots, cherry tomatoes, italian parsley, lobster-lemon butter sauce",
+      "price_cents": 4300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Farmers Market",
+      "description": "Fresh strawberries, marinated beets, roasted corn, candied sunflower seeds, aged cheddar, champagne vinaigrette. Add chicken +$8, add salmon +$12.",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Katsu Chicken Salad",
+      "description": "Crispy chicken breast, julienne vegetables, peanuts, arugula, miso ginger dressing",
+      "price_cents": 2900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Yellowfin Tuna Salad",
+      "description": "Seared rare, mango, peanuts, avocado, crispy gyoza strips, cilantro ginger dressing",
+      "price_cents": 3400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Mediterranean Bowl",
+      "description": "Harissa grilled chicken, marinated chickpeas, grilled artichokes, roasted peppers, kalamata olives, gem tomatoes, jasmine rice, hummus, tzatziki",
+      "price_cents": 3100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Tuna Poke Bowl",
+      "description": "Sashimi grade ahi tuna poke, crispy wontons, green papaya slaw, chili crisp, carrot miso dressing, coconut jasmine rice",
+      "price_cents": null,
+      "price_note": "Price not listed in menu text",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Crispy Tofu Bowl",
+      "description": "Korean chili spiced tofu, crispy wontons, green papaya slaw, chili crisp, carrot miso dressing, coconut jasmine rice",
+      "price_cents": null,
+      "price_note": "Price not listed in menu text",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "House Salad",
+      "description": "",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Sushi Cone",
+      "description": "Tempura shrimp, avocado, spicy mayo, tobiko",
+      "price_cents": 900,
+      "price_note": "$9 each",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Crispy Nigiri",
+      "description": "Ahi tuna, salmon, avocado, yuzu wasabi mayo, chili crunch caramel",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Seared Salmon Sushi",
+      "description": "Osaka pressed, fire torched salmon, umami sauce, shaved serrano peppers",
+      "price_cents": 2500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Tuna & Avocado Crunch Roll",
+      "description": "Marinated ahi tuna, avocado, pickled ginger, tempura flakes, spicy emulsion",
+      "price_cents": 2600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Steak & Sushi",
+      "description": "Tataki-style steak, ponzu sauce, choice of crispy nigiri, seared salmon sushi, or tuna & avocado crunch roll. Base includes 7 oz prime top sirloin; upgrade to filet mignon +$33, 14 oz NY strip +$47.",
+      "price_cents": 4150,
+      "price_note": "Base price $41.50 with top sirloin; also listed under Steaks section",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Baja Fish Tacos",
+      "description": "Two tacos, shrimp & cod, guacamole, valentina's. Served with fries; substitute salad +$3.50 or truffle parmesan fries +$7.",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Baja Cauliflower Tacos",
+      "description": "Chipotle mayo, cilantro chimichurri, corn guacamole, valentina's. Served with fries; substitute salad +$3.50 or truffle parmesan fries +$7.",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Grilled Chicken Club",
+      "description": "Spicy mayo, aged cheddar, smoky bacon. Served with fries; substitute salad +$3.50 or truffle parmesan fries +$7.",
+      "price_cents": 2800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "JOEY Cheeseburger",
+      "description": "Double patties, cheddar cheese, pickles, lettuce, roasted onion aioli. Served with fries; substitute gluten-free bun +$3, protein-style no charge.",
+      "price_cents": 2700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "JOEY Classic Steak",
+      "description": "7 oz prime top sirloin featuring fully loaded crispy mashed potatoes, seasonal vegetables. Upgrade to filet mignon +$27, 14 oz NY strip +$40.50.",
+      "price_cents": 4350,
+      "price_note": "Base price with 7 oz top sirloin",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Steak With Lobster Tail",
+      "description": "7 oz prime top sirloin, fully loaded crispy mashed potatoes, seasonal vegetables",
+      "price_cents": 7350,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Steak Frites",
+      "description": "5 oz cut, garlic butter, rocket greens, preserved cherry tomatoes, fries. Upgrade to 7 oz top sirloin +$8, filet mignon +$33, 14 oz NY strip +$47.",
+      "price_cents": 3550,
+      "price_note": "Base price for 5 oz cut",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Prime New York Strip",
+      "description": "14 oz, fully loaded crispy mashed potatoes, seasonal vegetables",
+      "price_cents": 8400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bone-In Prime Ribeye",
+      "description": "22 oz, fully loaded crispy mashed potatoes, seasonal vegetables, peppercorn sauce",
+      "price_cents": 11000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tomahawk Steak",
+      "description": "35 day dry-aged ribeye, fully loaded crispy mashed potatoes, seasonal vegetables. Serves 2-4, limited daily.",
+      "price_cents": 21500,
+      "price_note": "Serves 2-4; limited daily",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Steak & Lobster Spaghetti",
+      "description": "Grilled sirloin, atlantic lobster, prawns, white wine, shallots, cherry tomatoes, italian parsley, lobster-lemon butter sauce",
+      "price_cents": 5400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Steak & Ravioli Bianco",
+      "description": "Grilled sirloin, shrimp, crispy onions, grana padano, truffle beurre blanc sauce. Upgrade to filet mignon +$33, 14 oz NY strip +$47.",
+      "price_cents": 4400,
+      "price_note": "Base price with 7 oz top sirloin",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Individually Baked Apple Pie",
+      "description": "Hand-folded pastry, toasted almonds, tahitian vanilla ice cream",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Crème Brûlée Cheesecake",
+      "description": "Strawberry compote, graham cracker crumble, strawberry whipped cream",
+      "price_cents": null,
+      "price_note": "Half $9 / Full $17",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Molten Chocolate Cake",
+      "description": "Fresh raspberries, tahitian vanilla ice cream",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Butter Cake",
+      "description": "Raspberry coulis, tahitian vanilla ice cream",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

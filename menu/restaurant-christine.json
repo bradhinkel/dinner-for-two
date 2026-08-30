@@ -1,0 +1,407 @@
+{
+  "restaurant": "Restaurant Christine",
+  "neighborhood": "",
+  "cuisine": "American",
+  "venue_format": "full-menu",
+  "menu_completeness": "full",
+  "source_url": "https://restaurantchristineseattle.com/dinner-menu",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Full dinner menu captured including appetizers, salads, entrees, and sides. No beverage list was present in the raw text; beverages section is empty. Oysters priced at two tiers (half dozen/dozen inferred as 18/34).",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Focaccia Bread",
+      "description": "Whipped Fresh Nettle Butter, Fleur De Sel",
+      "price_cents": 600,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Oysters on the Half Shell",
+      "description": "Chef Local Selection, Mignonette",
+      "price_cents": null,
+      "price_note": "$18 / $34 — likely half dozen / dozen",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Duck Meatballs",
+      "description": "Blackberry Ginger Au Jus, Crispy Garlic",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Grilled Halloumi Cheese",
+      "description": "Peach Coulis, Balsamic Shallot, Cured Olives",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Halibut Cheeks",
+      "description": "Sauteed Lemon White Wine, Herb Butter, Baby Lettuces",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Squash Blossoms",
+      "description": "Seasoned Ricotta, Garbanzo Flour, Marinara, Parmesan Reggiano",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Antipasti",
+      "description": "Chef Selection Cured Meats, Cheeses, Nuts, Vegetables, Focaccia Toast",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Summer Greens",
+      "description": "Baby Lettuces, Heirloom Tomato, Snap Peas, Pesto Vin, Pine Nuts",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "WA Bing Cherry",
+      "description": "Baby Lettuces, White Balsamic, Farro, Walnut, Whipped Ricotta",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Classic Caesar",
+      "description": "Chopped Romaine, Fresh Fried Crouton, Parmesan Reggiano. Add Anchovies $2",
+      "price_cents": 1000,
+      "price_note": "Add anchovies +$2",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Summer Ravioli",
+      "description": "4 Cheese, Corn Velouté, Tomato, Snap Peas, Ricotta, Paprika Butter",
+      "price_cents": 2500,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Wild AK Salmon",
+      "description": "Blackberry Gastrique, Corn Relish, Red Potato, Grilled Peach",
+      "price_cents": 3600,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Seafood Risotto",
+      "description": "Arborio, Halibut, Shrimp, Bay Scallop, Crab, Lobster Cream",
+      "price_cents": 3400,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Short Rib Bolognese",
+      "description": "Shredded Beef, Tomato Ragu, Mirepoix, Tagliatelle, Parmesan",
+      "price_cents": 3200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Christine's Madeira Chicken",
+      "description": "Scallopini, Opici Wine, Zucchini, Corn, Portobello, Bell Pepper, Snap Peas, Ricotta Squash Blossom. Sub Vashon Island Spring Tofu $3",
+      "price_cents": 2800,
+      "price_note": "Sub Vashon Island Spring Tofu +$3",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Idaho Pork Shank (1 lb)",
+      "description": "Peach Glaze, Risotto of Farro, Zucchini, Red Bell Pepper",
+      "price_cents": 3100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Beef Liver",
+      "description": "Vidalia, Baby Red Potato, Zucchini",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Zoe Burger",
+      "description": "Local Grass Fed Ground Beef, Gouda, Lettuce, Heirloom Tomato, Balsamic Shallot, Nettle Aioli, Fries. Add Wild Boar Bacon $3",
+      "price_cents": 2000,
+      "price_note": "Add Wild Boar Bacon +$3",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "1/2 Cornish Game Hen",
+      "description": "Deboned, Cherry Cognac Sauce, Walnuts, Vegetable Stuffing",
+      "price_cents": 3000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "St Helens Hanger Steak",
+      "description": "Salsa Rojo, Portobello Mushroom, Red Potatoes",
+      "price_cents": 3700,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Marinated Red Cerignola Olives",
+      "description": "",
+      "price_cents": 700,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Grilled Portobello Pesto Vinaigrette",
+      "description": "",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Fried Zucchini Strips",
+      "description": "",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Focaccia Stuffing with Nettle Butter",
+      "description": "",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Mini Shrimp Cocktail (4)",
+      "description": "",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Truffle Fries Nettle Aioli",
+      "description": "",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Hand Cut Fresh Tagliatelle Garlic and Olive Oil",
+      "description": "",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Vashon Island Tofu Miso Glaze",
+      "description": "",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Add Chicken Scallopini",
+      "description": "",
+      "price_cents": 800,
+      "price_note": "Add-on",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Add Shrimp (4)",
+      "description": "",
+      "price_cents": 1000,
+      "price_note": "Add-on",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Add Crab Lump Blue",
+      "description": "",
+      "price_cents": 1200,
+      "price_note": "Add-on",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

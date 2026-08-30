@@ -1,0 +1,364 @@
+{
+  "restaurant": "Bottle and Bull",
+  "neighborhood": "Kirkland",
+  "cuisine": "Cocktail bar",
+  "venue_format": "full-menu",
+  "menu_completeness": "partial",
+  "source_url": "https://bottle-bull.com/",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "image (vision OCR)",
+  "notes": "Full food menu captured across 6 chapters (starters through fork & knife). No beverage/cocktail list was present in the image despite the venue being described as a craft cocktail bar — beverages skipped. Some prices appear as addons (e.g. '2+', '3+', '40', '42') interpreted as base price plus modifier; market oyster price noted. Bottle list not present.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Marinated Olives",
+      "description": "",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Marcona Almonds",
+      "description": "",
+      "price_cents": 800,
+      "price_note": "May contain nuts",
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Bread & Butter",
+      "description": "Black garlic butter",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Cheese Plate",
+      "description": "Crostini, artisanal cheese",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Date & Chèvre Tartine",
+      "description": "Poached fig, balsamic reduction",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Oysters",
+      "description": "Mignonette",
+      "price_cents": null,
+      "price_note": "Single $4.50 / Half Dozen $24+; raw shellfish warning",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Parmesan Truffle Frites",
+      "description": "Garlic aioli",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Albondigas",
+      "description": "Pork & lamb meatballs, hazelnuts, romesco, roasted red pepper, herbs",
+      "price_cents": 1600,
+      "price_note": "May contain nuts",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Brussels Sprouts",
+      "description": "Bacon crumble, bacon foam",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Tostones",
+      "description": "Crispy plantains, marinated shrimp, mango salsa, spicy aioli",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Roasted Wax Beans",
+      "description": "Honey, berbere, green baba ghanoush",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Albacore Tuna Crudo",
+      "description": "Tahini chili, plantain chip, pickled fresno",
+      "price_cents": 2800,
+      "price_note": "Raw fish warning",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Steak Tartare",
+      "description": "Shallots, herbs, quail yolk, smoked tomato, house chips",
+      "price_cents": null,
+      "price_note": "Listed as 2+ (base price unclear; likely market/addon pricing); raw meat warning",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Steamed Clams",
+      "description": "Vadouvan curry, pickled sultanas, toast points",
+      "price_cents": 2600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Burrata",
+      "description": "Heirloom tomato, vegetable ceviche, chermoula, toast points",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "White Bean Salad",
+      "description": "Olives, capers, bell pepper, champagne vinaigrette",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Smoked Beets",
+      "description": "Arugula, white balsamic, herb ricotta, seasonal fruit, hazelnuts",
+      "price_cents": 1700,
+      "price_note": "May contain nuts",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Rain Dog Chop",
+      "description": "Local greens & vegetables, smoked tomato vinaigrette, feta",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cubano",
+      "description": "Smoked pork, ham, jalapeño, pickles, dijon, onion, white cheddar; served with truffle frites",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lamb Sliders",
+      "description": "Smoked tomato, pickled red onion, lettuce, tzatziki, chèvre; served with truffle frites",
+      "price_cents": null,
+      "price_note": "Listed as 2+ (base price unclear; likely market/addon pricing)",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Burger",
+      "description": "White cheddar, bacon, lettuce, tomato, pickle, aioli; served with frites",
+      "price_cents": null,
+      "price_note": "Listed as 2+ (base price unclear; likely market/addon pricing); raw meat warning",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Mushroom Pasta",
+      "description": "Porcini lumache pasta, mushrooms, cream sauce",
+      "price_cents": 2800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Vegetable Pasta",
+      "description": "Arrabbiata sauce, seasonal vegetables, black garlic",
+      "price_cents": 2700,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lamb Ragù",
+      "description": "Spinach rigatoni, harissa labneh, romesco",
+      "price_cents": 3200,
+      "price_note": "May contain nuts",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Moroccan Chicken",
+      "description": "Pearl couscous, apricot puree, cucumber salad",
+      "price_cents": null,
+      "price_note": "Listed as 3+ (base price unclear; likely market/addon pricing)",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Crab & Wild Prawn Risotto",
+      "description": "Carnaroli rice, parmesan cream",
+      "price_cents": 3800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Halibut",
+      "description": "Pine nut crust, carrot puree, black rice, honey roasted beans, chermoula",
+      "price_cents": null,
+      "price_note": "Listed as +2 above a base price not clearly printed; may contain nuts",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Duck Confit",
+      "description": "Foie gras & spring vegetable cassoulet, stone fruit salad",
+      "price_cents": null,
+      "price_note": "Listed as 40 (interpreted as $40.00)",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Braised Lamb Shank",
+      "description": "Red wine & fenugreek demi, creamy polenta, lemon herb ricotta",
+      "price_cents": null,
+      "price_note": "Listed as +2 above a base price not clearly printed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Steak Frites",
+      "description": "Australian wagyu bavette, chermoula, parmesan truffle frites",
+      "price_cents": 6000,
+      "price_note": "Raw meat warning",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

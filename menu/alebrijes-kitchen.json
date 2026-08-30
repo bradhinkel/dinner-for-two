@@ -1,0 +1,397 @@
+{
+  "restaurant": "Alebrijes Kitchen",
+  "neighborhood": "",
+  "cuisine": "Mexican",
+  "venue_format": "full-menu",
+  "menu_completeness": "partial",
+  "source_url": "https://www.alebrijes-kitchen.com/menu",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "daily",
+  "extraction_method": "html (rendered)",
+  "notes": "Core menu captured; restaurant emphasizes daily specials not reflected online. Duplicate items in 'Vegetarian Options' section omitted. Fresh Fish Tacos and Catch of the Day have no listed price (market/ask server). House Sangria and Vinos by the glass/bottle have no listed prices. Long bottle list skipped as only 'ask server' guidance provided.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Baked Queso",
+      "description": "Baked queso topped with pico de gallo.",
+      "price_cents": 1050,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Camarones Mojo de Ajo",
+      "description": "Classically spiced Mexican shrimp, sautéed in butter, garlic and chipotle salsa.",
+      "price_cents": 1795,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Chorizo Fundido",
+      "description": "Baked cheese topped with chorizo, served with corn or flour tortillas. A sharing portion.",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Ensalada Alebrijes",
+      "description": "Baby spinach, pear slices, roasted corn, candied walnuts and dried cranberries in house vinaigrette.",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Esquites Mexican Street Corn Salad",
+      "description": "Fire roasted organic corn with a creamy lime mayo, Cotija cheese, sour cream and chili powder. Sharing size. (Special)",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Guacamole",
+      "description": "Made fresh every day. Served with warm house made chips.",
+      "price_cents": 750,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Extra Basket Chips & Salsa",
+      "description": "Warm tortilla chips and house made salsa.",
+      "price_cents": 500,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Carne Asada",
+      "description": "Ribeye steak, sliced thin and grilled to perfection. Served with grilled onions, guacamole, black beans and rice. Choice of corn or flour tortillas.",
+      "price_cents": 3300,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pollo Enchilado",
+      "description": "Roasted chicken breast baked with house made chile guajillo and spices sauce. Served with black beans, rice and grilled vegetables. Choice of flour or corn tortillas.",
+      "price_cents": 2350,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Catch of the Day",
+      "description": "A rotating seafood special using fresh Northwest seafood. Ask your server for today's selection.",
+      "price_cents": null,
+      "price_note": "Market price",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Sincronizada",
+      "description": "Ham and New York steak asada synchronized with salsa and cheese, layered between two tortillas (flour or corn). Served with black beans and potatoes.",
+      "price_cents": 2050,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Crab Sincronizada Verde",
+      "description": "A generous portion of Dungeness crab grilled with salsa and cheese, between flour or corn tortillas. Topped with crema and pico de gallo. Served with rice and black beans.",
+      "price_cents": 2495,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Enchiladas Verde",
+      "description": "Choice of chicken, shredded slow-cooked beef, roasted pork (Puerco Alorno), or veggie, baked with cheese and topped with crema and queso fresco. Served with Alebrijes pinto beans and grilled potatoes.",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Enchiladas Rojas",
+      "description": "Choice of chicken, shredded slow-cooked beef, roasted pork (Puerco Alorno), cheese, or veggie, baked with cheese and topped with crema and queso fresco. Served with Alebrijes pinto beans and grilled potatoes.",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tacos Alebrijes Plate",
+      "description": "Three tacos with choice of chicken, roasted pork, shredded beef or veggie (carne asada add $1.50), flour or corn tortillas. Served with black beans and grilled potatoes, topped with crema, pico de gallo, and queso fresco.",
+      "price_cents": 1895,
+      "price_note": "Carne asada add $1.50",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Two A la Carte Tacos",
+      "description": "For a lighter meal, two generous tacos filled with choice of chicken, roasted pork, shredded beef or veggies. Corn or flour tortillas.",
+      "price_cents": 1375,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Fresh Fish Tacos",
+      "description": "Three tacos with fresh fish of the day (Pacific cod, halibut, etc.). Served with cabbage slaw, crema sauce, pinto beans, grilled potatoes, pico de gallo and house salsa. Choice of flour or corn tortillas.",
+      "price_cents": null,
+      "price_note": "Price not listed; ask server for today's fish selection",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chipotle Shrimp Tacos Plate",
+      "description": "Shrimp marinated in smoky chipotle sauce. Three generous tacos served with cabbage slaw, pico de gallo, grilled potatoes and pinto beans. Choice of flour or corn tortillas.",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Quesadillas",
+      "description": "Flour tortillas grilled with choice of roasted pork, chicken or veggies (chorizo, shrimp or carne asada add $2). Served with guacamole, sour cream, pico de gallo, pinto beans and grilled potatoes.",
+      "price_cents": 1850,
+      "price_note": "Chorizo, shrimp or carne asada add $2",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Mole",
+      "description": "Housemade mole over roasted chicken. Served with veggies, beans and rice, and choice of corn or flour tortillas. (Special)",
+      "price_cents": 2350,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Flan",
+      "description": "House made creamy flan in caramel sauce.",
+      "price_cents": 950,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Key Lime Pie",
+      "description": "House key lime pie served with fresh whipped cream.",
+      "price_cents": 1025,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "cocktail",
+      "name": "Margarita Alebrijes",
+      "style": "Margarita",
+      "glass_cents": 1200,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Strawberry Margarita",
+      "style": "Margarita",
+      "glass_cents": 1300,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "House Sangria",
+      "style": "Red Sangria",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Mojito",
+      "style": "Mojito",
+      "glass_cents": 1400,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Tequila Mule",
+      "style": "Moscow Mule variant",
+      "glass_cents": 1400,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Tamarind Margarita",
+      "style": "Margarita",
+      "glass_cents": 1400,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Cervezas (Negra Modelo, Pacifico, Dos Equis Amber, Corona)",
+      "style": "Mexican lager/amber",
+      "glass_cents": 800,
+      "bottle_cents": null,
+      "region": "Mexico",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Alebrijes Lager",
+      "style": "Lager",
+      "glass_cents": 700,
+      "bottle_cents": null,
+      "region": "Bellingham, WA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Vinos by the glass or bottle",
+      "style": "Rotating selection",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    }
+  ]
+}

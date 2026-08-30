@@ -1,0 +1,1913 @@
+{
+  "restaurant": "Vinnie's Wine Shop & Cocktail Bar",
+  "neighborhood": "",
+  "cuisine": "Wine bar",
+  "venue_format": "share-plate",
+  "menu_completeness": "full",
+  "source_url": "https://order.toasttab.com/online/navy-strength",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "This is a wine shop and bar offering bottle-only wine sales (no by-the-glass list captured) plus a small food menu split between 'Navy Strength Food' and 'Vinnie's Food' sections; overlapping items were de-duplicated. The extensive bottle list (~160 wines) is captured in beverages with bottle prices; out-of-stock items are included with a price_note. No cocktail list was present.",
+  "dishes": [
+    {
+      "course_type": "plate",
+      "name": "Charcuterie",
+      "description": "Rotating chef's selection of 3 meats, 3 cheeses, almonds, marinated olives, apricot mostarda, crostini.",
+      "price_cents": 2800,
+      "price_note": "price may vary; listed as $28+",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Cheese Board",
+      "description": "Chef's selection of 3 cheeses, almonds, marinated olives, apricot mostarda, crostini.",
+      "price_cents": 2800,
+      "price_note": "price may vary; listed as $28+",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Almonds",
+      "description": "Smoked almonds with sea salt.",
+      "price_cents": 700,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Marinated Olives",
+      "description": "Marinated with citrus and herbs.",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Crostini",
+      "description": "Extra order of salted crostini.",
+      "price_cents": 600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Nachos – Chicken",
+      "description": "Nacho cheese sauce, guacamole, sour cream, scallions, radish, pickled jalapeños, black olives, pico de gallo, black beans, and shredded chicken.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Nachos – Jackfruit",
+      "description": "Nacho cheese sauce, guacamole, sour cream, scallions, radish, pickled jalapeños, black olives, pico de gallo, black beans, and jackfruit.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Nachos – Plain",
+      "description": "Housemade nacho cheese sauce, guacamole, sour cream, scallions, radish, pickled jalapeños, black olives, pico de gallo, and black beans.",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Nachos – Spam",
+      "description": "Nacho cheese sauce, guacamole, sour cream, scallions, radish, pickled jalapeños, black olives, pico de gallo, black beans, and seared Spam.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Popcorn",
+      "description": "Popcorn.",
+      "price_cents": 400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Seasonal Salad",
+      "description": "Seasonal salad; ingredients vary.",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Slider – Chicken",
+      "description": "Chicken with strawberry gochujang, miso slaw, fresh cucumber, and sesame. Served with shiitake, hoisin, radish. 1 bun per order; get $3 off with an order of 3.",
+      "price_cents": 700,
+      "price_note": "$7+ per slider; $3 off when ordering 3",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Slider – Musubi",
+      "description": "Teriyaki glazed Spam with nori, green onion, and sesame. Served with shiitake, hoisin, radish. 1 bun per order; get $3 off with an order of 3.",
+      "price_cents": 700,
+      "price_note": "$7+ per slider; $3 off when ordering 3",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Slider – Jackfruit",
+      "description": "Spicy shredded jackfruit with sriracha aioli, cucumber, scallions, miso cabbage slaw, and sesame seeds. Served with shiitake, hoisin, radish. 1 bun per order; get $3 off with an order of 3.",
+      "price_cents": 700,
+      "price_note": "$7+ per slider; $3 off when ordering 3",
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Snack Pack",
+      "description": "Popcorn, seasoned almonds, and marinated olives.",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Tin – Pulpo",
+      "description": "Tinned octopus served with crostini, chili, butter, and lemon.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Tin – Sardine",
+      "description": "Tinned sardines served with crostini, chili, butter, and lemon.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Jar of Caviar – Take Out",
+      "description": "One-ounce jar of paddlefish caviar from Seattle Caviar Company.",
+      "price_cents": 8000,
+      "price_note": "takeout only",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "wine",
+      "name": "Adréa Calek Babiole 2021",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 3100,
+      "region": null,
+      "vintage": "2021",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Ancarani Centesimino",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2300,
+      "region": "Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Angiolino Maule Rosso Masieri",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 3200,
+      "region": "Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Anonimas Viticultoras Catrio e Cadela Mencia",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2900,
+      "region": "Spain",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Armour Le Fontaine Syrah",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 4500,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Birdhorse Barbera",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 4900,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Birdhorse Heliotropes 2021",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 4200,
+      "region": null,
+      "vintage": "2021",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Birdhorse Valdiguié 2021",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 5400,
+      "region": null,
+      "vintage": "2021",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Cacique Maravilla Pinpiño 2020",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2500,
+      "region": null,
+      "vintage": "2020",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "California Stars Fool Bloom Red",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2800,
+      "region": "California",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Castello Di Perno Barbera d'Asti",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2500,
+      "region": "Piedmont, Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Castello Di Perno Barolo 'Castelletto' 2017",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 9400,
+      "region": "Piedmont, Italy",
+      "vintage": "2017",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Cowhorn Grenache 2021",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 4600,
+      "region": "Oregon",
+      "vintage": "2021",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Cowhorn GSM",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 3800,
+      "region": "Oregon",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Cowhorn Syrah 2023",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 5100,
+      "region": "Oregon",
+      "vintage": "2023",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Domaine de la Garreliere",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2900,
+      "region": "Loire, France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Domaine des Terres Promises A Ma Guise",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2800,
+      "region": "France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "El Hato y El Garabato NatCool",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2600,
+      "region": "Spain",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Espera Nat Cool 2021",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2900,
+      "region": null,
+      "vintage": "2021",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Fabien Jouves Tu Vin Plus Aux Soirées",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2700,
+      "region": "Southwest France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Fattoria Di Vaira Rosso 2020",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 1500,
+      "region": "Italy",
+      "vintage": "2020",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Flavia Frappato Pericone 2021",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 3100,
+      "region": "Sicily, Italy",
+      "vintage": "2021",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Fossil & Fawn Dark Wave Red Blend 2022",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2800,
+      "region": null,
+      "vintage": "2022",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Fossil & Fawn Do Nothing",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2400,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Fossil & Fawn Pinot Noir 2024",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 3100,
+      "region": null,
+      "vintage": "2024",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Grape Ink Red Wine",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 3200,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Hiyu Tzum Lunasa 2018",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 8200,
+      "region": "Oregon",
+      "vintage": "2018",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Josep I Pau Synergy Cabernet Sauvignon",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2000,
+      "region": "Spain",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Karim Vionnet Chénas 2020",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 3800,
+      "region": "Beaujolais, France",
+      "vintage": "2020",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Kobal Blaufrankish Roots",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2700,
+      "region": "Slovenia",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "L'archetipo Litrotto Rosso Triple 'A' 2020",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2300,
+      "region": "Italy",
+      "vintage": "2020",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "La Nave Casa Aurora 2021",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2100,
+      "region": null,
+      "vintage": "2021",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Las Jaras Slipper Sipper",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2300,
+      "region": "California",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Las Jaras Sweet Berry Wine",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 3500,
+      "region": "California",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Las Jaras Pinot Noir 2021 Willamette Valley Oregon",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 6300,
+      "region": "Willamette Valley, Oregon",
+      "vintage": "2021",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Libertine Chardetto",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 3300,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Libertine Old Wagon Road Lagrein",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 3200,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Limited Addition Amphora Red 2021",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 5600,
+      "region": null,
+      "vintage": "2021",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Marie Thibault Les Grandes Vignes 2018",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 4800,
+      "region": "France",
+      "vintage": "2018",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Martha Stoumen Benchlands",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 3500,
+      "region": "California",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Meinklang Blaufrankish 2020",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2400,
+      "region": "Austria",
+      "vintage": "2020",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Oedipoda Gamay",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2500,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Populis Reversee",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2500,
+      "region": "California",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Populis Wabi Sabi Red 2021",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2600,
+      "region": "California",
+      "vintage": "2021",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Ricitelli Malbec",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2300,
+      "region": "Argentina",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Sam Vinciullo Red/White 2019",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 3900,
+      "region": "Australia",
+      "vintage": "2019",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Shiba Wichern Willamette Cuvée Pinot Noir",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 3500,
+      "region": "Willamette Valley, Oregon",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Slow Dance Room For Conversation 2023",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2800,
+      "region": null,
+      "vintage": "2023",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Terra Vita Vinum Gabouchons Cabernet Franc",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 6900,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Tessier Soul Love",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2700,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "The Marigny Pinot Noir Carbonic Maceration 2022",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 3200,
+      "region": null,
+      "vintage": "2022",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "The Marigny An Everyday Anyway Cuvée",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2200,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Troon Druid's Red",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2400,
+      "region": "Oregon",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Vignobles Arbeau Le Temps Des Fleurs 2020",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 1800,
+      "region": "Southwest France",
+      "vintage": "2020",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Vinnie's David Hill Pinot Noir 2017",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2600,
+      "region": "Oregon",
+      "vintage": "2017",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Weninger Kekfrankos 2021",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2700,
+      "region": "Austria",
+      "vintage": "2021",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Zajic Cvicek",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2300,
+      "region": "Slovenia",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Zlatan Plavac Bilo Idro",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2400,
+      "region": "Croatia",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Le Marie Dolcetto Pinerolese",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2300,
+      "region": "Piedmont, Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Buona Notte Cento Per Cento",
+      "style": "red",
+      "glass_cents": null,
+      "bottle_cents": 2800,
+      "region": "Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Anónimas Viticultoras Os Dunares Albariño",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2800,
+      "region": "Spain",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Aubert & Mathieu Sauvignon Blanc Kate",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2400,
+      "region": "France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Barbara Ohlzet Gruner Leader 2025",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2300,
+      "region": "Austria",
+      "vintage": "2025",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Big Table Farm The Wild Bee 2020",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 3800,
+      "region": "Oregon",
+      "vintage": "2020",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Birdhorse Verdelho 2022",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 3500,
+      "region": null,
+      "vintage": "2022",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Brand Riesling 2024",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2500,
+      "region": null,
+      "vintage": "2024",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Buona Notte Puntarelle Gruner Veltliner 2021",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 3900,
+      "region": "Italy",
+      "vintage": "2021",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Cantina Marilina Grecanico Sikele",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2400,
+      "region": "Sicily, Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Chateau La Caussade Blanc",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2200,
+      "region": "France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Corisca Rías Baixas Albariño 2020",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 3100,
+      "region": "Rías Baixas, Spain",
+      "vintage": "2020",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Domaine De La Combe Muscadet 2020",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2100,
+      "region": "Loire, France",
+      "vintage": "2020",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Domaine De Montvac Vacqueyras Mélodine Blanc",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 3200,
+      "region": "Rhône, France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Fossil & Fawn Only Always White Blend",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2600,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Fossil & Fawn The Long Game Chardonnay 2021",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 4200,
+      "region": null,
+      "vintage": "2021",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Fossil & Fawn Chardonnay 2024",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 3200,
+      "region": null,
+      "vintage": "2024",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Francois Le Saint Sancerre Calcaire 2020",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 3900,
+      "region": "Loire, France",
+      "vintage": "2020",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Frug Gruner Veltliner 1L",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2400,
+      "region": "Austria",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Garage Project Fairy",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 3200,
+      "region": "New Zealand",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Gaudioso Vignaioli Partanna 2020",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 3400,
+      "region": "Sicily, Italy",
+      "vintage": "2020",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Grape Ink Chardonnay 2020",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 9900,
+      "region": null,
+      "vintage": "2020",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Grüner Leader Weinland",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2000,
+      "region": "Austria",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Human Cellars Chardonnay 'A los Granjeros' 2020",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 4200,
+      "region": null,
+      "vintage": "2020",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Human Cellars Riesling 'Ode to Rudi' 2021",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 3200,
+      "region": null,
+      "vintage": "2021",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "J. Brix The Auger Riesling 2021",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 3000,
+      "region": null,
+      "vintage": "2021",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "J. Brix Wild Wild Sea Chenin Blanc",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 3100,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "J.B. Becker Riesling Spatlese Trocken",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 4300,
+      "region": "Germany",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Jodi Llorens Blanc 5.7 White Macerat 2020",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 3200,
+      "region": "Spain",
+      "vintage": "2020",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Kleins Gut Steinmergel 2022",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2700,
+      "region": "Austria",
+      "vintage": "2022",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "L'archetipo Fiano",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2200,
+      "region": "Puglia, Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "L'archetipo Litrotto Blanco",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2300,
+      "region": "Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Lagrein Dolcetto Libertine",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 3000,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Libertine Death and Rebirth Vol. 4 NV",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 4900,
+      "region": null,
+      "vintage": "NV",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Libertine Estat Riesling",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 3000,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Limited Addition Elkton Chenin",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2800,
+      "region": "Oregon",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Limited Addition Noble Dry 2021",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 4600,
+      "region": null,
+      "vintage": "2021",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Mader Super Felsaspranger Riesling 2020",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 3000,
+      "region": "Germany",
+      "vintage": "2020",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Maison Gardies On s'en Fish",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2500,
+      "region": "Roussillon, France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Mario Roviro Tosca Palomino Fino en Rama",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 3000,
+      "region": "Spain",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Markou Retsina Of Attiki",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 1700,
+      "region": "Attica, Greece",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Martha Stoumen Honeymoon",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 3700,
+      "region": "California",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Mary Taylor Muscadet Sevre Et Maine",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2000,
+      "region": "Loire, France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Meinklang Grüner Veltliner 2020",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2100,
+      "region": "Austria",
+      "vintage": "2020",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Mustilli Falanghina del Sannio",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2600,
+      "region": "Campania, Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Peter Radovic Inkanto Carso Bianco",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 3400,
+      "region": "Carso, Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Quinta De Santiago Vinho Verde",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 1700,
+      "region": "Vinho Verde, Portugal",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Ram Cellars Chardonnay 2023",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2200,
+      "region": null,
+      "vintage": "2023",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Rezabal Txakoli 2022",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 1900,
+      "region": "Basque Country, Spain",
+      "vintage": "2022",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Serer Vouvray Sec",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 3200,
+      "region": "Loire, France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Stirm Wine Co. Riesling 2018",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 3100,
+      "region": "California",
+      "vintage": "2018",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Terra Vita Vinum Soif! Blanc",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2800,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "TerraQuila Terrebianche Col Fondo 2018",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2200,
+      "region": "Italy",
+      "vintage": "2018",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "The Marigny Country Grammar Super Deluxe Cuvee 2022",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2400,
+      "region": null,
+      "vintage": "2022",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Timothy Malone Albarino",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2300,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Troon Druid's White",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2400,
+      "region": "Oregon",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Valdibella Zi Bi Bo 2021",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2600,
+      "region": "Sicily, Italy",
+      "vintage": "2021",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Via Alpina Sauvignon La Reduction",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2400,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Victor Sornin Beaujolais Villages Lantignie Blanc 2022",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2400,
+      "region": "Beaujolais, France",
+      "vintage": "2022",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Villargeau Sauvignon Blanc Coteaux du Giennois",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2400,
+      "region": "Loire, France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Vostinic Klasnic Ikons",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2400,
+      "region": "Croatia",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Fossil & Fawn Light Wave Blend",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2600,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Dila-0 Rkatsiteli Mtsvane",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2200,
+      "region": "Georgia",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Pedralonga Albariño Serea",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2800,
+      "region": "Rías Baixas, Spain",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Stift Goettweig Gruner Veltliner Messwein",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2500,
+      "region": "Austria",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Timothy Malone Melon Deux Vert",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 2700,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Kobal Furmint",
+      "style": "white",
+      "glass_cents": null,
+      "bottle_cents": 20,
+      "region": "Slovenia",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Fossil & Fawn Pinot Gris 2022",
+      "style": "rosé",
+      "glass_cents": null,
+      "bottle_cents": 2800,
+      "region": null,
+      "vintage": "2022",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Andreas Ziniel Zini",
+      "style": "rosé",
+      "glass_cents": null,
+      "bottle_cents": 2700,
+      "region": "Austria",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Montenidoli Canaiuolo Rosato",
+      "style": "rosé",
+      "glass_cents": null,
+      "bottle_cents": 3200,
+      "region": "Tuscany, Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Pikasi Barbera",
+      "style": "rosé",
+      "glass_cents": null,
+      "bottle_cents": 2300,
+      "region": "Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Thibaud Boudignon Rose de Loire 2024",
+      "style": "rosé",
+      "glass_cents": null,
+      "bottle_cents": 3100,
+      "region": "Loire, France",
+      "vintage": "2024",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Troon Druid's Pink 2024",
+      "style": "rosé",
+      "glass_cents": null,
+      "bottle_cents": 2700,
+      "region": "Oregon",
+      "vintage": "2024",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Txakoli Rezabal Rosé",
+      "style": "rosé",
+      "glass_cents": null,
+      "bottle_cents": 1900,
+      "region": "Basque Country, Spain",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Martha Stoumen Post Flirtation Rosé",
+      "style": "rosé",
+      "glass_cents": null,
+      "bottle_cents": 2500,
+      "region": "California",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Atilia Cerasuolo d'Abruzzo",
+      "style": "rosé",
+      "glass_cents": null,
+      "bottle_cents": 2500,
+      "region": "Abruzzo, Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Zillamina Spanish Rose 2025",
+      "style": "rosé",
+      "glass_cents": null,
+      "bottle_cents": 1600,
+      "region": "Spain",
+      "vintage": "2025",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Domaine Rimbert Le Petit Cochon Bronze",
+      "style": "rosé",
+      "glass_cents": null,
+      "bottle_cents": 2000,
+      "region": "Languedoc, France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Pomalo Rose",
+      "style": "rosé",
+      "glass_cents": null,
+      "bottle_cents": 2400,
+      "region": "Croatia",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Art + Science Melon Petnat 2021",
+      "style": "sparkling",
+      "glass_cents": null,
+      "bottle_cents": 2600,
+      "region": "Oregon",
+      "vintage": "2021",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Azimut Cava Brut Natur Blanc",
+      "style": "sparkling",
+      "glass_cents": null,
+      "bottle_cents": 2300,
+      "region": "Penedès, Spain",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bolet Cava Brut Nature Rose",
+      "style": "sparkling",
+      "glass_cents": null,
+      "bottle_cents": 2500,
+      "region": "Penedès, Spain",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Cantina Puianello Lambrusco Ancestrale Rosé",
+      "style": "sparkling",
+      "glass_cents": null,
+      "bottle_cents": 2500,
+      "region": "Emilia-Romagna, Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Cantina Sociale Formigine Pedemonta Brusco Lambrusco Grasparossa di Castelvetro",
+      "style": "sparkling",
+      "glass_cents": null,
+      "bottle_cents": 1900,
+      "region": "Emilia-Romagna, Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Cros Des Calades Pavon",
+      "style": "sparkling",
+      "glass_cents": null,
+      "bottle_cents": 2100,
+      "region": "France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Dau Set Cava Brut",
+      "style": "sparkling",
+      "glass_cents": null,
+      "bottle_cents": 1900,
+      "region": "Spain",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Domaine Perrault Jadaud Haut les Choeurs!",
+      "style": "sparkling",
+      "glass_cents": null,
+      "bottle_cents": 3000,
+      "region": "Loire, France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Il Mostro Ragana Bianco Frizzante",
+      "style": "sparkling",
+      "glass_cents": null,
+      "bottle_cents": 2400,
+      "region": "Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "J. Brix Santa Barbara County Cobolorum Riesling Pet-Nat",
+      "style": "sparkling",
+      "glass_cents": null,
+      "bottle_cents": 3400,
+      "region": "Santa Barbara, California",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Kobal Bajta Blaufrankish Pet Nat",
+      "style": "sparkling",
+      "glass_cents": null,
+      "bottle_cents": 2900,
+      "region": "Slovenia",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Lelarge-Peugeot Champagne Extra Brut Rosé Tradition NV",
+      "style": "sparkling",
+      "glass_cents": null,
+      "bottle_cents": 8000,
+      "region": "Champagne, France",
+      "vintage": "NV",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Libertine You Are Still Alive Tempranillo Pet-Nat",
+      "style": "sparkling",
+      "glass_cents": null,
+      "bottle_cents": 2700,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Meinklang Foam Vulkan 2021",
+      "style": "sparkling",
+      "glass_cents": null,
+      "bottle_cents": 2300,
+      "region": "Austria",
+      "vintage": "2021",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Michael Nartz Cui Cui Cremant",
+      "style": "sparkling",
+      "glass_cents": null,
+      "bottle_cents": 2700,
+      "region": "Alsace, France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Quarticello Lambrusco Barbacane",
+      "style": "sparkling",
+      "glass_cents": null,
+      "bottle_cents": 2400,
+      "region": "Emilia-Romagna, Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Ram Cellars Sparkle Pony",
+      "style": "sparkling",
+      "glass_cents": null,
+      "bottle_cents": 3000,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Schaller Cremant de Bourgogne",
+      "style": "sparkling",
+      "glass_cents": null,
+      "bottle_cents": 3400,
+      "region": "Burgundy, France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Vom Boden Muller-Ruprecht",
+      "style": "sparkling",
+      "glass_cents": null,
+      "bottle_cents": 2500,
+      "region": "Germany",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Lustau Fino Jarana",
+      "style": "fortified",
+      "glass_cents": null,
+      "bottle_cents": 1900,
+      "region": "Jerez, Spain",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Lustau Palo Cortado Peninsula",
+      "style": "fortified",
+      "glass_cents": null,
+      "bottle_cents": 3000,
+      "region": "Jerez, Spain",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Saison Aperitifs Spring Rhubarb Vermouth",
+      "style": "fortified",
+      "glass_cents": null,
+      "bottle_cents": 3200,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Saison Aperitifs White Flowers Vermouth",
+      "style": "fortified",
+      "glass_cents": null,
+      "bottle_cents": 3200,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Surely Blanc Bottle",
+      "style": "non-alcoholic white wine",
+      "glass_cents": null,
+      "bottle_cents": 2200,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Surely Brut 4-pack",
+      "style": "non-alcoholic sparkling",
+      "glass_cents": null,
+      "bottle_cents": 2800,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Surely Brut Can",
+      "style": "non-alcoholic sparkling",
+      "glass_cents": 800,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Surely Bubbly Red 4-Pack",
+      "style": "non-alcoholic sparkling red",
+      "glass_cents": null,
+      "bottle_cents": 2800,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Surely Bubbly Red Can",
+      "style": "non-alcoholic sparkling red",
+      "glass_cents": 800,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Surely Sparkling Rosé 4-Pack",
+      "style": "non-alcoholic sparkling rosé",
+      "glass_cents": null,
+      "bottle_cents": 2800,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Three Magnets Brewing Self Care Non-Alcoholic",
+      "style": "non-alcoholic lager",
+      "glass_cents": 600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Ritual Zero Proof Aperitif",
+      "style": "non-alcoholic aperitif",
+      "glass_cents": null,
+      "bottle_cents": 2400,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    }
+  ]
+}

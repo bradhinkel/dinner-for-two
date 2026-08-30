@@ -1,0 +1,170 @@
+{
+  "restaurant": "Three Sacks Full",
+  "neighborhood": "",
+  "cuisine": "Restaurant",
+  "venue_format": "share-plate",
+  "menu_completeness": "partial",
+  "source_url": "https://www.threesacksfull.com/menu",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "daily",
+  "extraction_method": "html (rendered)",
+  "notes": "Weekend dinner menu captured for August 28th; menu changes daily and what's shown may differ from actual service. No beverage/wine list was present in the raw text — bottle list and cocktail list skipped. Sunday menu noted as an extension of the Fri-Sat menu with no additional dishes listed.",
+  "dishes": [
+    {
+      "course_type": "plate",
+      "name": "Soft eggs with fermented fresno chilies and sumac onions",
+      "description": "Soft eggs served with fermented fresno chilies and sumac onions.",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Fried Camano Island whole smelt with pickled Italian plums and herb mayo",
+      "description": "Whole fried smelt from Camano Island served with pickled Italian plums and herb mayonnaise.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Marinated Totten Inlet mussels with heirloom tomatoes, crown daisy, basil & dill oil",
+      "description": "Marinated mussels from Totten Inlet with heirloom tomatoes, crown daisy, basil, and dill oil.",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Homemade country sourdough bread",
+      "description": "Housemade country sourdough with locally milled flours; served with CA Arbequina olive oil or PNW butter.",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Potato and sorrel soup with fermented turnips, turmeric, mint, yogurt and fried spices",
+      "description": "Potato and sorrel soup garnished with fermented turnips, turmeric, mint, yogurt, and fried spices.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Japanese eggplant salad with celery, yellow nectarines, preserved kumquats, shiso, and walnuts",
+      "description": "Japanese eggplant salad with celery, yellow nectarines, preserved kumquats, shiso, and walnuts.",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Grilled corn salad with celtuce, marinated oyster mushrooms, purslane, frisée and green coriander oil",
+      "description": "Grilled corn salad with celtuce, marinated oyster mushrooms, purslane, frisée, and green coriander oil.",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Watermelon, cucumber, and costata romanesco squash salad with sesame, scallion, and roasted tomatillo",
+      "description": "Watermelon, cucumber, and costata romanesco squash salad with sesame, scallion, and roasted tomatillo.",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Smoky einkorn farrotto with braised watermelon rind, green beans, sunflower seeds and parsley oil",
+      "description": "Smoky einkorn grain farrotto with braised watermelon rind, green beans, sunflower seeds, and parsley oil.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Grilled & olive oil poached albacore tuna",
+      "description": "Grilled and olive oil poached albacore tuna with new potatoes, chili aioli, heirloom tomatoes, and lovage.",
+      "price_cents": 3400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Grilled Olsen Farm pork chop",
+      "description": "Grilled Olsen Farm pork chop with stewed sweet peppers, slow cooked Italian plums, pounded basil, and hazelnuts.",
+      "price_cents": 3800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Semolina flummery with bayleaf crème anglaise, nectarines and pecans",
+      "description": "Semolina flummery served with bayleaf crème anglaise, nectarines, and pecans.",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Strawberry ice cream with sesame brittle, basil oil & whipped cream",
+      "description": "Strawberry ice cream topped with sesame brittle, basil oil, and whipped cream.",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Toasted fig leaf yogurt pudding with shirt plum sorbet and roasted grapes",
+      "description": "Toasted fig leaf yogurt pudding served with shirt plum sorbet and roasted grapes.",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

@@ -1,0 +1,2044 @@
+{
+  "restaurant": "Earls Kitchen + Bar",
+  "neighborhood": "Bellevue",
+  "cuisine": "Restaurant",
+  "venue_format": "full-menu",
+  "menu_completeness": "full",
+  "source_url": "https://earls.ca/locations/bellevue/menu/",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Full menu captured for Earls Kitchen + Bar, Bellevue WA, including food, cocktails, wine, beer, and zero-proof sections. Long bottle-only wine list partially captured (by-the-glass wines included in full; bottle-only wines noted but skipped for brevity where no BTG price existed). Happy Hour pricing captured as price_note where applicable.",
+  "dishes": [
+    {
+      "course_type": "entree",
+      "name": "Tuscan Seared Salmon",
+      "description": "Pan-roasted gnocchetti, corn, oven-dried tomatoes, white wine cream sauce, arugula, fresh basil",
+      "price_cents": 3875,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Chocolate Banana Cream Pie",
+      "description": "Vanilla pastry cream, dark chocolate ganache, Chantilly cream, graham cracker crust",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Honey Glazed Tomahawk Pork Chop",
+      "description": "Kurobuta bone-in 14oz chop, smoky harissa, chermoula sauce, tamarind date chutney, garlic mashed potatoes, seasonal vegetables",
+      "price_cents": 4675,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Miso-Glazed Chilean Sea Bass",
+      "description": "Shiro miso marinade, mushroom dashi broth, quinoa, bok choy",
+      "price_cents": 4975,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Shrimp + Scallop Spaghettini",
+      "description": "Basil almond pesto, garlic jumbo shrimp, seared scallops, oven-roasted tomatoes, micro cilantro, parmesan",
+      "price_cents": 3675,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Seafood Tower",
+      "description": "Oysters, jumbo shrimp cocktail, ahi tuna tataki, spicy California roll, lobster tail, mignonette, spicy cocktail sauce. Serves 4-6",
+      "price_cents": 14900,
+      "price_note": "Happy Hour price: $125",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Seafood Platter",
+      "description": "Oysters, jumbo shrimp cocktail, ahi tuna tataki, spicy California roll, lobster tail, mignonette, spicy cocktail sauce. Serves 2-4",
+      "price_cents": 9500,
+      "price_note": "Happy Hour price: $75. Add $50 to make it a tower.",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Steak + Sushi",
+      "description": "Tataki-style 4oz USDA Prime sirloin, ponzu sauce, choice of sushi. Upgrade to 6oz filet available for additional $29",
+      "price_cents": 3950,
+      "price_note": "Upgrade to 6oz filet +$29",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Crispy Rice Sushi – Spicy Salmon",
+      "description": "Crispy sushi rice, dashi mayo, unagi, micro cilantro, spicy salmon",
+      "price_cents": 2150,
+      "price_note": "Happy Hour price: $14",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Crispy Rice Sushi – Ahi Tuna",
+      "description": "Crispy sushi rice, dashi mayo, unagi, micro cilantro, spicy ahi tuna",
+      "price_cents": 2150,
+      "price_note": "Happy Hour price: $14",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Truffle Fries",
+      "description": "Peppercorn melange, white truffle aioli, freshly grated parmesan",
+      "price_cents": 1450,
+      "price_note": "Happy Hour price: $10",
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Earls Hot Wings",
+      "description": "Creamy ranch dip",
+      "price_cents": 2375,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Crispy Birria Tacos",
+      "description": "Tender braised beef, crispy cheddar, shallots, fresh cilantro, served with spiced beef broth",
+      "price_cents": 2175,
+      "price_note": "Happy Hour price: $16",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Sticky Korean Ribs",
+      "description": "Sweet and spicy gochujang sauce, crispy onions, chilis, micro cilantro, fresh lime",
+      "price_cents": 2475,
+      "price_note": "Happy Hour snack size: $10",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Szechuan Shrimp + Pork Dumplings",
+      "description": "Chili crunch, black vinegar, roasted peanuts, green onions",
+      "price_cents": 1775,
+      "price_note": "Happy Hour price: $14",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Crispy Chili Tofu",
+      "description": "Sriracha aioli, togarashi, sweet chili soy",
+      "price_cents": 1675,
+      "price_note": "Happy Hour price: $10",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Yuzu Calamari",
+      "description": "Crispy squid, jalapeño, yuzu aioli, fresh cucumber",
+      "price_cents": 2375,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Charred Corn + Avocado Dip",
+      "description": "Chipotle aioli, Tajin, feta, crispy corn tortillas",
+      "price_cents": 1675,
+      "price_note": "Happy Hour price: $10",
+      "dietary_tags": [
+        "GF",
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Oysters On The Half Shell – Dozen",
+      "description": "Mignonette, horseradish, lemon",
+      "price_cents": 4500,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Oysters On The Half Shell – Half Dozen",
+      "description": "Mignonette, horseradish, lemon",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Oysters On The Half Shell – Single",
+      "description": "Mignonette, horseradish, lemon",
+      "price_cents": 400,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Ahi Tuna Tataki",
+      "description": "Pickled shimeji mushrooms, yuzu broth, avocado purée",
+      "price_cents": 2150,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Spicy California Roll",
+      "description": "Yuzu crab, avocado, cucumber, sriracha aioli, sesame soy paper",
+      "price_cents": 2375,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Aburi Salmon Sushi Press",
+      "description": "Torched dashi salmon, jalapeño, pickled ginger, micro cilantro, unagi",
+      "price_cents": 2275,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Vegan Garden Burger",
+      "description": "100% plant-based patty, vegan mayonnaise, mustard, leaf lettuce, tomato, pickle, red onion",
+      "price_cents": 2375,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Vegan Crispy Chili Tofu",
+      "description": "Sriracha aioli, togarashi, sweet chili soy",
+      "price_cents": 1675,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Vegan Korean Tofu Bibimbap",
+      "description": "Crispy rice, soy ginger mushrooms, shredded carrot, gochujang sauce",
+      "price_cents": 2675,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Vegan Charred Corn + Avocado Dip",
+      "description": "Chipotle aioli, Tajin, crispy corn tortillas",
+      "price_cents": 1675,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Nashville Crispy Chicken Sandwich",
+      "description": "Hot fried chicken thigh, lemon slaw, sweet pickle, honey mustard mayonnaise, toasted brioche bun. Served with French fries.",
+      "price_cents": 2475,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Garden Burger",
+      "description": "100% plant-based patty, tomato, red onion, leaf lettuce, pickle, mayonnaise, mustard, toasted brioche bun. Served with French fries.",
+      "price_cents": 2375,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Earls Classic Burger",
+      "description": "Ground chuck patty, tomato, red onion, leaf lettuce, pickle, mayonnaise, mustard, toasted brioche bun. Served with French fries.",
+      "price_cents": 2175,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Deluxe Burger",
+      "description": "Ground chuck patty, caramelized onion aioli, dry-cured bacon, American cheddar, tomato, leaf lettuce, pickle, toasted brioche bun. Served with French fries.",
+      "price_cents": 2675,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cajun Blackened Chicken",
+      "description": "Cajun chicken breast, confit garlic butter, warm potato salad, dry-cured bacon, coleslaw, kale oil",
+      "price_cents": 3375,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Korean Beef Bibimbap",
+      "description": "Thinly sliced beef, crispy rice, soy ginger mushrooms, gochujang sauce, soft egg, kimchi",
+      "price_cents": 2975,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Spicy Calabrian Pasta",
+      "description": "Fresh burrata, caramelized chorizo sausage, Calabrian chili rosé, garlic bread crumbs, parmesan, fresh basil",
+      "price_cents": 2675,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Truffle Tortellini",
+      "description": "Black truffle cream, ricotta, spinach, seasonal vegetables, fresh basil, parmesan. Add-ons: chicken +$8, grilled garlic jumbo shrimp +$13, 4oz USDA Prime sirloin +$15",
+      "price_cents": 2850,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Surf + Turf – 6oz Filet",
+      "description": "Chargrilled 6oz filet, grilled garlic jumbo shrimp, garlic mashed potatoes, seasonal vegetables. Upgrade shrimp to lobster tail +$13.",
+      "price_cents": 7275,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Surf + Turf – 8oz Filet",
+      "description": "Chargrilled 8oz filet, grilled garlic jumbo shrimp, garlic mashed potatoes, seasonal vegetables. Upgrade shrimp to lobster tail +$13.",
+      "price_cents": 8275,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Surf + Turf – 12oz USDA Prime Ribeye",
+      "description": "Chargrilled 12oz USDA Prime ribeye, grilled garlic jumbo shrimp, garlic mashed potatoes, seasonal vegetables. Upgrade shrimp to lobster tail +$13.",
+      "price_cents": 8775,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Black Truffle Butter Steak – 6oz Filet",
+      "description": "Garlic mashed potatoes, seasonal vegetables, black truffle butter",
+      "price_cents": 6475,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Black Truffle Butter Steak – 8oz Filet",
+      "description": "Garlic mashed potatoes, seasonal vegetables, black truffle butter",
+      "price_cents": 7475,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Black Truffle Butter Steak – 12oz USDA Prime Ribeye",
+      "description": "Garlic mashed potatoes, seasonal vegetables, black truffle butter",
+      "price_cents": 7975,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Peppercorn Steak – 6oz Filet",
+      "description": "Garlic mashed potatoes, seasonal vegetables, peppercorn sauce",
+      "price_cents": 6475,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Peppercorn Steak – 8oz Filet",
+      "description": "Garlic mashed potatoes, seasonal vegetables, peppercorn sauce",
+      "price_cents": 7475,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Peppercorn Steak – 12oz USDA Prime Ribeye",
+      "description": "Garlic mashed potatoes, seasonal vegetables, peppercorn sauce",
+      "price_cents": 7975,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cajun Blackened Steak – 6oz Filet",
+      "description": "Garlic mashed potatoes, seasonal vegetables, Cajun blackening spice",
+      "price_cents": 6275,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cajun Blackened Steak – 8oz Filet",
+      "description": "Garlic mashed potatoes, seasonal vegetables, Cajun blackening spice",
+      "price_cents": 7275,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cajun Blackened Steak – 12oz USDA Prime Ribeye",
+      "description": "Garlic mashed potatoes, seasonal vegetables, Cajun blackening spice",
+      "price_cents": 7775,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Steak + Truffle Tortellini",
+      "description": "Chargrilled 4oz USDA Prime sirloin, black truffle cream, ricotta, spinach, seasonal vegetables, fresh basil, parmesan. Upgrade to 6oz filet +$29.",
+      "price_cents": 4350,
+      "price_note": "Upgrade to 6oz filet +$29",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Steak Frites",
+      "description": "Chargrilled 4oz USDA Prime sirloin, French fries, horseradish cream, garden greens. Upgrade to 6oz filet +$29.",
+      "price_cents": 3450,
+      "price_note": "Upgrade to 6oz filet +$29. Happy Hour Petite version: $16",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Classic Filet Tenderloin 6oz",
+      "description": "Aged minimum 45 days. Garlic mashed potatoes, seasonal vegetables",
+      "price_cents": 5975,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Classic Filet Tenderloin 8oz",
+      "description": "Aged minimum 45 days. Garlic mashed potatoes, seasonal vegetables",
+      "price_cents": 6975,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Classic USDA Prime Ribeye 12oz",
+      "description": "Aged minimum 45 days. Garlic mashed potatoes, seasonal vegetables",
+      "price_cents": 7475,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Baja Tacos",
+      "description": "Crispy battered Atlantic cod, pineapple jalapeño salsa, cabbage, smashed avocado, chipotle crema. Served with tortilla chips + salsa roja.",
+      "price_cents": 2175,
+      "price_note": "Happy Hour individual Baja Fish Taco: $7",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pollo Tacos",
+      "description": "Grilled chicken, smashed avocado, charred corn, pickled onions, chipotle crema, cabbage, crumbled feta, cilantro. Served with tortilla chips + salsa roja.",
+      "price_cents": 2375,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Carne Tacos",
+      "description": "Chargrilled sirloin steak, smashed avocado, charred corn, pickled onions, chipotle crema, cabbage, crumbled feta, cilantro. Served with tortilla chips + salsa roja.",
+      "price_cents": 2675,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Ahi Tuna Poke Bowl",
+      "description": "Fresh mango, avocado, sesame seaweed salad, cucumber, macadamia nuts, seasoned sushi rice, dashi mayo",
+      "price_cents": 2675,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Southwest Chicken Avocado Salad",
+      "description": "Grilled Cajun chicken, charred corn, dates, avocado, crumbled feta, black beans, peanut lime vinaigrette",
+      "price_cents": 2575,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Cobb Salad",
+      "description": "Smoked bacon, crumbled blue cheese, oven-roasted tomatoes, avocado, soft boiled egg, creamy ranch dressing. Add-ons: chicken +$8, grilled garlic jumbo shrimp +$13, 4oz USDA Prime sirloin +$15",
+      "price_cents": 1850,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Little Gem Caesar Salad",
+      "description": "Parmesan, toasted garlic bread crumb, parsley, fresh lemon, Calabrian chili dressing. Add-ons: chicken +$8, grilled garlic jumbo shrimp +$13, salmon +$15",
+      "price_cents": 1575,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Crème Brûlée Cheesecake",
+      "description": "New York-style, vanilla crème anglaise, fresh berries, Chantilly cream",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Sticky Toffee Chocolate Pudding",
+      "description": "Almond florentine, fresh berries, vanilla bean ice cream",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Key Lime Pie",
+      "description": "Toasted coconut, Chantilly cream, almond crumble, lime",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chilaquiles Brunch Bowl",
+      "description": "Poached eggs, spicy chorizo, crispy tortilla chips, salsa roja, charred corn, black beans, feta, pickled red onions, avocado, chipotle mayo, crispy potato pavé",
+      "price_cents": 2075,
+      "price_note": "Happy Hour brunch price: $17",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Classic Benedict",
+      "description": "Poached eggs, Virginia ham, sourdough toast, hollandaise",
+      "price_cents": 1875,
+      "price_note": "Happy Hour brunch price: $13",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Avocado Benedict",
+      "description": "Poached eggs, avocado, sourdough toast, hollandaise",
+      "price_cents": 1975,
+      "price_note": "Happy Hour brunch price: $15",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Almond Berry Pancake",
+      "description": "Fresh berries, vanilla crème anglaise, almond florentine crumble, raspberry coulis, Chantilly cream, maple syrup",
+      "price_cents": 1675,
+      "price_note": "Happy Hour brunch price: $13",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "American Breakfast",
+      "description": "Eggs sunny side up, dry-cured bacon, sourdough toast, crispy potato pavé, garden greens. Hangover size available +$4.",
+      "price_cents": 1850,
+      "price_note": "Happy Hour brunch price: $15. Hangover size +$4.",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Breakfast Burger",
+      "description": "Ground chuck patty, fried egg, dry-cured bacon, American cheddar, tomato, onion, lettuce, pickles, brioche bun, crispy potato pavé, garden greens",
+      "price_cents": 2375,
+      "price_note": "Happy Hour brunch price: $17",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Steak + Eggs",
+      "description": "Chargrilled sirloin steak, two eggs sunny side up, artisan bread, crispy potato pavé, garden greens",
+      "price_cents": 2675,
+      "price_note": "Happy Hour brunch price: $19",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Nashville Crispy Chicken + Waffles",
+      "description": "Seasoned crispy fried chicken, waffles, maple syrup",
+      "price_cents": 2675,
+      "price_note": "Happy Hour brunch price: $19",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tomato + Feta Shakshuka",
+      "description": "Oven-baked eggs, roasted red pepper tomato sauce, black olives, feta, jalapeño, garlic toast, chipotle cayenne oil, cilantro",
+      "price_cents": 1700,
+      "price_note": "Happy Hour brunch price: $15",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Nashville Crispy Chicken + Pickle Skewers",
+      "description": "Happy Hour exclusive",
+      "price_cents": 1400,
+      "price_note": "Happy Hour exclusive",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Petite Steak Frites",
+      "description": "Happy Hour exclusive",
+      "price_cents": 1600,
+      "price_note": "Happy Hour exclusive; GF",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "cocktail",
+      "name": "Colada Crush",
+      "style": "Tropical cocktail",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Guava Vodka Crush",
+      "style": "Fruity cocktail",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "The Spicy Margarita",
+      "style": "Margarita",
+      "glass_cents": 1750,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Mango Smokeshow Margarita",
+      "style": "Margarita",
+      "glass_cents": 1750,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Peach Bellini Margarita",
+      "style": "Margarita",
+      "glass_cents": 1850,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Premier '42 Margarita",
+      "style": "Premium Margarita – party size",
+      "glass_cents": 6500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Guava Margarita",
+      "style": "Margarita",
+      "glass_cents": 1750,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Don Julio Reserve Margarita",
+      "style": "Premium Margarita",
+      "glass_cents": 2400,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Earls Margarita",
+      "style": "Classic Margarita",
+      "glass_cents": 1700,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Strawberry Cosmopolitan",
+      "style": "Martini",
+      "glass_cents": 1800,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Nitro Espresso Martini",
+      "style": "Martini",
+      "glass_cents": 1800,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Tequila Espresso Martini",
+      "style": "Martini",
+      "glass_cents": 1975,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Lychee Tini",
+      "style": "Martini",
+      "glass_cents": 1750,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Espresso Martini Tower – Serves 4",
+      "style": "Martini – large format",
+      "glass_cents": 7000,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Espresso Martini Tower – Serves 8",
+      "style": "Martini – large format",
+      "glass_cents": 14000,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Party Size Margarita",
+      "style": "Margarita – large format",
+      "glass_cents": 6500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Spritz Tower – Serves 4",
+      "style": "Spritz – large format",
+      "glass_cents": 6000,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Spritz Tower – Serves 8",
+      "style": "Spritz – large format",
+      "glass_cents": 12000,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Earls Old Fashioned",
+      "style": "Old Fashioned",
+      "glass_cents": 2200,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Amaretto Sour",
+      "style": "Sour",
+      "glass_cents": 1700,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Passion Fruit Mai Tai",
+      "style": "Tropical cocktail",
+      "glass_cents": 1700,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Sparkling Peach Mojito",
+      "style": "Mojito",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Sunset Spritz",
+      "style": "Spritz",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Tiny Tini Espresso Martini",
+      "style": "Cheeky / mini cocktail",
+      "glass_cents": 1000,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Mini Strawberry Margarita Shot",
+      "style": "Cheeky / shot",
+      "glass_cents": 800,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Cocktail Tower – Aperol or Sunset Spritz or Nitro Espresso Martini",
+      "style": "Brunch cocktail – large format, serves 4",
+      "glass_cents": 4000,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Aperol Spritz",
+      "style": "Spritz – brunch",
+      "glass_cents": 1200,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Strawberry Cosmopolitan (Brunch)",
+      "style": "Cocktail – brunch",
+      "glass_cents": 1200,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Traditional Bloody Mary",
+      "style": "Cocktail – brunch",
+      "glass_cents": 1000,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Mimosa",
+      "style": "Cocktail – brunch",
+      "glass_cents": 1000,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Bottomless Mimosas",
+      "style": "Cocktail – brunch bottomless (Tues/Sat/Sun until 3pm, 2hr limit)",
+      "glass_cents": 3000,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Tiny Tiny Espresso Martini",
+      "style": "Cocktail – brunch mini",
+      "glass_cents": 700,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Heritage Columbia Valley Chardonnay",
+      "style": "Chardonnay",
+      "glass_cents": 1200,
+      "bottle_cents": 5400,
+      "region": "Washington, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Cambria Katherine's Vineyard Chardonnay",
+      "style": "Chardonnay",
+      "glass_cents": 1500,
+      "bottle_cents": 6800,
+      "region": "California, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Matanzas Creek Chenin Blanc",
+      "style": "Chenin Blanc",
+      "glass_cents": 1425,
+      "bottle_cents": 6400,
+      "region": "California, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Borghi Ad Est Pinot Grigio",
+      "style": "Pinot Grigio",
+      "glass_cents": 1225,
+      "bottle_cents": 5500,
+      "region": "Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Settlement Sauvignon Blanc",
+      "style": "Sauvignon Blanc",
+      "glass_cents": 1450,
+      "bottle_cents": 6500,
+      "region": "New Zealand",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Francois Carillon Bourgogne Cote d'Or Chardonnay",
+      "style": "Chardonnay",
+      "glass_cents": null,
+      "bottle_cents": 11000,
+      "region": "France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Far Niente Napa Valley Chardonnay",
+      "style": "Chardonnay",
+      "glass_cents": null,
+      "bottle_cents": 14000,
+      "region": "California, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Rombauer Carneros Chardonnay",
+      "style": "Chardonnay",
+      "glass_cents": null,
+      "bottle_cents": 9500,
+      "region": "California, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "La Crema Sonoma Coast Chardonnay",
+      "style": "Chardonnay",
+      "glass_cents": null,
+      "bottle_cents": 6500,
+      "region": "California, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Kendall-Jackson Vintner's Reserve Pinot Gris",
+      "style": "Pinot Gris",
+      "glass_cents": null,
+      "bottle_cents": 4900,
+      "region": "California, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Louis Michel Premier Cru Chablis Chardonnay",
+      "style": "Chablis / Chardonnay",
+      "glass_cents": null,
+      "bottle_cents": 11400,
+      "region": "France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "August Kesseler 'R' Riesling",
+      "style": "Riesling",
+      "glass_cents": null,
+      "bottle_cents": 5800,
+      "region": "Germany",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Ceretto Langhe Arneis",
+      "style": "Arneis",
+      "glass_cents": null,
+      "bottle_cents": 7400,
+      "region": "Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Pieropan Soave Classico Garganega",
+      "style": "Garganega / Soave",
+      "glass_cents": null,
+      "bottle_cents": 5900,
+      "region": "Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Dom. Fouassier Sancerre Sauvignon Blanc",
+      "style": "Sauvignon Blanc / Sancerre",
+      "glass_cents": null,
+      "bottle_cents": 9400,
+      "region": "France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Cloudy Bay Sauvignon Blanc",
+      "style": "Sauvignon Blanc",
+      "glass_cents": null,
+      "bottle_cents": 9700,
+      "region": "New Zealand",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Duckhorn North Coast Sauvignon Blanc",
+      "style": "Sauvignon Blanc",
+      "glass_cents": null,
+      "bottle_cents": 7500,
+      "region": "California, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Shaw + Smith Sauvignon Blanc",
+      "style": "Sauvignon Blanc",
+      "glass_cents": null,
+      "bottle_cents": 6900,
+      "region": "Australia",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bollicini Prosecco",
+      "style": "Prosecco",
+      "glass_cents": 1250,
+      "bottle_cents": 5600,
+      "region": "Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Dom Perignon Vintage Brut",
+      "style": "Champagne",
+      "glass_cents": null,
+      "bottle_cents": 49500,
+      "region": "France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bollinger Special Cuvée Brut",
+      "style": "Champagne",
+      "glass_cents": null,
+      "bottle_cents": 18500,
+      "region": "France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Laurent-Perrier Cuvée Brut Rosé",
+      "style": "Rosé Champagne",
+      "glass_cents": null,
+      "bottle_cents": 18200,
+      "region": "France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Veuve Clicquot Brut",
+      "style": "Champagne",
+      "glass_cents": null,
+      "bottle_cents": 14200,
+      "region": "France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Möet & Chandon Mini Impérial Brut",
+      "style": "Champagne – Mini",
+      "glass_cents": null,
+      "bottle_cents": 3100,
+      "region": "France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Sauvage Blanc de Blancs",
+      "style": "Sparkling – Blanc de Blancs",
+      "glass_cents": null,
+      "bottle_cents": 6900,
+      "region": "New Mexico, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Ferrari Brut Rose",
+      "style": "Sparkling Rosé",
+      "glass_cents": null,
+      "bottle_cents": 8600,
+      "region": "Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Duckhorn Napa Valley Cabernet Sauvignon",
+      "style": "Cabernet Sauvignon",
+      "glass_cents": 2000,
+      "bottle_cents": 9000,
+      "region": "California, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Murphy-Goode Cabernet Sauvignon",
+      "style": "Cabernet Sauvignon",
+      "glass_cents": 1450,
+      "bottle_cents": 6500,
+      "region": "California, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Marqués de Riscal Rioja Reserva Tempranillo",
+      "style": "Tempranillo / Rioja Reserva",
+      "glass_cents": 1550,
+      "bottle_cents": 7000,
+      "region": "Spain",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Antinori Toscana Rosso Sangiovese",
+      "style": "Sangiovese / Rosso",
+      "glass_cents": 1400,
+      "bottle_cents": 6300,
+      "region": "Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Siduri Santa Barbara Pinot Noir",
+      "style": "Pinot Noir",
+      "glass_cents": 1450,
+      "bottle_cents": 6500,
+      "region": "California, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Col Solare Red Mountain Cabernet Sauvignon",
+      "style": "Cabernet Sauvignon",
+      "glass_cents": null,
+      "bottle_cents": 18500,
+      "region": "Washington, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Louis Martini the Gryphon Napa Valley",
+      "style": "Red blend",
+      "glass_cents": null,
+      "bottle_cents": 15000,
+      "region": "California, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Lingua Franca Willamette Valley Pinot Noir",
+      "style": "Pinot Noir",
+      "glass_cents": null,
+      "bottle_cents": 9800,
+      "region": "Oregon, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Joseph Phelps Cabernet Sauvignon",
+      "style": "Cabernet Sauvignon",
+      "glass_cents": null,
+      "bottle_cents": 17000,
+      "region": "California, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Caymus Vineyards Cabernet Sauvignon",
+      "style": "Cabernet Sauvignon",
+      "glass_cents": null,
+      "bottle_cents": 17500,
+      "region": "California, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Austin Hope Paso Robles Cabernet Sauvignon",
+      "style": "Cabernet Sauvignon",
+      "glass_cents": null,
+      "bottle_cents": 14000,
+      "region": "California, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Silver Oak Alexander Valley Cabernet Sauvignon",
+      "style": "Cabernet Sauvignon",
+      "glass_cents": null,
+      "bottle_cents": 18000,
+      "region": "California, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Unshackled by the Prisoner Cabernet Sauvignon",
+      "style": "Cabernet Sauvignon",
+      "glass_cents": null,
+      "bottle_cents": 7000,
+      "region": "California, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Orin Swift 8 Years In The Desert Zinfandel + Syrah",
+      "style": "Zinfandel / Syrah blend",
+      "glass_cents": null,
+      "bottle_cents": 10200,
+      "region": "California, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Browne Tribute Red Cabernet Sauvignon + Merlot",
+      "style": "Red blend",
+      "glass_cents": null,
+      "bottle_cents": 8800,
+      "region": "Washington, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "The Prisoner Red Zinfandel + Cabernet Sauvignon",
+      "style": "Red blend",
+      "glass_cents": null,
+      "bottle_cents": 10000,
+      "region": "California, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Duckhorn Decoy Merlot",
+      "style": "Merlot",
+      "glass_cents": null,
+      "bottle_cents": 7000,
+      "region": "California, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Famille Perrin Côtes du Rhône Réserve Grenache + Syrah",
+      "style": "Grenache / Syrah",
+      "glass_cents": null,
+      "bottle_cents": 5900,
+      "region": "France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Catena High Mountain Vines Malbec",
+      "style": "Malbec",
+      "glass_cents": null,
+      "bottle_cents": 5900,
+      "region": "Argentina",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Rocca delle Macíe Chianti Classico Sangiovese",
+      "style": "Sangiovese / Chianti Classico",
+      "glass_cents": null,
+      "bottle_cents": 6500,
+      "region": "Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Flowers Sonoma Coast Pinot Noir",
+      "style": "Pinot Noir",
+      "glass_cents": null,
+      "bottle_cents": 11000,
+      "region": "California, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Michele Chiarlo Le Orme Barbera",
+      "style": "Barbera",
+      "glass_cents": null,
+      "bottle_cents": 5400,
+      "region": "Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "WillaKenzie Willamette Valley Pinot Noir",
+      "style": "Pinot Noir",
+      "glass_cents": null,
+      "bottle_cents": 10500,
+      "region": "Oregon, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Heritage Willamette Pinot Noir",
+      "style": "Pinot Noir",
+      "glass_cents": null,
+      "bottle_cents": 6200,
+      "region": "Oregon, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Stolpman Love You Bunches Sangiovese",
+      "style": "Sangiovese",
+      "glass_cents": null,
+      "bottle_cents": 6500,
+      "region": "California, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "La Crema Monterey Pinot Noir Rosé",
+      "style": "Rosé",
+      "glass_cents": 1450,
+      "bottle_cents": 6500,
+      "region": "California, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Calafuria Rosé Negroamaro",
+      "style": "Rosé",
+      "glass_cents": 1300,
+      "bottle_cents": 5800,
+      "region": "Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Roseblood d'Estoublon Grenache + Cinsault",
+      "style": "Rosé",
+      "glass_cents": 1600,
+      "bottle_cents": 7200,
+      "region": "France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Angry Orchard Cider",
+      "style": "Cider",
+      "glass_cents": 800,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Guinness",
+      "style": "Stout – bottle/can",
+      "glass_cents": 1050,
+      "bottle_cents": null,
+      "region": "Ireland",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Miller High Life",
+      "style": "Lager – bottle/can",
+      "glass_cents": 800,
+      "bottle_cents": null,
+      "region": "USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Michelob Ultra",
+      "style": "Light Lager – bottle/can",
+      "glass_cents": 800,
+      "bottle_cents": null,
+      "region": "USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Corona",
+      "style": "Lager – bottle/can",
+      "glass_cents": 900,
+      "bottle_cents": null,
+      "region": "Mexico",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Bud Light",
+      "style": "Light Lager – bottle/can",
+      "glass_cents": 800,
+      "bottle_cents": null,
+      "region": "USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Amber Ale – Mac & Jack's Brewery",
+      "style": "Amber Ale – draft",
+      "glass_cents": 975,
+      "bottle_cents": null,
+      "region": "Washington, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Hazy IPA – Silver City Tropic Haze",
+      "style": "Hazy IPA – draft",
+      "glass_cents": 975,
+      "bottle_cents": null,
+      "region": "Washington, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "IPA – Elysian Space Dust",
+      "style": "IPA – draft",
+      "glass_cents": 1000,
+      "bottle_cents": null,
+      "region": "Washington, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "IPA – Georgetown Brewing Bodhizafa",
+      "style": "IPA – draft",
+      "glass_cents": 975,
+      "bottle_cents": null,
+      "region": "Washington, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Hazy Pale Ale – Fremont Brewing Sky Kraken",
+      "style": "Hazy Pale Ale – draft",
+      "glass_cents": 975,
+      "bottle_cents": null,
+      "region": "Washington, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Pale Ale – Georgetown Brewing Manny's",
+      "style": "Pale Ale – draft",
+      "glass_cents": 975,
+      "bottle_cents": null,
+      "region": "Washington, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Hefeweizen – Widmer Brothers Hefe",
+      "style": "Hefeweizen – draft",
+      "glass_cents": 975,
+      "bottle_cents": null,
+      "region": "Oregon, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Pilsner – Stella Artois",
+      "style": "Pilsner – draft",
+      "glass_cents": 1100,
+      "bottle_cents": null,
+      "region": "Belgium",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Light Lager – Michelob Ultra (draft)",
+      "style": "Light Lager – draft",
+      "glass_cents": 950,
+      "bottle_cents": null,
+      "region": "USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Lager – Modelo Especial",
+      "style": "Lager – draft",
+      "glass_cents": 1075,
+      "bottle_cents": null,
+      "region": "Mexico",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Pilsner – Georgetown Brewing Roger's",
+      "style": "Pilsner – draft",
+      "glass_cents": 975,
+      "bottle_cents": null,
+      "region": "Washington, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Light Lager – Bud Light (draft)",
+      "style": "Light Lager – draft",
+      "glass_cents": 900,
+      "bottle_cents": null,
+      "region": "USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Strawberry Arnold Palmer",
+      "style": "Zero Proof",
+      "glass_cents": 900,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Italian Spritz (Zero Proof)",
+      "style": "Zero Proof",
+      "glass_cents": 900,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Rotating Sparkling Lemonade",
+      "style": "Zero Proof",
+      "glass_cents": 900,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Strawberry Hibiscus Mule",
+      "style": "Zero Proof",
+      "glass_cents": 1000,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Picante Margarita (Zero Proof)",
+      "style": "Zero Proof",
+      "glass_cents": 1300,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Coconut Mango Cooler",
+      "style": "Zero Proof",
+      "glass_cents": 1000,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Michelob Ultra Zero",
+      "style": "Non-Alcoholic Beer – 0.0% ABV",
+      "glass_cents": 825,
+      "bottle_cents": null,
+      "region": "USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Guinness 0",
+      "style": "Non-Alcoholic Stout – 0.0% ABV",
+      "glass_cents": 925,
+      "bottle_cents": null,
+      "region": "Ireland",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Athletic Brewing Run Wild IPA",
+      "style": "Non-Alcoholic IPA – 0.5% ABV",
+      "glass_cents": 825,
+      "bottle_cents": null,
+      "region": "USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Corona Non-alcoholic",
+      "style": "Non-Alcoholic Lager – 0.5% ABV",
+      "glass_cents": 825,
+      "bottle_cents": null,
+      "region": "Mexico",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Red Bull",
+      "style": "Energy Drink",
+      "glass_cents": 800,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Ginger Kombucha",
+      "style": "Kombucha",
+      "glass_cents": 800,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    }
+  ]
+}

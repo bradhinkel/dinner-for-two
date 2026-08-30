@@ -1,0 +1,237 @@
+{
+  "restaurant": "Bar Bayonne",
+  "neighborhood": "",
+  "cuisine": "Bar",
+  "venue_format": "share-plate",
+  "menu_completeness": "partial",
+  "source_url": "https://barbayonne.com/food-menu/",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Full food menu captured including snacks, charcuterie/cheese, sandwiches, and sweets. Drinks menu not provided in raw text and was skipped. Tinned fish is market price plus $10 markup. Cheese board has tiered pricing for 1/2/3 cheeses.",
+  "dishes": [
+    {
+      "course_type": "plate",
+      "name": "Olives",
+      "description": "Olives",
+      "price_cents": 600,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Bread & Butter",
+      "description": "Warm baguette with salted butter. Extra butter available for $3.",
+      "price_cents": 700,
+      "price_note": "Extra butter +$3",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Oysters",
+      "description": "Northwest oysters on the half shell with mignonette. Special 1–4PM: dozen oysters + a bottle of cava for $60.",
+      "price_cents": 350,
+      "price_note": "$3.50 each / $21 half dozen / $42 dozen. Raw shellfish advisory applies.",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Mayonegg",
+      "description": "French deviled eggs with paprika mayo, fines herbes and capers. Add boquerones for $3.",
+      "price_cents": 1000,
+      "price_note": "Add boquerones +$3",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Ham & Chips",
+      "description": "A stack of thin-sliced cured ham and potato chips. Add piparra peppers, cheese and more chips for $5.",
+      "price_cents": 1600,
+      "price_note": "Add piparra peppers, cheese and more chips +$5",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Tinned Fish",
+      "description": "Pick a tin from the market; the kitchen provides the accompaniments. Priced at market price plus $10.",
+      "price_cents": null,
+      "price_note": "Market price + $10",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Paté de Campagne",
+      "description": "Housemade pork paté with bread, butter and pickles. May contain mushrooms, nuts or other allergens.",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Planche de Charcuterie",
+      "description": "Chef's choice of housemade and imported charcuterie, pickles, mustard and warm baguette.",
+      "price_cents": 3000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Assiette de Fromage",
+      "description": "Chef's choice of one, two or three cheeses with house jam and warm baguette.",
+      "price_cents": 1200,
+      "price_note": "One cheese $12 / two cheeses $22 / three cheeses $30",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Jambon-Beurre",
+      "description": "The iconic French sandwich with jambon de Paris, butter, mustard and cornichons on baguette.",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Croque Monsieur",
+      "description": "A baked sandwich on brioche with jambon de Paris, béchamel sauce and Gruyère. Make it a Madame with a soft egg for +$3.",
+      "price_cents": 1500,
+      "price_note": "Add soft egg (Madame) +$3",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Le Hot Dog",
+      "description": "An all-beef Jack Mountain Meats hot dog in a toasted baguette with sauce spéciale and cornichons.",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tuna Melt",
+      "description": "Albacore tuna salad on toasted brioche with pickles, onions and Fromage Américaine.",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Italienne",
+      "description": "Classic deli cold cut sandwich with provolone, pickled peppers, olives, capers and a little salad on baguette.",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Poulet au Jus",
+      "description": "Roasted Mary's free-range chicken with Dijon, cornichons, onions and chicken jus dip.",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Salade Verte",
+      "description": "Lettuces, Brazil nuts, Dijon vinaigrette.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Gazpacho",
+      "description": "A cup of vegetarian soup of the day.",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Krispie Treat",
+      "description": "With Ritz Crackers, chocolate and brown butter.",
+      "price_cents": 500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Cheesecake",
+      "description": "Cheesecake served with house jam.",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

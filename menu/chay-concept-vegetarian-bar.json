@@ -1,0 +1,688 @@
+{
+  "restaurant": "Chay Concept Vegetarian & Bar",
+  "neighborhood": "Bellevue",
+  "cuisine": "Vegetarian",
+  "venue_format": "full-menu",
+  "menu_completeness": "full",
+  "source_url": "https://order.toasttab.com/online/chay-concept-vegetarian-bar-10606-northeast-2nd-street",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "unknown",
+  "extraction_method": "html (rendered)",
+  "notes": "Full à la carte menu captured from online ordering page for Chay Concept Vegetarian & Bar (Bellevue, WA); catering/party items excluded from dishes array as they are bulk/party-size offerings. One item noted as 'SRW 35 D' appeared in the raw text but had no dish name or price — likely a navigation artifact and was omitted. No alcohol/cocktail list present; only non-ABV beverages captured.",
+  "dishes": [
+    {
+      "course_type": "plate",
+      "name": "Tropical Rolls",
+      "description": "Fresh mango, savory imitation beef, mushroom flakes, soy sauce-infused boiled egg, roasted peanuts, crispy shallots, and fragrant 'Rau ram,' served with tangy tamarind sauce, mayonnaise, and chili sauce",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Golden Garlic & Chili Tofu",
+      "description": "Organic tofu infused with fragrant lemongrass, enveloped in house-made chili oil, and crowned with crunchy garlic",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Tom Yum Mushroom",
+      "description": "Delicate oyster mushroom kissed by a zesty tom yum-inspired spicy potion and fresh lemongrass",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Tofu Delight",
+      "description": "Crispy egg tofu paired with earthy shiitake mushrooms, delicate roasted mushroom shreds, and crisp cucumber, all draped in house special sauce",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Chay Fresh Rolls",
+      "description": "Vibrant medley of mushrooms, organic tofu, carrots, jicama, lettuce, and basil enveloped in rice paper",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Crispy Rolls",
+      "description": "Delightful crunch of organic tofu, carrots, taro, vegan egg noodles, and mushrooms, served with 'Nước chấm'",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "PHO Roll",
+      "description": "Imitation beef, bean sprouts, and fresh herbs encased in pho sheets, served with phở dipping elixir",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Salted Egg Tofu",
+      "description": "Crispy egg tofu adorned with salted egg yolk purée, sriracha, thai chili pepper, and fresh herbs",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Purple Yam Soup",
+      "description": "Rich purple yam with house-made mushroom balls, enhanced by the aromatic notes of Vietnamese coriander and cilantro",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Pumpkin and Lotus Seeds Soup",
+      "description": "Velvety blend of silken tofu, sweet pumpkin, and tender lotus seeds, complemented by lotus root, mushrooms, and fresh cilantro",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Papaya Salad",
+      "description": "Vibrant affair featuring imitation beef, mushroom flakes, green papaya, cherry tomatoes, cashews, fresh mint, special dressing, and rice crackers",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Mango Salad",
+      "description": "Organic tofu, Vietnamese coriander, shredded fresh mango, cherry tomatoes, roasted peanuts, pickled daikon, carrot, crispy tofu skin, and 'Nước chấm' dressing",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Fried Rice with Salted Egg",
+      "description": "Jasmine rice, pea, carrot, and mushroom balls crafted from shiitake mushrooms, bean thread noodles, and imitation ham, served with a side of creamy salad with imitation crab, lettuce, and mayonnaise",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Caramelized Eggplants",
+      "description": "Blend of organic tofu, mushrooms, eggplants, black pepper, coconut juice, thai chili pepper, and special house sauce, served with jasmine or purple rice",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Veggie Curry",
+      "description": "Hearty concoction of organic tofu, potatoes, carrots, taro, pumpkin, lotus root, basil, yellow curry, and coconut milk, served with jasmine or purple rice",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Sesame Beef with Lotus Root",
+      "description": "Sliced imitation beef, lotus root, broccoli, and red bell pepper tossed in sesame magic, served with your choice of jasmine or purple rice",
+      "price_cents": 2600,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Ginger Fried Fish",
+      "description": "Imitation fish wrapped in seaweed with caramelized ginger, a refreshing mango salad, cherry tomatoes, and fresh mint, served with jasmine or purple rice",
+      "price_cents": 2500,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pumpkin Fried Rice",
+      "description": "Pumpkin-rich rice with seitan, peas, carrots, and crispy pumpkin panko",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Steamed Lotus Purple Rice",
+      "description": "Chay's purple rice with seitan, organic tofu with lotus seeds, carrots, peas, and leeks, all delicately wrapped and steamed in a lotus leaf",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pineapple Fried Rice",
+      "description": "Whimsical creation with organic tofu, pineapple, seitan, red bell pepper, cashews, egg, and leek, stir-fried with jasmine rice",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Banh Mi Skillet",
+      "description": "Savory skillet creation with banh mi, bean cakes, house-made mushroom pâté, mushroom steak, sunny-side-up egg, cilantro, and house-made mushroom sauce",
+      "price_cents": 2500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Ragu",
+      "description": "Imitation chicken, assorted mushroom, carrot, potato, taro, white beans, in Korean Gochujang and tomato sauce, served with banh mi or rice",
+      "price_cents": 2800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chay Spaghetti",
+      "description": "Mushroom balls crafted from shiitake mushrooms, bean thread noodles, and imitation ham, complemented by oyster mushrooms and cherry tomatoes. Served with a red sauce blending Korean gochujang and tomato sauce.",
+      "price_cents": 2500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tamarind Pho",
+      "description": "Wide pho noodles, luscious caramelized seitan, aromatic basil, beansprouts, roasted peanuts, crunchy shallot, garlic, all drizzled with the house's tangy tamarind sauce",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chay Vermicelli Noodle",
+      "description": "Crispy roll, imitation beef, sesame, vermicelli noodles, lettuce, roasted peanuts, cucumber, pickled daikon and carrot, and basil, served with 'Nước chấm'",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Saigon Egg Noodle",
+      "description": "Dry-style egg noodle adorned with caramelized seitan, shiitake mushrooms, vibrant bok choy, carrots, chives, lotus root, goji berries, and jujube",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Hue Noodle Soup",
+      "description": "Flavorful bowl brimming with organic tofu, mushroom balls, bean cakes, mushrooms, vermicelli rice noodles, peanuts, mint, coriander, and lime",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Egg Noodle Soup",
+      "description": "Comforting brew of caramelized imitation duck, shiitake mushrooms, bok choy, carrots, chives, lotus root, goji berries, jujube, and egg noodles",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "La Lot Platter",
+      "description": "Hand-minced imitation sweet & sour spare ribs, aromatic betel wrap, shredded fresh mango, and angel hair vermicelli. Topped with crispy shallot and roasted peanut, highlighted by garlic-infused chili 'nuoc cham'",
+      "price_cents": 2600,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Side Jasmine Rice",
+      "description": "Steamed jasmine rice",
+      "price_cents": 300,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Side Purple Rice",
+      "description": "Purple rice",
+      "price_cents": 400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Side Egg Noodle",
+      "description": "Side egg noodle",
+      "price_cents": 400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Side Vermicelli Noodle",
+      "description": "Side vermicelli noodle",
+      "price_cents": 400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Extra Panko Pumpkin (2 pcs)",
+      "description": "Two extra crispy panko pumpkin pieces",
+      "price_cents": 600,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Extra Imitation Beef",
+      "description": "Extra imitation beef",
+      "price_cents": 700,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Extra Organic Fried Tofu",
+      "description": "Extra organic fried tofu",
+      "price_cents": 500,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Extra Organic Steamed Tofu",
+      "description": "Extra organic steamed tofu",
+      "price_cents": 500,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Extra Vegetables",
+      "description": "Extra vegetables",
+      "price_cents": 400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Extra Egg",
+      "description": "Extra egg",
+      "price_cents": 300,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Side Soy Egg",
+      "description": "Side soy egg",
+      "price_cents": 350,
+      "price_note": "Currently out of stock",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Side Banh Mi",
+      "description": "Side banh mi bread",
+      "price_cents": 400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Extra Pate",
+      "description": "Extra house-made mushroom pâté",
+      "price_cents": 400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Mochi Ice Cream",
+      "description": "Soft mochi layer on the outside complemented by flavorful Mango, Black Sesame, and Matcha ice cream on the inside, served with rich and velvety chocolate sauce",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Mango Sticky Rice",
+      "description": "Fresh mango, purple sticky rice, coconut cream, and sesame",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Caramel Flan",
+      "description": "Caramel flan and coconut roll",
+      "price_cents": 800,
+      "price_note": "Currently out of stock",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Mango Cheesecake",
+      "description": "Delightful mango cheesecake topped with luscious mango jam and whipped cream",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Chocolate Delight",
+      "description": "Rich chocolate cake, seasonal fresh fruit, and decadent chocolate sauce",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "na",
+      "name": "Lime Soda",
+      "style": "Fresh lime soda",
+      "glass_cents": 600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Coconut Juice",
+      "style": "Coconut juice with young coconut meat",
+      "glass_cents": 600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Thai Iced Tea",
+      "style": "Red thai tea with half & half or coconut milk",
+      "glass_cents": 600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Classic Dripping Coffee",
+      "style": "Vietnamese drip coffee — arabica and robusta blend with condensed milk",
+      "glass_cents": 600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Cheese Coffee",
+      "style": "Vietnamese drip coffee — arabica and robusta blend with condensed milk and cream cheese",
+      "glass_cents": 800,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Sparkling Water",
+      "style": "Sparkling water",
+      "glass_cents": 400,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Coke",
+      "style": "Soft drink",
+      "glass_cents": 400,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Coke Zero",
+      "style": "Soft drink, zero sugar",
+      "glass_cents": 400,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Sprite",
+      "style": "Soft drink",
+      "glass_cents": 400,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "restaurant": "The Coupe & Flute",
+  "neighborhood": "",
+  "cuisine": "Restaurant",
+  "venue_format": "share-plate",
+  "menu_completeness": "partial",
+  "source_url": "https://thecoupeandflute.com/food-menu",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Dinner menu captured with starters, hearth, larder, sweet bites, caviar, and bao buns sections. Bubbles, cocktails, wine/beer, and non-alcoholic beverage menus not included in raw text — beverage list skipped.",
+  "dishes": [
+    {
+      "course_type": "plate",
+      "name": "Popcorn",
+      "description": "Butter, olive salt, butter & lemon pepper or sesame oil & seaweed flakes",
+      "price_cents": 700,
+      "price_note": null,
+      "dietary_tags": [
+        "GF",
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Clam Dip & Crackers",
+      "description": "With saltine crackers, GF option available",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Frites",
+      "description": "Served with Roquefort aioli, house fries. Add fun-cheese grated parmesan +$4.00. GF option available.",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Deviled Tea Eggs",
+      "description": "Traditional marinated tea egg, taken to the next level",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Focaccia & Sardines",
+      "description": "House-made sourdough focaccia with a tin of smoked sardines and lemon-pepper aioli",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Just Focaccia",
+      "description": "House-made focaccia, vegan option available",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "French Onion Soup",
+      "description": "Made with duck stock and topped with toast and melty cheese (8 oz cup)",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Sweet & Sour Chicken Wings",
+      "description": "Pineapple sweet & sour sauced wings, sesame seed, and chives",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Dungeness Crab Cakes",
+      "description": "Heavy on the crab, served with green coconut curry & pepper thread",
+      "price_cents": 2800,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Kimchi Arancini",
+      "description": "Kimchi risotto stuffed with smoked mozzarella (contains fish sauce)",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Honey Garlic Spare Ribs",
+      "description": "Pork riblets in a hot honey-garlic sauce",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "House Gnocchi with Pipian Sauce",
+      "description": "House-made egg-less gnocchi with roasted poblanos, tomatillos, pepitas, & garlic",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Lemongrass Steak Nachos",
+      "description": "With four cheese queso, cabbage slaw, toasted coriander crema, crispy shallots",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Poached Prawns with Chimichurri",
+      "description": "Gently poached and served chilled, drizzled with a smoky chimichurri",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Duck Liver Mousse",
+      "description": "With hoisin sauce and Chinese peppercorn gingers",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Roasted Cauliflower Larb",
+      "description": "With shallots, lime, toasted rice powder, fermented pineapple, mint & cilantro. GF option available.",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Burrata & Roasted Olives",
+      "description": "Long-charred burrata with warm garlic confit, roasted olives. GF option available.",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Spring Pea Salad",
+      "description": "English peas, pea shoots, shaved radish, cucumber, feta, creamy chive & tarragon dressing",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "House Salad",
+      "description": "Little lettuce mix, shaved parmesan, prune",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Cheese Platter",
+      "description": "Rotating selection of three or five cheeses, with apple chutney, dates, and focaccia. GF option available.",
+      "price_cents": 2200,
+      "price_note": "Three selections $22.00 | Five selections $30.00",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Sticky Toffee Pudding",
+      "description": "With miso toffee sauce",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Rhubarb Cobbler",
+      "description": "Family recipe, served with whipped cream",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Chocolate Benedictine Truffle Pie",
+      "description": "Decadent mousse with Benedictine and a raspberry coulis",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Coconut Lime Panna Cotta",
+      "description": "Garnished with toasted coconut and lime zest",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Siberian Sturgeon Caviar",
+      "description": "1 oz caviar, served with hashbrown cakes, crème fraîche, and chives",
+      "price_cents": 11200,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Imperial Golden Osetra Caviar",
+      "description": "1 oz caviar, served with hashbrown cakes, crème fraîche, and chives",
+      "price_cents": 18200,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Bao Buns - Galbi-Jjim",
+      "description": "Two house-made steamed buns stuffed with Korean-inspired braised pork, with sesame, ginger, Asian pear & honey, topped with Asian pear & Korean radish slaw",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

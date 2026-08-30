@@ -1,0 +1,229 @@
+{
+  "restaurant": "DERU",
+  "neighborhood": "Kirkland",
+  "cuisine": "Restaurant",
+  "venue_format": "full-menu",
+  "menu_completeness": "partial",
+  "source_url": "https://www.derumarket.com/menu",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Breakfast and lunch/sandwich sections captured. Dinner, All Day, Sweet Treats, and Drinks sections were not present in the raw text despite being listed in navigation. Sunday Burger Night mentioned but no burger details or prices provided.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Yogurt & The Chef's Granola",
+      "description": "Organic yogurt served with house made granola, local organic honey, seasonal fruit & jam, olive oil",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Breakfast Sandwich",
+      "description": "House brioche bun, bacon, gruyere, fried egg, house herb aioli, organic arugula",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Eggs Benedict",
+      "description": "House sourdough English muffin, two poached local pasture raised eggs, smoked pork loin, organic chard, house hollandaise sauce, organic herb crusted fingerling potatoes, organic arugula & herb salad",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Market Breakfast",
+      "description": "Two over easy eggs, local bacon, herb crusted organic potatoes, organic arugula, house brioche & house seasonal jam",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Farm Scramble",
+      "description": "Scrambled local pastured eggs, seasonal roasted vegetables, house chimichurri, lemon zest",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "French Toast",
+      "description": "House made natural levain brioche thick cut toast, roasted local organic pear, house cinnamon pecan oat crunch, creme fraiche, organic maple syrup",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Short Stack",
+      "description": "House pancake batter, three pancakes, served with house made seasonal compote, butter, organic maple syrup",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Fried Chicken & Gravy",
+      "description": "Two poached local pastured eggs, DERU fried chicken thigh, house sausage gravy",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Bacon",
+      "description": "Local bacon",
+      "price_cents": 600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Potatoes",
+      "description": "Herb roasted organic fingerling potatoes",
+      "price_cents": 600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Pancake",
+      "description": "One house buttermilk pancake, butter, organic maple syrup",
+      "price_cents": 600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Toast, Butter & Jam",
+      "description": "House made brioche toast, butter, seasonal house jam",
+      "price_cents": 500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pastrami Sandwich",
+      "description": "Pastrami, house made sauerkraut, gruyere cheese, house Russian dressing, house herb aioli, house herb focaccia. Available as whole or half sandwich with farm salad or daily soup.",
+      "price_cents": 1750,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Roast Beef Sandwich",
+      "description": "Herb crusted roast beef, gruyere cheese, organic arugula, house bacon onion jam, house celery root aioli, lemon, olive oil, house herb focaccia. Available as whole or half sandwich with farm salad or daily soup.",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pulled Pork Sandwich",
+      "description": "House slow braised pork, house seasonal pickles, house bbq sauce and herb aioli, cilantro, lemon, extra virgin olive oil, organic arugula. Available as whole or half sandwich with farm salad or daily soup.",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Country Ham Sandwich",
+      "description": "Country ham, local Beecher's sharp white cheddar, house pickled fennel, organic arugula, dijon, house herb aioli, lemon, extra virgin olive oil, house herb focaccia. Available as whole or half sandwich with farm salad or daily soup.",
+      "price_cents": 1750,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Roasted Chicken & Goat Cheese Sandwich",
+      "description": "Roasted chicken, house goat cheese spread, house red onion marmalade, organic arugula, house herb aioli, lemon, extra virgin olive oil, house herb focaccia. Available as whole or half sandwich with farm salad or daily soup.",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Smoked Turkey Sandwich",
+      "description": "Smoked turkey, local Beecher's sharp white cheddar, shaved organic apple, organic arugula, house herb aioli, lemon, extra virgin olive oil, house herb focaccia. Available as whole or half sandwich with farm salad or daily soup.",
+      "price_cents": 1750,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Roasted Vegetable Sandwich",
+      "description": "Roasted organic sweet potatoes, brie cheese, house hummus, organic arugula, lemon, house herb aioli, house herb focaccia. Available as whole or half sandwich with farm salad or daily soup.",
+      "price_cents": 1750,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

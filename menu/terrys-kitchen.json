@@ -1,0 +1,766 @@
+{
+  "restaurant": "Terry's Kitchen",
+  "neighborhood": "Bellevue",
+  "cuisine": "Restaurant",
+  "venue_format": "full-menu",
+  "menu_completeness": "full",
+  "source_url": "https://terryskitchenbellevue.com/food-menu",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Full dinner, breakfast-all-day, burgers, and dessert menu captured. No beverages/drinks menu was included in the raw text; drinks section skipped. Some items appear in both appetizer and everyday-favorites sections at different price points (e.g. Chinatown Garlic Spareribs) — both captured as-is.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "TK Karaage Chicken",
+      "description": "",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "SC Garlic Chicken Wings",
+      "description": "Garlic seasoned Chicken Wings, lightly battered & deep fried",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "SC Wings with Cajun Seasoning",
+      "description": "Garlic Chicken Wings tossed with special Cajun Spices",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Sassy or Not So Sassy SC Chicken Wings",
+      "description": "Garlic Chicken Wings dipped in Spicy or Regular Asian Soy Sauce",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "T's Fish Sauce Wings",
+      "description": "Wings tossed in a Savory Sweet Glaze of Premium Fish Sauce, Garlic & a hint of Chili",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Salt & Pepper Wings",
+      "description": "Onions, Jalapeño Peppers, Minced Garlic & Seasoning",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "T's Chinatown Garlic Spareribs (Appetizer)",
+      "description": "Regular or Spicy. Bite Size Pork Spareribs sauteed in Garlicky Asian Soy",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Pork Spring Rolls",
+      "description": "Handmade traditional deep fried Spring Rolls",
+      "price_cents": 800,
+      "price_note": "4 pieces",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Veggie Spring Rolls",
+      "description": "Handmade traditional deep fried Spring Rolls",
+      "price_cents": 800,
+      "price_note": "4 pieces",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Angus Beef Chili with Cheese",
+      "description": "",
+      "price_cents": 600,
+      "price_note": "Cup $6 / Bowl $8",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "House Salad",
+      "description": "Romaine with Tomatoes, Cucumbers & Red Onions",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Caesar Salad",
+      "description": "Romaine with Parmesan Cheese & Croutons tossed with Caesar Dressing",
+      "price_cents": 900,
+      "price_note": "Small $9 / Regular $12",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Spinach Salad",
+      "description": "Spinach with Red Onions, Mushrooms, Bacon, Cranraisins & Feta Cheese",
+      "price_cents": 900,
+      "price_note": "Small $9 / Regular $12",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "T's Chinatown Garlic Spareribs (Everyday)",
+      "description": "Regular or Spicy. Bite Size Pork Spareribs sauteed in Garlicky Asian Soy Sauce with White/Brown Rice & Mac Salad",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chow Mein",
+      "description": "Plain or Curry. Chow Mein Noodles with Beef, Chicken or Soy Curls with Onions, Green Peppers, Tomatoes & Sweet Tomato Sauce. Substitute with Impossible™ Patty or T's Patty +$5",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tomato Chow Mein",
+      "description": "Plain or Curry. Chow Mein Noodles with Beef, Chicken or Soy Curls with Onions, Green Peppers, Tomatoes & Sweet Tomato Sauce. Substitute with Impossible™ Patty or T's Patty +$5",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Imperial Classic Mix-Up",
+      "description": "Fried Rice with Hamburger, Peppers, Onions & Egg. Add Kimchi Style +$3",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "T's Kitchen Sink Mix-Up",
+      "description": "Fried Rice with Hamburger, Bacon, Ham, Hot Links, Peppers, Onions & Egg. Add Kimchi Style +$3",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "T's Combo Plate",
+      "description": "Chicken Chow Mein, Imperial Classic Mix-Up & choice of three SC Garlic Chicken Wings or two Spring Rolls (Pork or Veggie). No substitutes",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Loco Moco",
+      "description": "Angus Beef T's Patty (Beef with Caramelized Onions) or substitute with Spam, two Eggs cooked to order smothered with Gravy all over Rice. Substitute with Impossible™ Patty +$5. Add Spam in Addition +$5",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chili Moco",
+      "description": "Angus Beef Chili, two Eggs cooked to order over Rice. Add Spam +$5. Add T's Patty (Beef with Caramelized Onions) +$5",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tonkatsu",
+      "description": "Panko Breaded Pork Cutlet with Rice & Mac Salad",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Katsu",
+      "description": "Panko Breaded Chicken Cutlet with Rice & Mac Salad",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pork Katsudon Bowl",
+      "description": "Pork Katsu over Rice with Onions, Egg & Special Sauce",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Katsudon Bowl",
+      "description": "Two Chicken Katsus over Rice with Onions, Egg & Special Sauce",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Fish & Chips",
+      "description": "Panko Breaded Cod with Fries or Tots",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Mom's Angus Hamburger Steak",
+      "description": "3/4 lb Angus Beef Hamburger, Grilled Onions, Gravy & Veggies. Choice of Rice or Mashed Potatoes",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Corned Beef & Cabbage",
+      "description": "Choice of Rice or Mashed Potatoes",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Angus Beef Rib Steak",
+      "description": "Choose 12 or 16 oz Cut. Plain or Mikado Style Teriyaki. Served with White/Brown Rice or Mashed Potatoes & Mixed Veggies",
+      "price_cents": 3000,
+      "price_note": "12 oz $30 / 16 oz $38",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "New York Strip Steak",
+      "description": "Choose 12 or 16 oz Cut. Plain or Mikado Style Teriyaki. Served with White/Brown Rice or Mashed Potatoes & Mixed Veggies",
+      "price_cents": 2800,
+      "price_note": "12 oz $28 / 16 oz $36",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Salmon",
+      "description": "Order it your way: Seared, Wasabi-Mayo, Terry-aki or Cajun Style. Served with White/Brown Rice or Mashed Potatoes & Mixed Veggies",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "T's Prime Pork Chop Special",
+      "description": "Moist succulent Prime Pork Chop with Mushroom or Brown Gravy, Rice or Mashed Potatoes & Veggies",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "French Fries",
+      "description": "",
+      "price_cents": 700,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Tater Tots",
+      "description": "",
+      "price_cents": 700,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Rice",
+      "description": "White or Brown",
+      "price_cents": 400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Mashed Potatoes",
+      "description": "",
+      "price_cents": 500,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Mac & Cheese",
+      "description": "Mac Noodles in Cheddar Sauce. Add Bacon +$3, Add SC Garlic Chicken Wings (4) +$9",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Mac Salad",
+      "description": "",
+      "price_cents": 300,
+      "price_note": "Cup $3 / Bowl $5",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Veggies of the Day",
+      "description": "",
+      "price_cents": 500,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Cole Slaw",
+      "description": "",
+      "price_cents": 400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Smash Burger",
+      "description": "Angus All-Beef 1/3 lb Patty with Tangy 1000, Lettuce, Tomato & Caramelized Onions on a Bun. Choice of Fries, Tater Tots or Green Salad +$3",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Veggie Burger",
+      "description": "1/3 lb Soy-based Impossible™ Patty with Tangy 1000, Lettuce, Tomato & Caramelized Onions on a Bun. Choice of Fries, Tater Tots or Green Salad +$3",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "House Prime Rib Dip Sandwich",
+      "description": "Smoked Prime Rib Roast slices with Cheddar Cheese on a Hoagie Roll. Choice of Fries, Tater Tots or Green Salad +$3",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "House BBQ Pulled Pork Sandwich",
+      "description": "Smoked Pulled Pork, BBQ Sauce & Cole Slaw on a Hoagie Roll. Choice of Fries, Tater Tots or Green Salad +$3",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "BLTA",
+      "description": "Classic Bacon, Lettuce & Tomato Sandwich with Avocado Aioli on Sourdough. Choice of Fries, Tater Tots or Green Salad +$3",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "T's Corned Beef Reuben Sandwich",
+      "description": "Corned beef on Rye or Sourdough with Swiss Cheese, Tangy 1,000, Sauerkraut or Spicy Asian Cabbage (Kimchi). Choice of Fries, Tater Tots or Green Salad +$3",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Grilled Cheese Sandwich (Kids/Senior)",
+      "description": "All American Cheddar Cheese Sammie on Sourdough with Fries or Tots",
+      "price_cents": 1200,
+      "price_note": "Kids/Senior menu, no substitutions",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Tenders (Kids/Senior)",
+      "description": "Chicken Tenders with Fries or Tots",
+      "price_cents": 1200,
+      "price_note": "Kids/Senior menu, no substitutions",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Wings (Kids/Senior)",
+      "description": "4 SC Garlic Chicken Wings with Fries or Tots",
+      "price_cents": 1200,
+      "price_note": "Kids/Senior menu, no substitutions",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Plain Cheeseburger (Kids/Senior)",
+      "description": "Plain Cheeseburger with Fries or Tots",
+      "price_cents": 1200,
+      "price_note": "Kids/Senior menu, no substitutions",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Mac & Cheese (Kids/Senior)",
+      "description": "Mac Noodles in Cheddar Sauce",
+      "price_cents": 1200,
+      "price_note": "Kids/Senior menu, no substitutions",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Ube Cheesecake",
+      "description": "Cheesecake made with Ube Halaya (Purple Yam)",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Yuzu Cheesecake",
+      "description": "Cheesecake made with Citrus Yuzu",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Apple Pie",
+      "description": "Personal sized Apple Pie",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Berry Pie",
+      "description": "Personal sized Mixed Berry Pie",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Caramel Toffee Cake",
+      "description": "Contains Nuts. Butter Toffee Cake with Caramel, Toasted Almonds & Vanilla Ice Cream",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Apple Cake with or without Frosting",
+      "description": "Moist Cake with chunks of Apple, Cinnamon, Nutmeg & Allspice. Finished with Cream Cheese Frosting or plain",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Haupia Coconut Cake",
+      "description": "White Cake with Coconut Haupia Topping",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Dark Chocolate Cake",
+      "description": "Dark Chocolate Cake with Chocolate Frosting",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Vanilla Ice Cream",
+      "description": "",
+      "price_cents": 300,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "TK Egg Breakfast",
+      "description": "Three Eggs cooked to order, Hash-Browns or Rice with choice of Spam, Portuguese Sausage, Bacon or Turkey Link Sausage",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "T's Morning Quickie",
+      "description": "Scrambled Eggs mixed with choice of Ham, Bacon or Hot Link, or combo of All Three. Over Rice. Substitute with Imperial Mix-Up Rice +$2 or Kitchen Sink Mix-Up Rice +$3",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Homemade Corned Beef Hash & Eggs",
+      "description": "Corned Beef, Hash, Onions, Green Peppers & two Eggs cooked to order",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Hawk City Fried Steak",
+      "description": "Deep-fried Flour Battered Beef with Country Sausage Gravy. Served with two Eggs to order & choice of Rice or Fried Potatoes",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

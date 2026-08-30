@@ -1,0 +1,241 @@
+{
+  "restaurant": "Cafe Juanita",
+  "neighborhood": "Kirkland",
+  "cuisine": "Italian",
+  "venue_format": "tasting-only",
+  "menu_completeness": "full",
+  "source_url": "https://www.cafejuanita.com/menu",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "daily",
+  "extraction_method": "html (rendered)",
+  "notes": "Two fixed tasting menus captured (Omnivore/Pescatarian at $225 and Vegetarian/Vegan at $180), both with optional wine pairings and a shared à-la-carte enhancements list. Menu dated 22 July 2026 and subject to daily changes. No wine list provided; pairing prices noted in price_note fields.",
+  "dishes": [
+    {
+      "course_type": "plate",
+      "name": "Omnivore/Pescatarian Tasting Menu",
+      "description": "Rosemary sea salt focaccia; Bocconcini: white sturgeon caviar crostata, pappa al pomodoro; choice of Wagyu A5 Miyazaki cruda with rye crostino and egg yolk crema OR yellowtail crudo with Lucques olives, caper, peperoncino di Controne, brown butter almond; Cafe Juanita pani misti (garlic potato loaf, rye baguette, rosemary fennel pollen cracker, Parmigiano Reggiano crisp); Parmigiano Reggiano caramelle with roasted heirloom cherry tomatoes, guanciale, Genovese basil; sweet corn sformato with Parmigiano Reggiano brodo, squash blossom, chanterelles, huckleberries; fresh herb granita intermezzo; choice of dayboat sea scallops with local Mediterranean mussels, sweet corn crema, aji amarillo, papalo herb OR venison chop with Romano bean, chanterelles, summer fruits; choice of burnt meringue with frutti di bosco and bayleaf meringue cookies OR vanilla bean panna cotta with vanilla sea salt and Billy's honey.",
+      "price_cents": 22500,
+      "price_note": "Classico wine pairing +$145; Riserva wine pairing market price; Non-alcoholic pairing +$120",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Vegetarian/Vegan Tasting Menu",
+      "description": "Rosemary sea salt focaccia; Bocconcini: pappa al pomodoro, rye crostata with mascarpone, cherry tomato, Taggiasca tapenade, or cipollino ripieno; polenta Taragna with stone fruit, spring onion, sage; Cafe Juanita pani misti (garlic potato loaf, rye baguette, rosemary fennel pollen cracker, Parmigiano Reggiano crisp); choice of Parmigiano Reggiano caramelle with roasted heirloom cherry tomatoes and Genovese basil OR orecchiette with lacinato kale, peperoncino, ceci, pangrattato, toasted yeast; sweet corn with squash blossom, chanterelles, huckleberries; fresh herb granita intermezzo; eggplant en saor with confit tomatoes, Lucques olives, cacao, pignoli; choice of burnt meringue with frutti di bosco and bayleaf meringue cookies OR vegan mousse al cioccolato with rhubarb-elderflower sorbetto.",
+      "price_cents": 18000,
+      "price_note": "Classico wine pairing +$145; Riserva wine pairing market price; Non-alcoholic pairing +$120",
+      "dietary_tags": [
+        "VEG",
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "1 oz Caviar — Idaho White Sturgeon",
+      "description": "1 oz Idaho white sturgeon caviar, crème fraîche, Bonilla a la Vista Patatas Fritas. Enhancement/add-on.",
+      "price_cents": 12000,
+      "price_note": "Enhancement add-on to tasting menu",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "1 oz Caviar — Belgian Osetra Sturgeon",
+      "description": "1 oz Belgian Osetra sturgeon caviar, crème fraîche, Bonilla a la Vista Patatas Fritas. Enhancement/add-on.",
+      "price_cents": 21500,
+      "price_note": "Enhancement add-on to tasting menu",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Prosciutto di Parma, Fratelli Galloni",
+      "description": "Prosciutto di Parma, Fratelli Galloni, 30 months aged, Langhirano. Enhancement/add-on.",
+      "price_cents": 3000,
+      "price_note": "Enhancement add-on to tasting menu",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Tajarin 40 Tuorli — Idaho White Sturgeon Caviar",
+      "description": "Tajarin made with 40 egg yolks, crème fraîche, chive, topped with 0.25 oz Idaho white sturgeon caviar. Enhancement/add-on.",
+      "price_cents": 5900,
+      "price_note": "Enhancement add-on; Belgian Osetra sturgeon (0.5 oz) version $128",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Tajarin 40 Tuorli — Belgian Osetra Sturgeon Caviar",
+      "description": "Tajarin made with 40 egg yolks, crème fraîche, chive, topped with 0.5 oz Belgian Osetra sturgeon caviar. Enhancement/add-on.",
+      "price_cents": 12800,
+      "price_note": "Enhancement add-on; Idaho white sturgeon (0.25 oz) version $59",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Tajarin 40 Tuorli, Sage Butter",
+      "description": "Tajarin made with 40 egg yolks, sage butter. Enhancement/add-on.",
+      "price_cents": 2000,
+      "price_note": "Enhancement add-on to tasting menu",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Lamb Caramelle",
+      "description": "Lamb caramelle pasta, roasted heirloom cherry tomatoes, crisp rosemary. Enhancement/add-on.",
+      "price_cents": 3400,
+      "price_note": "Enhancement add-on to tasting menu",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Garnet Yam Ravioli",
+      "description": "Garnet yam ravioli, hazelnut salsa macha crema, Acetaia di Giorgio extravecchio D.O.P. Balsamico di Modena. Enhancement/add-on.",
+      "price_cents": 3000,
+      "price_note": "Enhancement add-on to tasting menu",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Risotto della Serra di Acquerello Carnaroli",
+      "description": "Risotto made with Acquerello Carnaroli rice. Enhancement/add-on; price at market rate.",
+      "price_cents": null,
+      "price_note": "Market price; enhancement add-on to tasting menu",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Orecchiette, Lacinato Kale",
+      "description": "Orecchiette, lacinato kale, peperoncino, ceci, pangrattato, Parmigiano Reggiano D.O.P. 36 months. Enhancement/add-on.",
+      "price_cents": 2200,
+      "price_note": "Enhancement add-on to tasting menu",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Seared Foie Gras",
+      "description": "Seared foie gras, cacao nibs, candied ginger, nectarine, huckleberry, brioche. Enhancement/add-on.",
+      "price_cents": 4800,
+      "price_note": "Enhancement add-on to tasting menu",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Wagyu A5 Miyazaki New York — 2.5 oz Supplemental",
+      "description": "Wagyu A5 Miyazaki New York strip, potato ripieno, foraged mushrooms, torpedo onion. 2.5 oz supplemental (added to menu) or substitution for existing course. Enhancement/add-on.",
+      "price_cents": 9500,
+      "price_note": "2.5 oz supplemental $95 or substitution $50; 5 oz supplemental $190 or substitution $145",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Vanilla Bean Panna Cotta",
+      "description": "Vanilla bean panna cotta, vanilla sea salt, Billy's honey. Available as enhancement/add-on.",
+      "price_cents": 1800,
+      "price_note": "Enhancement add-on to tasting menu",
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Junko's Handmade Bon Bons",
+      "description": "Handmade bon bons by Junko. Enhancement/add-on.",
+      "price_cents": 1200,
+      "price_note": "Enhancement add-on to tasting menu",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "wine",
+      "name": "Classico Wine Pairing",
+      "style": "Curated multi-course wine pairing",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Riserva Wine Pairing",
+      "style": "Premium curated multi-course wine pairing",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Non-Alcoholic Pairing",
+      "style": "Curated non-alcoholic multi-course pairing",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    }
+  ]
+}

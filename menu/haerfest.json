@@ -1,0 +1,243 @@
+{
+  "restaurant": "Haerfest",
+  "neighborhood": "",
+  "cuisine": "American",
+  "venue_format": "full-menu",
+  "menu_completeness": "partial",
+  "source_url": "https://www.haerfestseattle.com/menu",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Dinner menu captured with starters, pastas, and proteins. No beverage list was present in the raw text; a chef's tasting menu option is noted. G.H. Bread Service and Half Dozen Oysters have no listed price (MP). No explicit dietary tags were marked on the menu.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Half Dozen Oysters",
+      "description": "Fresh lemon, hot sauce, watermelon-serrano granita",
+      "price_cents": null,
+      "price_note": "Market price",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Wagyu Tartare",
+      "description": "Shallot, champagne vinaigrette, pickled onion, crostini",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Charred Carrots",
+      "description": "Hot honey, crème fraiche, dukkah",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Sweet Gem",
+      "description": "Raspberry vinaigrette, midnight moon, bread crumb, mint",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Salmon Crudo",
+      "description": "Aguachile, polenta chip, herbs",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Corn Ribs",
+      "description": "Lemon aioli, harissa, lime",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Burrata",
+      "description": "Arugula, cherries, confit tomato, mustard seed, crostini",
+      "price_cents": 2500,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Green Beans",
+      "description": "Smoked white cheddar bechamel, almond, prosciutto, herbs",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Heirloom Tomato",
+      "description": "Shallot, feta, stonefruit, tomato vinaigrette",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "G.H. Bread Service",
+      "description": "House made bread, butter, honey",
+      "price_cents": null,
+      "price_note": "No price listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tonnarelli",
+      "description": "Beef bolognese, sage, parmesan",
+      "price_cents": 3200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bucatini",
+      "description": "Mussels, sun dried tomato, pickled mustard seed",
+      "price_cents": 3100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Creste de Gallo",
+      "description": "Ricotta, cherry tomato, taggiasca olive, chive, pecorino",
+      "price_cents": 3100,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Campanelle",
+      "description": "Lardon, corn, mint, arugula",
+      "price_cents": 3200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Ricotta Gnocchi",
+      "description": "Basil pesto, mint, hazelnut, cured egg yolk",
+      "price_cents": 3100,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pork Rib",
+      "description": "Charred cabbage, peach agrodolce, jimmy nardello peppers",
+      "price_cents": 4200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Wild Salmon",
+      "description": "Tarragon butter, watercress, patty pan squash",
+      "price_cents": 4700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Duck",
+      "description": "Raspberry balsamic, wild mushroom, greens, pickled plum",
+      "price_cents": 4800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Mishima Reserve American Wagyu",
+      "description": "Seasonal accompaniments",
+      "price_cents": null,
+      "price_note": "Market price",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

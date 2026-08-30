@@ -1,0 +1,1237 @@
+{
+  "restaurant": "Piatti Seattle",
+  "neighborhood": "University Village",
+  "cuisine": "Italian",
+  "venue_format": "full-menu",
+  "menu_completeness": "full",
+  "source_url": "https://order.toasttab.com/online/piatti-mill-valley",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Menu captured from Piatti Mill Valley (not Seattle — the raw text resolves to the Mill Valley, CA location despite the prompt header). Full food and cocktail menu captured; bottle wine list is extensive (51 items) and has been included in beverages as bottle-only entries since no by-the-glass pricing was listed. A few items marked OUT OF STOCK are retained for completeness.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Fritto Misto",
+      "description": "calamari, lemon, jalapeño, zucchini, olives, anchovy aïoli, marinara",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Shrimp Scampi",
+      "description": "six shrimp, red pepper flakes, white wine butter sauce, grilled rusticana bread",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Whipped Ricotta",
+      "description": "pistachio, honey, basil oil, grilled bread",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Italian Breads",
+      "description": "tomato-olive focaccia, rye ciabatta, breadsticks, dipping oil",
+      "price_cents": 500,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Salumi Board",
+      "description": "prosciutto di parma, coppa, calabrese salami, giardiniera, breadsticks. Available for order after 4pm.",
+      "price_cents": 2200,
+      "price_note": "Available after 4pm",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Margherita Pizza",
+      "description": "san marzano tomato sauce, mozzarella, basil",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Funghi Pizza",
+      "description": "king trumpet & maitake mushrooms, cippolini, ricotta, mozzarella, saba",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bianca Pizza",
+      "description": "calabrese sausage, mozzarella, provolone, preserved lemon pesto, crispy tuscan kale. Currently out of stock.",
+      "price_cents": 1900,
+      "price_note": "Out of stock",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Diavola Pizza",
+      "description": "house-made mozzarella, spicy pepperoni, sweet drop peppers, grana padano, oregano, chile oil",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Prosciutto & Arugula Pizza",
+      "description": "",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Tuscan Kale & White Bean Soup",
+      "description": "tomato, lemon, parmesan",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Roasted Corn & Parmesan Soup",
+      "description": "",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Arugula Salad",
+      "description": "endive, shaved red onion, grana padano, charred lemon vinaigrette",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Caesar Salad",
+      "description": "white anchovy, parmesan reggiano, baby gems, romaine, crostini",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Cobb Salad",
+      "description": "chicken breast, gorgonzola, prosciutto, avocado, marinated cherry tomato, egg, gem & bib lettuce, basil-anchovy dressing",
+      "price_cents": 2500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Chopped Salad",
+      "description": "provolone, salami, castelvetrano olives, chickpeas, parmesan, red peppers, romaine, red endive, mustard seed vinaigrette",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Stone Fruit Panzanella",
+      "description": "",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Seared Tuna",
+      "description": "bigeye tuna, hard-boiled egg, yukon gold potatoes, pickled red onions, cherry tomatoes, artisan greens, charred pepper vinaigrette. Not available after 3:45pm.",
+      "price_cents": 2400,
+      "price_note": "Not available after 3:45pm",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Linguine di Mare",
+      "description": "manilla clams, squid, fennel-leek sofrito, garlic, bread crumbs, chili flakes",
+      "price_cents": 2900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pappardelle Pesto",
+      "description": "genovese pesto, pecorino, lemon gremolata, basil, pine nuts",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Rigatoni Bolognese",
+      "description": "pancetta, parmesan",
+      "price_cents": 2600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Spaghetti Pomodoro",
+      "description": "broken meatballs, basil, garlic, grana padano",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Spinach & Ricotta Tortellini",
+      "description": "lemon cream, sage, citrus gremolata, pecorino",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Spicy Casarecce Alla Vodka",
+      "description": "",
+      "price_cents": 2500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Fried Chicken Panino",
+      "description": "arugula, fennel, pepperoncini, calabrian chili aïoli. Not available after 3:45pm.",
+      "price_cents": 2400,
+      "price_note": "Not available after 3:45pm",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "PLT Panino",
+      "description": "prosciutto, lettuce, tomato, avocado, pesto, garlic aioli. Not available after 3:45pm. Currently out of stock.",
+      "price_cents": 2400,
+      "price_note": "Not available after 3:45pm; out of stock",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pancetta Cheeseburger with Side",
+      "description": "short rib and angus blend, pancetta, provolone, caramelized onions, pesto aioli, fries. Not available after 3:45pm.",
+      "price_cents": 2600,
+      "price_note": "Not available after 3:45pm",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Salumi Italiani Panino",
+      "description": "Not available after 3:45pm.",
+      "price_cents": 2400,
+      "price_note": "Not available after 3:45pm",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Piccata",
+      "description": "preserved lemons, green beans, caper butter sauce",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Eggplant Parmesan",
+      "description": "caponata, mozzarella, cherry tomato vinaigrette, parmesan, marinara, basil",
+      "price_cents": 2600,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Roasted Chicken",
+      "description": "toy box squash, roasted peppers, yukon gold potatoes, chicken jus",
+      "price_cents": 2800,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lasagna",
+      "description": "pancetta bolognese, ricotta, mozzarella, roasted garlic, basil",
+      "price_cents": 2600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cioppino",
+      "description": "prawns, clams, mussels, cod, white wine-tomato sauce",
+      "price_cents": 3800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Salmon Risotto",
+      "description": "lemon risotto, broccolini, radicchio",
+      "price_cents": 3900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chilean Sea Bass",
+      "description": "asparagus, parsley, fregola sarda, broken basil butter sauce",
+      "price_cents": 4200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bone-In Pork Chop Milanese",
+      "description": "fennel, herb salad, lemon caper sauce, grilled lemon. Available after 4pm.",
+      "price_cents": 3900,
+      "price_note": "Available after 4pm",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bone-In Smoked Short Rib",
+      "description": "creamy mascarpone polenta, salsa verde, modena balsamic glaze. Available after 4pm.",
+      "price_cents": 3600,
+      "price_note": "Available after 4pm",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bistecca",
+      "description": "grilled 10oz NY steak, roasted broccolini, duck-fat fingerling potatoes, salsa verde. Available after 4pm.",
+      "price_cents": 5400,
+      "price_note": "Available after 4pm",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Tuscan Butter Beans",
+      "description": "pancetta, thyme, white wine",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Broccolini",
+      "description": "lemon, garlic, shallots",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Green Beans",
+      "description": "white wine butter, lemon zest",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Stone Ground Polenta",
+      "description": "parmesan, black pepper, chives",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Crostata al Cioccolato",
+      "description": "dark chocolate ganache, vanilla gelato",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Tiramisu",
+      "description": "mascarpone, espresso, cocoa",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Torta di Mandorle",
+      "description": "almond + olive oil cake, lemon zest, fruit compote, creme chantilly",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Zeppole",
+      "description": "italian doughnuts, lemon curd. Currently out of stock.",
+      "price_cents": 1000,
+      "price_note": "Out of stock",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Piatti Cookie Platter",
+      "description": "",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "cocktail",
+      "name": "Piatti Spritz",
+      "style": "Spritz",
+      "glass_cents": 1400,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Fedora",
+      "style": "Cocktail",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Arrabbiata Sour",
+      "style": "Sour",
+      "glass_cents": 1700,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Casanova",
+      "style": "Cocktail",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Fiorella",
+      "style": "Cocktail",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "The Margarita",
+      "style": "Margarita",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Espresso Lusso Martini",
+      "style": "Espresso Martini",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Nocino Old Fashioned",
+      "style": "Old Fashioned",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Americano Cocktail",
+      "style": "Americano",
+      "glass_cents": 1300,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Cattedrale",
+      "style": "Cocktail",
+      "glass_cents": 1700,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Gran Torino",
+      "style": "Cocktail",
+      "glass_cents": 1400,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "La Roma",
+      "style": "Manhattan-style",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Monte Cristo",
+      "style": "Cocktail",
+      "glass_cents": 1400,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Negroni Classico",
+      "style": "Negroni",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Spritz Del Conte NA",
+      "style": "Non-Alcoholic Spritz",
+      "glass_cents": 1200,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Super Tuscan",
+      "style": "Cocktail",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "The Italian Tuneup",
+      "style": "Cocktail",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Arancia Ginger Soda",
+      "style": "Non-Alcoholic Soda",
+      "glass_cents": 1200,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Bovio",
+      "style": "Red",
+      "glass_cents": null,
+      "bottle_cents": 12800,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Bruno Giacosa Brunello",
+      "style": "Red",
+      "glass_cents": null,
+      "bottle_cents": 8800,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Calimist",
+      "style": "Red Blend (Cabernet, Merlot)",
+      "glass_cents": null,
+      "bottle_cents": 8000,
+      "region": "Sonoma County, California",
+      "vintage": "2021",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Domini Veneti Amarone",
+      "style": "Amarone della Valpolicella Classico",
+      "glass_cents": null,
+      "bottle_cents": 12200,
+      "region": "Veneto, Italy",
+      "vintage": "2019",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Farella Syrah",
+      "style": "Syrah",
+      "glass_cents": null,
+      "bottle_cents": 9800,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Girolamo Russo Etna Rosso",
+      "style": "Etna Rosso",
+      "glass_cents": null,
+      "bottle_cents": 8200,
+      "region": "Sicily, Italy",
+      "vintage": "2020",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Grifalco Aglianico del Vulture",
+      "style": "Aglianico del Vulture",
+      "glass_cents": null,
+      "bottle_cents": 6000,
+      "region": "Basilicata, Italy",
+      "vintage": "2019",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Il Fauno di Arcanum",
+      "style": "Red",
+      "glass_cents": null,
+      "bottle_cents": 9200,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Piatti Cabernet Sauvignon",
+      "style": "Cabernet Sauvignon",
+      "glass_cents": null,
+      "bottle_cents": 5000,
+      "region": "California",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Piatti Merlot",
+      "style": "Merlot",
+      "glass_cents": null,
+      "bottle_cents": 5000,
+      "region": "California",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Pietradolce",
+      "style": "Red",
+      "glass_cents": null,
+      "bottle_cents": 8400,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Poggio Landi Brunello di Montalcino",
+      "style": "Brunello di Montalcino (Sangiovese)",
+      "glass_cents": null,
+      "bottle_cents": 14600,
+      "region": "Tuscany, Italy",
+      "vintage": "2017",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Riecine",
+      "style": "Red",
+      "glass_cents": null,
+      "bottle_cents": 8800,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Scribe Pinot Noir",
+      "style": "Pinot Noir",
+      "glass_cents": null,
+      "bottle_cents": 10500,
+      "region": "Carneros, Sonoma",
+      "vintage": "2021",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Sorbara Lambrusco",
+      "style": "Lambrusco",
+      "glass_cents": null,
+      "bottle_cents": 5200,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Turnbull Cabernet Sauvignon",
+      "style": "Cabernet Sauvignon",
+      "glass_cents": null,
+      "bottle_cents": 9000,
+      "region": "Napa Valley",
+      "vintage": "2023",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Unti Zinfandel",
+      "style": "Zinfandel",
+      "glass_cents": null,
+      "bottle_cents": 7600,
+      "region": "Dry Creek Valley",
+      "vintage": "2019",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "GD Vajra",
+      "style": "Red",
+      "glass_cents": null,
+      "bottle_cents": 8400,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Piancornello",
+      "style": "Red",
+      "glass_cents": null,
+      "bottle_cents": 8300,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. COS Frappato",
+      "style": "Frappato",
+      "glass_cents": null,
+      "bottle_cents": 7600,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Il Palazzotto",
+      "style": "Red",
+      "glass_cents": null,
+      "bottle_cents": 7400,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Abbazia Kerner",
+      "style": "Kerner (White)",
+      "glass_cents": null,
+      "bottle_cents": 6800,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Andreola Prosecco",
+      "style": "Prosecco (Sparkling)",
+      "glass_cents": null,
+      "bottle_cents": 5600,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Bisci Verdicchio",
+      "style": "Verdicchio (White)",
+      "glass_cents": null,
+      "bottle_cents": 6000,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Brocard Pierre Champagne",
+      "style": "Champagne Brut d'Assemblage",
+      "glass_cents": null,
+      "bottle_cents": 13200,
+      "region": "France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Ciro Picariello Fiano Irpinia",
+      "style": "Fiano (White)",
+      "glass_cents": null,
+      "bottle_cents": 6100,
+      "region": "Campania, Italy",
+      "vintage": "2019",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Corte Mainente",
+      "style": "White",
+      "glass_cents": null,
+      "bottle_cents": 6400,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Dario Serrentino 'Fuso' Catarratto",
+      "style": "Catarratto Skin Contact (Orange)",
+      "glass_cents": null,
+      "bottle_cents": 5500,
+      "region": "Sicily, Italy",
+      "vintage": "2020",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Donnafugata Sursur",
+      "style": "White",
+      "glass_cents": null,
+      "bottle_cents": 6800,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Failla Chardonnay",
+      "style": "Chardonnay",
+      "glass_cents": null,
+      "bottle_cents": 8800,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Gros Ventre Fiano",
+      "style": "Fiano (White)",
+      "glass_cents": null,
+      "bottle_cents": 7900,
+      "region": "Sonoma Coast",
+      "vintage": "2022",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Joyce Albarino",
+      "style": "Albarino (White)",
+      "glass_cents": null,
+      "bottle_cents": 6400,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. La Sibilla Falanghina",
+      "style": "Falanghina (White)",
+      "glass_cents": null,
+      "bottle_cents": 6000,
+      "region": "Campania, Italy",
+      "vintage": "2020",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Le Fraghe Rosé",
+      "style": "Rosé (Corvina, Rondinella)",
+      "glass_cents": null,
+      "bottle_cents": 4500,
+      "region": "Veneto, Italy",
+      "vintage": "2020",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Maugeri",
+      "style": "White",
+      "glass_cents": null,
+      "bottle_cents": 8800,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Piatti Chardonnay",
+      "style": "Chardonnay",
+      "glass_cents": null,
+      "bottle_cents": 5000,
+      "region": "California",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Piatti Sauvignon Blanc",
+      "style": "Sauvignon Blanc",
+      "glass_cents": null,
+      "bottle_cents": 5000,
+      "region": "California",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Piccolo Pinot Grigio",
+      "style": "Pinot Grigio (White)",
+      "glass_cents": null,
+      "bottle_cents": 6000,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Pojer e Sandri",
+      "style": "White",
+      "glass_cents": null,
+      "bottle_cents": 11000,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Prima Pavé Rosé (NA)",
+      "style": "Non-Alcoholic Sparkling Rosé Brut",
+      "glass_cents": null,
+      "bottle_cents": 5500,
+      "region": "Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Red Car Rosé",
+      "style": "White Blend (Chardonnay, Sauvignon Blanc, Viognier)",
+      "glass_cents": null,
+      "bottle_cents": 6400,
+      "region": null,
+      "vintage": "2024",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Ridge Grenache Blanc",
+      "style": "Grenache Blanc (White)",
+      "glass_cents": null,
+      "bottle_cents": 8600,
+      "region": "Paso Robles, California",
+      "vintage": "2022",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Schramsberg BDB",
+      "style": "Blanc de Blancs (Sparkling)",
+      "glass_cents": null,
+      "bottle_cents": 8800,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Scribe Chardonnay",
+      "style": "Chardonnay",
+      "glass_cents": null,
+      "bottle_cents": 9100,
+      "region": "Sonoma Valley",
+      "vintage": "2021",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Scribe Sparkling Rosé",
+      "style": "Pét-Nat Sparkling Rosé of Pinot Noir",
+      "glass_cents": null,
+      "bottle_cents": 6400,
+      "region": "Sonoma Valley",
+      "vintage": "2021",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Turnbull Sauvignon Blanc",
+      "style": "Sauvignon Blanc",
+      "glass_cents": null,
+      "bottle_cents": 7200,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Vietti Moscato 375ml",
+      "style": "Moscato (White, Half Bottle)",
+      "glass_cents": null,
+      "bottle_cents": 3500,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bt. Post & Beam Chardonnay",
+      "style": "Chardonnay",
+      "glass_cents": null,
+      "bottle_cents": 8600,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    }
+  ]
+}

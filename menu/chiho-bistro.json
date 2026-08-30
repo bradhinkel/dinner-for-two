@@ -1,0 +1,165 @@
+{
+  "restaurant": "ChiHo Bistro",
+  "neighborhood": "",
+  "cuisine": "Chinese",
+  "venue_format": "full-menu",
+  "menu_completeness": "partial",
+  "source_url": "https://www.chihobistro.com/menu",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "unknown",
+  "extraction_method": "html (rendered)",
+  "notes": "Only the Hand Made Dumplings section was captured from the raw text; additional menu sections (Table Starters, House Specials, Large Plates, Chinese Classics, Noodle & Rice, Vegan Menu, Happy Hour, Lunch Menu) were listed in navigation but not rendered. No beverage data present.",
+  "dishes": [
+    {
+      "course_type": "plate",
+      "name": "Traditional Kurobuta Pork Soup Dumplings (6)",
+      "description": "Original soup dumplings delicately hand-folded and stuffed with savory kurobuta pork, each bite bursting with a deep and fragrant pork broth.",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Black Truffle Kurobuta Pork Soup Dumplings (6)",
+      "description": "A squid ink-imbued wrapper delicately hand-folded around luxurious fillings of juicy kurobuta pork infused with the indulgent flavor and aroma of truffles.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Mala Spicy Kurobuta Pork Soup Dumplings (6)",
+      "description": "A tingly twist to the traditional soup dumpling, hand-folded with kurobuta pork, Szechuan peppercorn, and chili-seasoned broth.",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Vegan Plant Based Pork Soup Dumplings (6)",
+      "description": "A vegan twist on the original soup dumplings, delicately hand-folded and filled with plant-based pork, green onions, mushrooms, and mushroom broth.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Spring Onion Chicken Soup Dumplings (6)",
+      "description": "Fragrant hand-folded soup dumplings bursting with a juicy chicken and broth filling and a bright aroma of fresh spring onions.",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Crab & Pork Soup Dumplings (6)",
+      "description": "Soup dumplings filled with kurobuta pork, crab meat, and crab roe.",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Wagyu Beef Soup Dumplings (6)",
+      "description": "Soup dumplings filled with US Wagyu beef and onion.",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Scallops & Pork Soup Dumplings (6)",
+      "description": "Soup dumplings filled with kurobuta pork and mini scallops.",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Mixed Basket Xiao Long Bao (8)",
+      "description": "One of each of the handmade soup dumplings.",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Chive Kurobuta Pork Potstickers (5)",
+      "description": "Traditional Chinese potstickers pan-fried to perfection and bursting with chive-infused kurobuta pork and mushroom filling, served with chili oil.",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Vegetable Potstickers (5)",
+      "description": "Traditional Chinese potstickers filled with a blend of tender kale, baby bok choy, sweet carrots, and mushrooms for umami flavor.",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Szechuan Chili Oil Kurobuta Pork Wontons",
+      "description": "Silky hand-wrapped kurobuta pork wontons drizzled in spicy Szechuan chili oil sauce, garnished with fresh spring onions, sesame seeds, and chili peppers.",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Vegetable Wontons in Szechuan Chili Oil",
+      "description": "Tender wontons stuffed with fresh kale, Napa cabbage, mushrooms, tofu, carrots, and soft glass noodles, drizzled in Szechuan chili oil and garnished with fresh spring onions, sesame seeds, and chili peppers.",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

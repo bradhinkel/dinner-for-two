@@ -1,0 +1,720 @@
+{
+  "restaurant": "La Chingona Mexican Cuisine",
+  "neighborhood": "",
+  "cuisine": "Mexican",
+  "venue_format": "full-menu",
+  "menu_completeness": "full",
+  "source_url": "https://lachingonataqueria.com/seattle-west-seattle-la-chingona-mexican-cuisine-food-menu",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "static",
+  "extraction_method": "html (rendered)",
+  "notes": "Full lunch/dinner menu captured including starters, tacos, house signatures, burritos, quesadillas, torta, tamales, desserts, kids menu, and sides. Brunch menu was listed as a tab but no brunch items were present in the raw text. Drinks/beverages section linked separately but no drink items were provided in the raw text.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Mango Ceviche",
+      "description": "Fresh mango shrimp ceviche served with house-made tortilla chips. Perfect for sharing.",
+      "price_cents": 1899,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Chips, Guacamole & Salsa",
+      "description": "House-made crispy chips, fresh guacamole sprinkled with pumpkin seeds, and salsa.",
+      "price_cents": 1199,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Chips & Salsa",
+      "description": "House-made and fresh.",
+      "price_cents": 699,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Mexican Street Corn",
+      "description": "Roasted corn on the cob with smoked aioli, queso cotija, and lime. Bold, creamy, and crave-worthy.",
+      "price_cents": 1099,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Taquitos – Potato",
+      "description": "Fresh-made corn taquitos, fried crisp to order. Finished with a side of sour cream and queso cotija.",
+      "price_cents": 1499,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Taquitos – Cheese",
+      "description": "Fresh-made corn taquitos, fried crisp to order. Finished with a side of sour cream and queso cotija.",
+      "price_cents": 1499,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Taquitos – Chicken",
+      "description": "Fresh-made corn taquitos, fried crisp to order. Finished with a side of sour cream and queso cotija.",
+      "price_cents": 1699,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Taco – Carne Asada",
+      "description": "Grilled steak taco. Includes grilled onions, grilled potatoes, and pico de gallo.",
+      "price_cents": 699,
+      "price_note": "Individual taco price",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Taco – Pollo",
+      "description": "Grilled chicken taco. Includes grilled onions, grilled potatoes, and pico de gallo.",
+      "price_cents": 649,
+      "price_note": "Individual taco price",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Taco – Al Pastor",
+      "description": "Marinated pork taco. Includes grilled onions, grilled potatoes, and pico de gallo.",
+      "price_cents": 649,
+      "price_note": "Individual taco price",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Taco – Carnitas",
+      "description": "Fried pork taco. Includes grilled onions, grilled potatoes, and pico de gallo.",
+      "price_cents": 649,
+      "price_note": "Individual taco price",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Taco – Chorizo",
+      "description": "Spiced pork taco. Includes grilled onions, grilled potatoes, and pico de gallo.",
+      "price_cents": 649,
+      "price_note": "Individual taco price",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Taco – Cantina",
+      "description": "Steak & cactus taco. Includes grilled onions, grilled potatoes, and pico de gallo.",
+      "price_cents": 799,
+      "price_note": "Individual taco price",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Taco – Campechano",
+      "description": "Steak & chorizo taco. Includes grilled onions, grilled potatoes, and pico de gallo.",
+      "price_cents": 849,
+      "price_note": "Individual taco price",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Taco – Que Me Vez",
+      "description": "Steak, pastor, with cheese taco. Includes grilled onions, grilled potatoes, and pico de gallo.",
+      "price_cents": 899,
+      "price_note": "Individual taco price",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Taco – Chingon",
+      "description": "Steak, shrimp, with cheese taco. Includes grilled onions, grilled potatoes, and pico de gallo.",
+      "price_cents": 949,
+      "price_note": "Individual taco price",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Taco – Nopal (Vegetarian)",
+      "description": "Grilled cactus leaf taco. Includes grilled onions, grilled potatoes, and pico de gallo.",
+      "price_cents": 649,
+      "price_note": "Individual taco price",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Taco – Taco Papa (Vegetarian)",
+      "description": "Grilled potatoes taco. Includes grilled onions, grilled potatoes, and pico de gallo.",
+      "price_cents": 499,
+      "price_note": "Individual taco price",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Taco – Relleno (Vegetarian)",
+      "description": "Stuffed pepper with cheese taco. Includes grilled onions, grilled potatoes, and pico de gallo.",
+      "price_cents": 699,
+      "price_note": "Individual taco price",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Taco – Vegetarian",
+      "description": "Mushrooms, cactus, and potatoes taco. Includes grilled onions, grilled potatoes, and pico de gallo.",
+      "price_cents": 649,
+      "price_note": "Individual taco price",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Taco – Pescado (Baja Style Fish)",
+      "description": "Hand-battered, golden fried fish made fresh, topped with house chipotle dressing, cabbage, and pico. House best-seller.",
+      "price_cents": 849,
+      "price_note": "Individual taco price",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Taco – Camaronero (Shrimp)",
+      "description": "Grilled shrimp, mushrooms, cheese, and grilled onion, topped with house chipotle dressing, cabbage, and pico.",
+      "price_cents": 799,
+      "price_note": "Individual taco price",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Keto Taco",
+      "description": "Keto-friendly grilled cactus leaf topped with melted cheese, grilled onion, and fresh pico. Choice of: steak, carnitas, pollo, pastor, or veggie (mushroom, spinach).",
+      "price_cents": 899,
+      "price_note": "Individual taco price",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Mole de la Jefa",
+      "description": "House-made mole slow-simmered with rich, complex chiles, chocolate, and traditional spices, garnished with sesame seeds. Served with rice and corn tortillas. Choice of chicken or pork. Contains nuts.",
+      "price_cents": 2399,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Birria de la Casa",
+      "description": "Slow-simmered house-made beef birria, rich, tender, and full of bold Mexican flavor. Served with rice, beans, and corn tortillas.",
+      "price_cents": 2299,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Carne Asada la Mera Mera",
+      "description": "Flame-grilled skirt steak, served with rice, beans, guacamole, pico, grilled jalapeño, grilled onion, and corn tortillas.",
+      "price_cents": 2999,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pozole de Puerco",
+      "description": "Rich hominy pork soup simmered with deep, savory flavor. Served with two crispy potato and cheese taquitos, cilantro, onion, cabbage, and lime.",
+      "price_cents": 2299,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Enchiladas de La Abuela – Cheese",
+      "description": "Two corn enchiladas filled with cheese, smothered in house-made sauce, finished with crema and cotija. Served with rice and beans. Sauce choice: green, red, or mole (+$2.00, contains nuts).",
+      "price_cents": 1899,
+      "price_note": "Mole sauce add-on +$2.00",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Enchiladas de La Abuela – Chicken",
+      "description": "Two corn enchiladas filled with chicken, smothered in house-made sauce, finished with crema and cotija. Served with rice and beans. Sauce choice: green, red, or mole (+$2.00, contains nuts).",
+      "price_cents": 1899,
+      "price_note": "Mole sauce add-on +$2.00",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Enchiladas de La Abuela – Steak",
+      "description": "Two corn enchiladas filled with steak, smothered in house-made sauce, finished with crema and cotija. Served with rice and beans. Sauce choice: green, red, or mole (+$2.00, contains nuts).",
+      "price_cents": 1999,
+      "price_note": "Mole sauce add-on +$2.00",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken a la Frida",
+      "description": "Grilled chicken breast in creamy honey mustard sauce, served over rice, garnished with grilled zucchini and carrots, with a side of bolillo.",
+      "price_cents": 2299,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Steak a la Mexicana",
+      "description": "Grilled steak sautéed in ranchera salsa, served with rice and beans, grilled potatoes, garnished with avocado and cotija cheese, with corn tortillas.",
+      "price_cents": 2799,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Guisado de Puerco",
+      "description": "Carnitas ribs sautéed in ranchera salsa, served with rice and beans, garnished with avocado, cotija cheese, and corn tortillas.",
+      "price_cents": 2199,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pollo Asado la Mera Mera",
+      "description": "House-marinated chicken breast grilled over an open flame, served with rice, beans, guacamole, pico, grilled jalapeño, grilled onion, and corn tortillas.",
+      "price_cents": 2499,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chilaquiles",
+      "description": "Fresh tortilla chips sautéed in choice of salsa (red, green, or mole +$2.00, contains nuts), with a side of beans. Garnished with avocado, cotija cheese, sour cream, and cilantro mix. Optional meat add-on: chorizo, chicken, carnitas, or grilled steak (+$5.99 each).",
+      "price_cents": 1699,
+      "price_note": "Mole +$2.00; meat add-on +$5.99 each",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Burrito",
+      "description": "Flour tortilla filled with rice, beans, melted cheese, grilled onions, and choice of meat.",
+      "price_cents": 1599,
+      "price_note": "Price may vary based on meat selection",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Wet Burrito",
+      "description": "Flour tortilla filled with rice, beans, and grilled onions, smothered in red sauce, topped with melted cheese, garnished with cilantro mix, and choice of meat.",
+      "price_cents": 1899,
+      "price_note": "Price may vary based on meat selection",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Quesadilla",
+      "description": "Flour tortilla with melted cheese, grilled onions, and pico de gallo, with choice of meat.",
+      "price_cents": 1599,
+      "price_note": "Price may vary based on meat selection",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "La Torta",
+      "description": "Fresh toasted telera bread with melted cheese, beans, avocado, grilled onions, and house chipotle mayo with choice of meat.",
+      "price_cents": 1699,
+      "price_note": "Price may vary based on meat selection",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Tamal – Chicken",
+      "description": "Homemade masa, red chile chicken, wrapped in a corn husk and steamed.",
+      "price_cents": 549,
+      "price_note": "By the dozen: $62.99",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Tamal – Pork",
+      "description": "Homemade masa, green chile pork, wrapped in a corn husk and steamed.",
+      "price_cents": 549,
+      "price_note": "By the dozen: $62.99",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Tamal – Cheese & Jalapeño",
+      "description": "Homemade masa, cheese and jalapeño, wrapped in a corn husk and steamed.",
+      "price_cents": 549,
+      "price_note": "By the dozen: $62.99",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Tamal – Sweet Corn",
+      "description": "Homemade masa sweet corn tamale, wrapped in a corn husk and steamed. Menu marks as vegetarian (V).",
+      "price_cents": 549,
+      "price_note": "By the dozen: $62.99",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Churros",
+      "description": "Churros served with vanilla ice cream.",
+      "price_cents": 1099,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Homemade Flan",
+      "description": "House-made traditional Mexican flan.",
+      "price_cents": 999,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Tamal de Elote",
+      "description": "Sweet corn tamale served as dessert.",
+      "price_cents": 549,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Plain Kids Taco",
+      "description": "Choice of chicken, carnitas, or steak, with a side of rice and beans.",
+      "price_cents": 999,
+      "price_note": "Kids menu",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Kids Quesadilla",
+      "description": "Cheese quesadilla with a side of rice and beans.",
+      "price_cents": 999,
+      "price_note": "Kids menu",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Kids Burrito",
+      "description": "Rice, beans, and cheese burrito.",
+      "price_cents": 799,
+      "price_note": "Kids menu",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Guacamole Sharable",
+      "description": "Shareable portion of guacamole.",
+      "price_cents": 599,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Combo Rice & Beans",
+      "description": "Side of rice and beans.",
+      "price_cents": 499,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Beans",
+      "description": "Side of beans.",
+      "price_cents": 300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Side of Chips Only",
+      "description": "House-made tortilla chips.",
+      "price_cents": 399,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Mole Sauce",
+      "description": "House-made mole sauce to-go, 8 oz.",
+      "price_cents": 999,
+      "price_note": "Per 8 oz",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Guacamole Individual",
+      "description": "Individual portion of guacamole.",
+      "price_cents": 299,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Rice",
+      "description": "Side of rice.",
+      "price_cents": 300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Tortillas",
+      "description": "Side of tortillas.",
+      "price_cents": 199,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Fresh Salsa To-Go",
+      "description": "Fresh salsa to-go, 8 oz. Choice of red or green.",
+      "price_cents": 799,
+      "price_note": "Per 8 oz",
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "na",
+      "name": "Horchata (Kids)",
+      "style": "Non-alcoholic / agua fresca",
+      "glass_cents": 399,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Mango Drink (Kids)",
+      "style": "Non-alcoholic / agua fresca",
+      "glass_cents": 399,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Milk (Kids)",
+      "style": "Non-alcoholic",
+      "glass_cents": 399,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    }
+  ]
+}

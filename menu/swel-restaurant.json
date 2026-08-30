@@ -1,0 +1,236 @@
+{
+  "restaurant": "SWeL Restaurant",
+  "neighborhood": "",
+  "cuisine": "Restaurant",
+  "venue_format": "full-menu",
+  "menu_completeness": "partial",
+  "source_url": "https://www.grubhub.com/restaurant/swel-restaurant-3417-evanston-ave-n-104-seattle/7997928?classicAffiliateId=%2Fr%2Fw%2F7997928%2Frestaurant%2F7997928",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "unknown",
+  "extraction_method": "html (rendered)",
+  "notes": "Menu captured from Grubhub listing; ENTREE and DESSERT category headers appear but no items were listed under them (likely not populated on the delivery platform). No beverages listed. Pizza sizes appear to be large (LG) only on this platform.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Hummus",
+      "description": "House made jalapeño hummus topped with cucumber and tomato, served with flatbread. Add 3 for GF option.",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "SM Caesar",
+      "description": "SWeL caesar dressing, parmesan reggiano, house croutons, iceberg, red leaf, small ribbons of kale",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "SM Beets",
+      "description": "Organic red beets, goat cheese, pistachio, raspberry vinaigrette on a bed of field greens",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "SM Chopped",
+      "description": "Chopped salami, provolone, garbanzo, tomato, red onions, iceberg, red leaf, small ribbons of kale, creamy tarragon vinaigrette",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Arugula",
+      "description": "Organic wild arugula, toasted marcona almonds, reggiano, olive oil, fresh lemon juice",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Field Greens Goat Cheese",
+      "description": "Organic field greens, baked goat cheese rolled in toasted pistachios and a fresh raspberry vinaigrette",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "LG Caesar",
+      "description": "SWeL caesar dressing, parmesan reggiano, house croutons, iceberg, red leaf, small ribbons of kale. GF without croutons.",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "LG Beets",
+      "description": "Organic red beets, goat cheese, pistachio, raspberry vinaigrette on a bed of field greens",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "LG Chopped",
+      "description": "Chopped salami, provolone, garbanzo, tomato, red onions, iceberg, red leaf, small ribbons of kale, creamy tarragon vinaigrette",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "LG Carne Pizza",
+      "description": "Think street tacos on a pizza",
+      "price_cents": 3100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "LG Margherita",
+      "description": "Tomato, fresh mozzarella, basil, tomato sauce",
+      "price_cents": 2700,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "LG Pancetta",
+      "description": "Smoked fresh mozzarella, pancetta, red onions, sweet spicy peppers",
+      "price_cents": 2900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "LG Pear",
+      "description": "Bartlett pears, gorgonzola, toasted pine nuts on dill pesto",
+      "price_cents": 2900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "LG Pepperoni",
+      "description": "Pepperoni, fresh mozzarella, basil, sweet tomato sauce",
+      "price_cents": 2800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "LG Prosciutto",
+      "description": "Prosciutto, fresh mozzarella, organic arugula and grape tomatoes, garlic olive oil",
+      "price_cents": 2900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "LG Sausage",
+      "description": "Italian sausage, caramelized onions, mushrooms, fresh mozzarella, tomato sauce",
+      "price_cents": 3000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "LG Kids Cheese Pizza",
+      "description": "Kids cheese pizza",
+      "price_cents": 2800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pappardelle",
+      "description": "Fresh pappardelle with shiitake, crimini and oyster mushrooms. Fresh thyme, rosemary, tarragon, cream and white wine. Add Cascioppo Brothers sausage for an additional $4.",
+      "price_cents": 3900,
+      "price_note": "Add sausage +$4",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

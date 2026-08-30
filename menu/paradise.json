@@ -1,0 +1,132 @@
+{
+  "restaurant": "Paradise",
+  "neighborhood": "",
+  "cuisine": "Restaurant",
+  "venue_format": "full-menu",
+  "menu_completeness": "full",
+  "source_url": "https://paradise-seattle.cloveronline.com/menu/all",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "static",
+  "extraction_method": "html (rendered)",
+  "notes": "Menu captured from El Pastorcito Taqueria (not 'Paradise Restaurant' as labeled — likely a data mismatch). All food items and beverages captured; no alcohol present.",
+  "dishes": [
+    {
+      "course_type": "plate",
+      "name": "Tacos",
+      "description": "Authentic street-style taco served on a warm corn tortilla with your choice of seasoned meat, fresh onions, cilantro, and creamy guacamole.",
+      "price_cents": 595,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Doradita",
+      "description": "A crispy golden tortilla layered with melted cheese, your choice of seasoned meat, fresh onions, cilantro, and guacamole, topped with a second tortilla for the perfect crunchy bite.",
+      "price_cents": 695,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Quesadilla",
+      "description": "A warm flour tortilla filled with melted cheese and your choice of seasoned meat, finished with fresh onions, cilantro, and guacamole.",
+      "price_cents": 1295,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Papa Rellena",
+      "description": "A fluffy baked potato loaded with your choice of seasoned meat, melted Monterey Jack and American cheese, butter, fresh onions, cilantro, and topped with fresh guacamole.",
+      "price_cents": 1845,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Mulita",
+      "description": "Two lightly grilled corn tortillas filled with melted cheese, your choice of seasoned meat, fresh onions, cilantro, and guacamole for a deliciously satisfying meal.",
+      "price_cents": 795,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "na",
+      "name": "Jarritos",
+      "style": "Mexican soda",
+      "glass_cents": 499,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Agua",
+      "style": "Water",
+      "glass_cents": 650,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Coca MX",
+      "style": "Mexican Coca-Cola",
+      "glass_cents": 550,
+      "bottle_cents": null,
+      "region": "Mexico",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Canned Soda",
+      "style": "Soda",
+      "glass_cents": 300,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Sprite Bottle 500ml",
+      "style": "Soda",
+      "glass_cents": 550,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Fanta Bottle 500ml",
+      "style": "Soda",
+      "glass_cents": 550,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    }
+  ]
+}

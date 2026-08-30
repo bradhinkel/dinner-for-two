@@ -1,0 +1,335 @@
+{
+  "restaurant": "Noon Cafe",
+  "neighborhood": "Kirkland",
+  "cuisine": "Persian",
+  "venue_format": "full-menu",
+  "menu_completeness": "full",
+  "source_url": "https://nooncafewa.com/menu",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "static",
+  "extraction_method": "html (rendered)",
+  "notes": "Full menu captured from Noon Cafe's website; Persian-style cafe offering appetizers, sandwiches, salads, pizzas, and grilled kababs. No beverages listed on the menu. Koobideh has two price points (1 skewer / 2 skewers).",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Hummus",
+      "description": "Made from scratch with chickpeas, tahini, lemon juice",
+      "price_cents": 799,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Mutabal",
+      "description": "Fire roasted eggplants, garlic, lemon juice, tahini and a smattering of herbs and spices",
+      "price_cents": 999,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Mast Mosir",
+      "description": "Creamy yogurt swirled with dried Persian shallots",
+      "price_cents": 699,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Fries",
+      "description": "Golden & crispy on the outside, fluffy on the inside",
+      "price_cents": 699,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Loaded Fries (Bandari/Jambon)",
+      "description": "Hand-cut fries loaded with cheese and your choice of toppings: Bandari or Jambon",
+      "price_cents": 1099,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bandari Sandwich",
+      "description": "Fried beef sausage and fried onion simmered in our special spicy sauce, parsley and pickles",
+      "price_cents": 1699,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Zaboon Sandwich",
+      "description": "Veal tongue, simmered and fried — tomato, pickles, parsley. Add Maghz for $1.00 more.",
+      "price_cents": 1699,
+      "price_note": "Add Maghz (brain) for $1.00 more",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Jambon Tanoori Sandwich",
+      "description": "Jambon, cheese, mushroom, pickles, parsley, with our house sauce",
+      "price_cents": 1799,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cheese Beef Sausage Sandwich",
+      "description": "Tomato, pickles, parsley, lettuce, with our house sauce",
+      "price_cents": 1699,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "TNT Sandwich",
+      "description": "Jambon, cheese, mushrooms, beef & cheese sausage, tomato, pickles, parsley",
+      "price_cents": 2299,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Burger",
+      "description": "Homemade burger with a side of fries",
+      "price_cents": 1699,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cold Cut Beef Jambon Sandwich",
+      "description": "Tomato, pickles, parsley, lettuce",
+      "price_cents": 1699,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cold Cut Mortadella Sandwich",
+      "description": "Tomato, pickles, parsley, lettuce, house sauce",
+      "price_cents": 1699,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Shirazi Salad",
+      "description": "Cucumber, tomato, onion",
+      "price_cents": 899,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Greek Salad",
+      "description": "Lettuce, tomato, cucumber, onion, Tzatziki sauce",
+      "price_cents": 1099,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Persian Pizza",
+      "description": "Persian style pizza with beef sausage, jambon, mushroom, bell pepper, corn, olive",
+      "price_cents": 1899,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bandari Pizza",
+      "description": "Persian style pizza with fried beef sausage mixed with fried onion simmered in our special spicy sauce",
+      "price_cents": 1899,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Veggie Pizza",
+      "description": "Persian style pizza with mushroom, bell pepper, corn, olive",
+      "price_cents": 1599,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cheese Pizza",
+      "description": "Persian style pizza with mozzarella cheese",
+      "price_cents": 1399,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Koobideh (1 Skewer)",
+      "description": "One skewer of ground beef, tender, grilled to juicy goodness. Served with saffron-infused basmati rice and grilled tomato.",
+      "price_cents": 1599,
+      "price_note": "2-skewer option available for $20.99",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Koobideh (2 Skewers)",
+      "description": "Two skewers of ground beef, tender, grilled to juicy goodness. Served with saffron-infused basmati rice and grilled tomato.",
+      "price_cents": 2099,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Kabab",
+      "description": "Marinated chicken, skewered and grilled to juicy perfection. Served with saffron-infused basmati rice and grilled tomato.",
+      "price_cents": 1699,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Barg",
+      "description": "Boldly flavored flank steak, skewered and grilled for a satisfying bite. Served with saffron-infused basmati rice and grilled tomato.",
+      "price_cents": 2499,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Vaziri",
+      "description": "One skewer of Koobideh and one skewer of chicken kabab. Served with saffron-infused basmati rice and grilled tomato.",
+      "price_cents": 2499,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Soltani",
+      "description": "One skewer of Koobideh and one skewer of Barg. Served with saffron-infused basmati rice and grilled tomato.",
+      "price_cents": 3299,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Noon Mixed Grill",
+      "description": "One skewer each of Koobideh, chicken kabab, and Barg. Served with saffron-infused basmati rice and grilled tomato.",
+      "price_cents": 4299,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

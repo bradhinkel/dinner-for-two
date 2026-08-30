@@ -1,0 +1,578 @@
+{
+  "restaurant": "Carmine's",
+  "neighborhood": "Bellevue",
+  "cuisine": "Italian",
+  "venue_format": "full-menu",
+  "menu_completeness": "partial",
+  "source_url": "https://carminesbellevue.com/wp-content/uploads/2026/01/Carmines-Dinner-Menu.pdf",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Full à la carte Italian menu captured; some column bleed caused description fragments to appear out of order (e.g. Charcuterie & Formaggi price/description, Anelli Di Cipolla price, Dry Aged Ribeye/Pesce Del Giorno descriptions interleaved). Market-price items noted. No beverage list present in source text.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Antipasto Assortito",
+      "description": "",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Tartaro Di Manzo",
+      "description": "Wagyu tartare with gremolata, fresno pepper, quail egg and Pecorino",
+      "price_cents": 2500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Bruschetta Trio",
+      "description": "Black pepper, goat cheese, and tapenade; Avocado, smoked salmon, and Crème Fraiche",
+      "price_cents": 2800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "La Caprese",
+      "description": "",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Calamari Affogati",
+      "description": "Spicy tender squid, simmered with garlic, tomatoes, olives and capers",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Prosciutto Con Melone",
+      "description": "Imported Parma prosciutto with seasonal melon",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Calamari Fritti",
+      "description": "Fried squid with spicy marinara and lemon aioli, topped with fresno peppers",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Gamberoni Provinciale",
+      "description": "",
+      "price_cents": 2600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Parmigiana Di Melanzane",
+      "description": "Eggplant with marinara and fresh mozzarella",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Burrata",
+      "description": "Creamy mozzarella with arugula, cherry tomatoes, ginger and fig balsamic and pumpernickel bread",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Charcuterie & Formaggi Dal Forno",
+      "description": "Rotating meat and cheese selection served with mostarda, olives, fruit, and crostini",
+      "price_cents": 2600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Spinaci Soffritti",
+      "description": "Fresh spinach sautéed with lemon and garlic",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Zuppa Di Cavolo",
+      "description": "Tuscan kale and bean soup",
+      "price_cents": null,
+      "price_note": "Large $17, Small $15",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Zuppa Del Giorno",
+      "description": "Daily special seasonal soup",
+      "price_cents": null,
+      "price_note": "Large $15, Small $13",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Zuppa Di Fagioli",
+      "description": "Tuscan beans, prosciutto and pasta",
+      "price_cents": null,
+      "price_note": "Large $15, Small $13",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Zuppa Di Minestrone",
+      "description": "Carrots, celery, onions, and tomatoes in a vegetable broth",
+      "price_cents": null,
+      "price_note": "Large $15, Small $13",
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Insalata Cesare",
+      "description": "Classic Caesar salad with endive and house-made croutons",
+      "price_cents": null,
+      "price_note": "Large $18, Small $14",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Romaine Alla Griglia",
+      "description": "Grilled romaine with pickled vegetables and gorgonzola dressing",
+      "price_cents": null,
+      "price_note": "Large $20, Small $15",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Insalata Di Mista",
+      "description": "Seasonal greens tossed with Carmine's house vinaigrette",
+      "price_cents": null,
+      "price_note": "Large $16, Small $13",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Fettuccine Al Pesto con Gamberoni",
+      "description": "Fettuccine tossed with pesto and prawns",
+      "price_cents": null,
+      "price_note": "Large $35, Small $29",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Linguine Alle Vongole",
+      "description": "Fresh Manila clams, chilies, garlic, parsley, primavera sauce",
+      "price_cents": null,
+      "price_note": "Large $31, Small $25",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Squid Ink Tonnarelli Di Mare",
+      "description": "Squid ink pasta tossed with fresh tomatoes, prawns, mussels, calamari and Manila clams",
+      "price_cents": null,
+      "price_note": "Large $35, Small $28",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Gnocchi Sorrentina",
+      "description": "Potato dumplings tossed with mozzarella, basil and marinara",
+      "price_cents": null,
+      "price_note": "Large $27, Small $22",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Spaghetti Di Finochio",
+      "description": "House made fennel sausage in a fennel-vodka cream with freshly shaved Grana Padana",
+      "price_cents": null,
+      "price_note": "Large $32, Small $23",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Rigatoni Bolognese",
+      "description": "House ground veal, pork and beef with tomatoes, herbs and red wine",
+      "price_cents": null,
+      "price_note": "Large $33, Small $25",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Ravioli Di Capriolo",
+      "description": "Venison, spinach, mushrooms, ricotta and veal demi sauce",
+      "price_cents": null,
+      "price_note": "Large $34, Small $26",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cannelloni",
+      "description": "Veal, pork, ricotta and spinach rolled in fresh pasta with parmesan cheese and marinara sauce",
+      "price_cents": null,
+      "price_note": "Large $30, Small $20",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Spaghetti Ortolano",
+      "description": "Arugula, goat cheese, tomatoes, and pine nuts with extra virgin olive oil",
+      "price_cents": null,
+      "price_note": "Large $27, Small $20",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pennette Con Salmone",
+      "description": "Tossed with fresh King salmon, asparagus and vodka cream sauce",
+      "price_cents": null,
+      "price_note": "Large $34, Small $26",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Risotto Tiberio",
+      "description": "Dungeness crab, crème fraîche, chives, mushrooms and truffle oil",
+      "price_cents": null,
+      "price_note": "Large $50, Small $38",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cioppino Northwest",
+      "description": "Northwest-style seafood stew",
+      "price_cents": 4900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Animelle di Vitello",
+      "description": "Pan seared sweetbreads, prosciutto, wild mushrooms and demi with risotto and seasonal vegetables",
+      "price_cents": 3800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Scaloppine Di Vitello Al Limone & Capperi",
+      "description": "Thinly sliced veal sautéed with capers and lemon with polenta and seasonal vegetables",
+      "price_cents": 4600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Suprema Di Pollo Farcita",
+      "description": "Stuffed chicken breast",
+      "price_cents": 4200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Ossobuco",
+      "description": "Center cut veal shank braised in wine and soffritto with fettuccine al burro and sautéed vegetables",
+      "price_cents": 5900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lombata Di Vitello Al Rosmarino",
+      "description": "Veal loin with rosemary",
+      "price_cents": 6800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Costata Di Maiale",
+      "description": "Pork chop",
+      "price_cents": 5300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Costolette D'Agnello Provinciale",
+      "description": "Lamb chops Provençal style",
+      "price_cents": null,
+      "price_note": "Market price",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bistecca Al Pepe Verde",
+      "description": "Prime New York steak pan seared with Madagascar peppercorn sauce and potato tartine",
+      "price_cents": 7200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bistecca alla \"Harrelson\" Arrabiatta",
+      "description": "Steak with arrabbiata sauce",
+      "price_cents": 6300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Filetto Con Gnocchi",
+      "description": "Beef tenderloin with gnocchi",
+      "price_cents": 7200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Anatra Arrosto Alle Ciliege",
+      "description": "Roast duck with cherries",
+      "price_cents": 4900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Dry Aged Ribeye",
+      "description": "Dry aged ribeye steak",
+      "price_cents": null,
+      "price_note": "Market price",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pesce Del Giorno",
+      "description": "Daily fish specials",
+      "price_cents": null,
+      "price_note": "Market price",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cedar Plank King Salmon",
+      "description": "Cedar plank King salmon with fennel julienne, blistered tomatoes, asparagus, linguini al burro",
+      "price_cents": null,
+      "price_note": "Market price",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "House Made Meatballs",
+      "description": "Filled with buffala mozzarella, hearty marinara",
+      "price_cents": 800,
+      "price_note": "$8 each",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Garlic Bread",
+      "description": "Macrina baguette, roasted garlic, pecorino and white cheddar cheeses",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Truffle Pommes",
+      "description": "Homemade french fries with sriracha mayo, roasted garlic aioli and ketchup",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Anelli Di Cipolla",
+      "description": "Homemade shoestring fries with sriracha mayo, roasted garlic aioli and ketchup",
+      "price_cents": null,
+      "price_note": "Price unclear from source text",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Seasonal Vegetables",
+      "description": "Choice of asparagus or daily selection",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

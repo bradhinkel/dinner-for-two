@@ -1,0 +1,1452 @@
+{
+  "restaurant": "Thirsty Hop",
+  "neighborhood": "Kirkland",
+  "cuisine": "Sushi",
+  "venue_format": "full-menu",
+  "menu_completeness": "full",
+  "source_url": "http://thirstyhop.com/menu.html",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Full food menu captured for Thirsty Hop, Kirkland WA. No beverage/tap list details were present in the raw text despite a 'TAP LIST' navigation link; beverage list skipped. Double-asterisk (**) on items likely denotes raw/undercooked fish advisory, not a dietary tag.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Edamame",
+      "description": "",
+      "price_cents": 550,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Veggie Gyoza",
+      "description": "",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Pork Gyoza",
+      "description": "",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Fried Calamari",
+      "description": "",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Chicken Karaage",
+      "description": "Deep-fried, bite-sized boneless chicken.",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Grilled Calamari",
+      "description": "Gluten free.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Jalapeño Bomb",
+      "description": "Four deep-fried jalapeños stuffed with spicy tuna, cream cheese, spicy mayo and unagi sauce.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Hawaiian Tuna",
+      "description": "Hawaiian-style tuna salad with wonton chips and tobiko.",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Baked Mussels",
+      "description": "Four mussels baked with chopped scallop and house sauce, topped with green onion and tobiko.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Baked Avocado",
+      "description": "Two baked avocado halves with smoked salmon, house sauce, unagi sauce and tobiko.",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Ankimo",
+      "description": "Five pieces of steamed monkfish liver with red onion, spicy ponzu sauce and tobiko.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Tempura Appetizer",
+      "description": "Four pieces of fried vegetables and two pieces of shrimp.",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Three Chef's Handrolls",
+      "description": "",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Avocado Bomb",
+      "description": "Four deep-fried avocado pieces stuffed with spicy tuna, crab meat, spicy mayo and unagi sauce.",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Sea Steak",
+      "description": "Seared seasoned tuna served with sweet onion.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Shiso Salmon Bites",
+      "description": "Four deep-fried shiso leaves with spicy salmon, mango salsa, tobiko, unagi and spicy sauce.",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Japanese Style Pulpo",
+      "description": "Octopus and baked potatoes stir-fried with asparagus and served with house special sauce.",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Crab & Cheese Wonton",
+      "description": "Crab salad, crab, cream cheese, garlic and green onion wonton packet.",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Spicy Tuna Tartare",
+      "description": "Spicy tuna with mango salsa, avocado and tobiko.",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Agedashi Tofu",
+      "description": "Deep-fried tofu with bonito flakes and house sauce. Gluten free.",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Ceviche",
+      "description": "Sweet-vinegared sashimi, octopus, scallop, red onion and tobiko. Gluten free.",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Hamachi Kama",
+      "description": "Grilled yellowtail tuna neck.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Carpaccio",
+      "description": "Choice of hamachi, seared albacore tuna or salmon with special sauce and garnish.",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Truffle Tuna Bite",
+      "description": "Four sliced tuna pieces seared with mushroom, shiso leaf and truffle oil.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Summer Touch",
+      "description": "Tuna, salmon, hamachi and avocado in a cucumber wrap. Gluten free.",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Spicy Tuna & Crispy Rice",
+      "description": "Spicy tuna with mango salsa, avocado and tobiko.",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Miso Soup",
+      "description": "Gluten free.",
+      "price_cents": 350,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Seaweed Salad",
+      "description": "Gluten free.",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "House Salad",
+      "description": "",
+      "price_cents": 700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Salmon Skin Salad",
+      "description": "Baked smoked salmon skin, furikake, onion, spring mix and radish with house special dressing.",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Sunomono",
+      "description": "Cucumber salad. Add ebi shrimp for $3.",
+      "price_cents": 900,
+      "price_note": "Add ebi shrimp for $3",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Soft Shell Crab Salad",
+      "description": "Deep-fried soft-shell crab, spring mix, furikake and macadamia nuts with house dressing.",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "House Special Poke",
+      "description": "Chef's-choice fish, seaweed salad, cilantro, green onion, spring mix, poke sauce and tobiko.",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lucky 7 Roll",
+      "description": "Inside: crab salad and shrimp tempura. Topped with spicy tuna, tuna, seared albacore, unagi sauce, and spicy mayo.",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Ballard Roll",
+      "description": "Inside: tuna and avocado. Topped with seared salmon, spicy mayo, unagi sauce, truffle oil, and herbs.",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Happiness Roll",
+      "description": "Inside: shrimp tempura, cream cheese, and avocado. Topped with beef, potato flakes, unagi sauce, and spicy sauce.",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Dragon Roll",
+      "description": "Inside: shrimp tempura and cucumber. Topped with crab salad, eel, avocado, unagi sauce, and tobiko.",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Veggie Dragon Roll",
+      "description": "Inside: assorted tempura vegetables and cucumber. Topped with avocado, spicy mayo, unagi sauce, and house spicy sauce.",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Oishi Roll",
+      "description": "Inside: shrimp tempura and fried asparagus. Topped with smoked salmon, avocado, micro herbs, and unagi sauce.",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Wow Roll",
+      "description": "Inside: salmon, crab, cucumber, and avocado. Topped with albacore tuna, sliced garlic, and mustard sauce.",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Sexy Tuna Roll",
+      "description": "Inside: crab salad, avocado, and cucumber. Topped with spicy tuna and potato flakes.",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Mango Paradise Roll",
+      "description": "Inside: shrimp tempura and cucumber. Topped with crab salad, avocado, tuna, mango, and unagi sauce.",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Caterpillar Roll",
+      "description": "Inside: eel and cucumber. Topped with crab salad, avocado, macadamia nuts, unagi sauce, and avocado sauce.",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Big Spider Roll",
+      "description": "Inside: soft-shell crab and cucumber. Topped with crab salad, tuna, escolar, avocado, unagi sauce, and tobiko.",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Super-Duper Roll",
+      "description": "Inside: unagi, shrimp tempura, avocado, cucumber, and green onion. Topped with seared tuna and potato flakes.",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Awesome Roll",
+      "description": "Inside: shrimp tempura, spicy tuna, and micro herbs. Topped with hamachi, jalapeño, unagi sauce, and spicy sauce.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Mt. Fuji Roll",
+      "description": "Inside: shrimp tempura and crab salad. Topped with spicy tuna, scallop, red onion, and tobiko.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Out of Control Roll",
+      "description": "Inside: shrimp tempura and fried asparagus. Topped with crab salad, salmon, tuna, hamachi, avocado, and unagi sauce.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Spicy Crunch Roll",
+      "description": "Inside: shrimp tempura, cucumber, and spicy tuna. Topped with spicy crab, crunch, unagi sauce, and spicy mayo.",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Jedi Mind Trick Roll",
+      "description": "Inside: shrimp tempura, cucumber, cream cheese, and spicy tuna. Topped with avocado, spicy crab, tuna, salmon, lemon tobiko, micro herbs, unagi sauce, and spicy sauce.",
+      "price_cents": 2700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Triple Spicy Roll",
+      "description": "Inside: shrimp tempura and cucumber. Topped with spicy tuna, spicy crab, spicy scallop, unagi sauce, and spicy mayo.",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Godfather Roll",
+      "description": "Inside: deep-fried lobster, cream cheese, and masago. Topped with tuna, salmon, tobiko, house spicy sauce, and unagi sauce.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Riverstone Roll",
+      "description": "Gluten free.",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Four Seasons Roll",
+      "description": "Tuna, salmon, escolar, avocado, cucumber, green onion, and four kinds of tobiko. Gluten free.",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Inferno Scallop Roll",
+      "description": "Inside: spicy tuna and cucumber. Topped with spicy tuna, scallop, jalapeño, unagi sauce, and spicy mayo.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Spicy Country Roll",
+      "description": "Inside: spicy tuna and cucumber. Topped with spicy tuna, seaweed salad, unagi sauce, and spicy mayo.",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bridle Trail Roll",
+      "description": "Inside: crab salad, shrimp, avocado, and cream cheese. Topped with crab salad, smoked salmon, fresh mango, micro herbs, spicy mayo, unagi sauce, and sweet chili sauce.",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Mango Crunch Roll",
+      "description": "Inside: spicy crab and mango. Topped with salmon, avocado, potato crunch, unagi sauce, and spicy mayo.",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Triple Tuna Roll",
+      "description": "Inside: shrimp tempura. Topped with spicy tuna, albacore, tuna, escolar, unagi sauce, and spicy mayo.",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Mango Hamachi Roll",
+      "description": "Inside: yellowtail and cucumber. Topped with crab salad, mango, and avocado.",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lambada Roll",
+      "description": "Inside: salmon and yellowtail. Topped with avocado, tobiko, avocado sauce, and unagi sauce.",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Seattle Roll",
+      "description": "Salmon, cucumber, and avocado. Gluten free.",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Futomaki",
+      "description": "Avocado, asparagus, cucumber, yamagobo, Japanese pickled root, and tamago.",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Shrimp Tempura Roll",
+      "description": "Shrimp tempura, crab salad, and avocado.",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Salmon Skin Roll",
+      "description": "Salmon skin, yamagobo, sprouts, cucumber, and green onion.",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Spicy Scallop Roll",
+      "description": "Scallops, sprouts, and cucumber.",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Spicy Tuna Roll",
+      "description": "Spicy tuna and cucumber.",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Rainbow Roll",
+      "description": "Inside: crab salad and avocado. Topped with avocado and five kinds of assorted fish.",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "California Roll",
+      "description": "Crab salad, cucumber, and avocado.",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Unagi Roll",
+      "description": "",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Avocado Roll",
+      "description": "Gluten free.",
+      "price_cents": 600,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cucumber Roll",
+      "description": "Gluten free.",
+      "price_cents": 600,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Salmon Roll",
+      "description": "Gluten free.",
+      "price_cents": 700,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tuna Roll",
+      "description": "Gluten free.",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Negihama Roll",
+      "description": "Hamachi and green onion. Gluten free.",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Negitoro Roll",
+      "description": "Toro and green onion. Gluten free.",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Veggie Roll",
+      "description": "Pickled radish, Japanese pickled root, avocado, cucumber, asparagus, and yamagobo. Gluten free.",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Philly Roll",
+      "description": "Smoked salmon, cream cheese, and avocado. Gluten free.",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Spider Roll",
+      "description": "Soft-shell crab, masago, salad, avocado, and cucumber. Gluten free.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "New Mexico Roll",
+      "description": "Crab salad, spicy tuna, cream cheese, jalapeño, unagi sauce, and spicy mayo.",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pavan Vora Roll",
+      "description": "Crab salad and avocado, finished with unagi sauce.",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Dynamite Roll",
+      "description": "Crab, avocado, fried bay scallop, micro herbs, unagi sauce, and spicy mayo.",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Popcorn Lobster Roll",
+      "description": "Inside: crab and avocado. Topped with deep-fried lobster, micro herbs, unagi sauce, and spicy sauce.",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Las Vegas Roll",
+      "description": "Spicy tuna, eel, avocado, cream cheese, unagi sauce, and spicy mayo.",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lion King Roll",
+      "description": "Inside: crab and avocado. Topped with salmon, house sauce, unagi sauce, and tobiko.",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Volcano Roll",
+      "description": "Avocado, spicy tuna, and cream cheese.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lobster Crossing Roll",
+      "description": "Inside: shrimp tempura and avocado. Topped with langostino lobster, house special sauce, and unagi sauce.",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Baked Scallop Roll",
+      "description": "Inside: crab salad and avocado. Topped with scallop, house sauce, and unagi sauce.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lava Roll",
+      "description": "",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "420 Roll",
+      "description": "Tuna, yellowtail, salmon, escolar, avocado, unagi sauce, spicy mayo, and tobiko.",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chef's Kick Roll",
+      "description": "A large sushi roll with surprise ingredients, customized by the chef.",
+      "price_cents": 3500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cherry Blossom",
+      "description": "Salmon and avocado with tuna and micro herbs. Gluten free.",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Deluxe Dinner",
+      "description": "Five pieces of nigiri, seven pieces of sashimi and choice of salmon or tuna roll.",
+      "price_cents": 3900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Sushi Dinner",
+      "description": "Seven pieces of chef's-choice nigiri and choice of tuna or salmon roll.",
+      "price_cents": 2900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Vegetarian Dinner",
+      "description": "Four pieces of vegetable nigiri and a veggie roll.",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chashu Bao with French Fries",
+      "description": "",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Katsu Dinner",
+      "description": "Breaded chicken breast served with salad and rice.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Thirsty Hop Special Sashimi Combo",
+      "description": "Twenty pieces of chef's-choice sashimi, tempura platter and house poke salad.",
+      "price_cents": 6900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Sashimi Dinner",
+      "description": "Twelve pieces of chef's-choice sashimi.",
+      "price_cents": 3500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chirashi Dinner",
+      "description": "Assorted sashimi served on sushi rice.",
+      "price_cents": 3500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Una Donburi",
+      "description": "Seven pieces of unagi served over rice.",
+      "price_cents": 2500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Sake Donburi",
+      "description": "",
+      "price_cents": 2500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Udon",
+      "description": "Thick noodle vegetable soup. Add tempura for $6 or beef for $5.",
+      "price_cents": 1400,
+      "price_note": "Add tempura +$6, add beef +$5",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Maguro (Tuna) Nigiri/Sashimi",
+      "description": "Two pieces of lean tuna with a clean flavor, tender texture, and a classic sushi finish.",
+      "price_cents": 900,
+      "price_note": "Served as two pieces",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Chu Toro Nigiri/Sashimi",
+      "description": "Two pieces of medium-fatty tuna belly, prized for its balanced marbling, rich flavor, and tender texture.",
+      "price_cents": 1400,
+      "price_note": "Served as two pieces",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "O Toro Nigiri/Sashimi",
+      "description": "Two pieces of prized fatty tuna belly with exquisite marbling and a rich, melt-in-your-mouth finish.",
+      "price_cents": 1800,
+      "price_note": "Served as two pieces",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Albacore Tuna Nigiri/Sashimi",
+      "description": "Two pieces of mild albacore tuna with a soft, buttery texture and a clean, gently rich flavor.",
+      "price_cents": 700,
+      "price_note": "Served as two pieces",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Hamachi Nigiri/Sashimi",
+      "description": "Two pieces of yellowtail with a rich, buttery texture and a clean, subtly sweet finish.",
+      "price_cents": 900,
+      "price_note": "Served as two pieces",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Salmon Nigiri/Sashimi",
+      "description": "Two pieces of salmon with a silky texture, buttery richness, and gentle sweetness.",
+      "price_cents": 700,
+      "price_note": "Served as two pieces",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Ika (Squid) Nigiri/Sashimi",
+      "description": "Two pieces of squid with a clean, mild flavor and a satisfyingly tender-chewy texture.",
+      "price_cents": 600,
+      "price_note": "Served as two pieces",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Ebi (Shrimp) Nigiri/Sashimi",
+      "description": "Two pieces of lightly cooked shrimp with a clean sweetness and a firm, delicate bite.",
+      "price_cents": 600,
+      "price_note": "Served as two pieces",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Ama Ebi Nigiri/Sashimi",
+      "description": "Sweet shrimp with fried head.",
+      "price_cents": 1300,
+      "price_note": "Served as two pieces",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Kanpachi Nigiri/Sashimi",
+      "description": "Two pieces of amberjack with firm, smooth flesh, a clean ocean flavor, and a subtly buttery finish.",
+      "price_cents": 800,
+      "price_note": "Served as two pieces",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Escolar Nigiri/Sashimi",
+      "description": "Two pieces of silky escolar with a rich, buttery texture, mild flavor, and a clean finish.",
+      "price_cents": 700,
+      "price_note": "Served as two pieces",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Unagi (Eel) Nigiri/Sashimi",
+      "description": "Two pieces of tender grilled eel glazed with sweet-savory unagi sauce for a smoky, caramelized finish.",
+      "price_cents": 900,
+      "price_note": "Served as two pieces",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Ikura Nigiri/Sashimi",
+      "description": "Two pieces topped with glistening salmon roe for a bright, briny pop and a rich umami finish.",
+      "price_cents": 900,
+      "price_note": "Served as two pieces",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Tamago Nigiri/Sashimi",
+      "description": "Two pieces of fluffy Japanese egg omelet with a delicate sweet-savory flavor.",
+      "price_cents": 600,
+      "price_note": "Served as two pieces",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Inari Nigiri/Sashimi",
+      "description": "Two sweet-savory seasoned tofu pockets filled with sushi rice.",
+      "price_cents": 600,
+      "price_note": "Served as two pieces",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Hotate (Scallops) Nigiri/Sashimi",
+      "description": "",
+      "price_cents": 900,
+      "price_note": "Served as two pieces",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Hokigai Nigiri/Sashimi",
+      "description": "Two pieces of surf clam with a crisp, tender bite and refreshing ocean sweetness.",
+      "price_cents": 600,
+      "price_note": "Served as two pieces",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Tobiko or Masago Nigiri/Sashimi",
+      "description": "",
+      "price_cents": 700,
+      "price_note": "Served as two pieces",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Tako (Octopus) Nigiri/Sashimi",
+      "description": "Two pieces of tender octopus with a clean ocean flavor and a satisfying bite.",
+      "price_cents": 700,
+      "price_note": "Served as two pieces",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Madai Nigiri/Sashimi",
+      "description": "Two pieces of Japanese red sea bream with firm, delicate flesh, mild sweetness, and a clean ocean finish.",
+      "price_cents": 800,
+      "price_note": "Served as two pieces",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Mochi",
+      "description": "Choose three: vanilla, chocolate, cookies & cream, coffee, green tea, mango, strawberry or ube.",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

@@ -1,0 +1,827 @@
+{
+  "restaurant": "NOLITA Italian Food and Wine Restaurant",
+  "neighborhood": "",
+  "cuisine": "Italian",
+  "venue_format": "full-menu",
+  "menu_completeness": "full",
+  "source_url": "https://www.nolitasea.com/menu",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Full dinner menu captured from NoLIta Seattle's online ordering page. No wine or cocktail list present in the raw text; beverages section contains only non-alcoholic drinks. A few placeholder/test items ('My New Option', 'My new dish') were omitted as they appear to be ordering system artifacts. The Tuesday/Wednesday pasta special is noted but content varies weekly.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Bruschetta",
+      "description": "Toasted garlic bread with fresh basil, tomatoes and balsamic vinegar",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Mozzarella Caprese",
+      "description": "Fresh mozzarella, sliced tomato, fresh basil, dressed with extra virgin olive oil & reduced balsamic vinegar",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Burrata",
+      "description": "Fresh cheese, arugula, red beets, lemon and olive oil dressing",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Manila Clams",
+      "description": "Fresh clams in a lemon butter sauce with tomatoes",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Calamari Provençale",
+      "description": "Calamari, Kalamata olives and capers sautéed with tomatoes and a hint of chili",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Lamb Meatballs",
+      "description": "Two meatballs served in a demi-glace with toast",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Mozzarella di Bufala",
+      "description": "Cheese crafted from the milk of Mediterranean buffalo, tomato, fresh basil, EVOO",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Antipasto",
+      "description": "Antipasto platter",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Prosciutto and Melon",
+      "description": "Classic Italian prosciutto and melon",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Minestrone Soup",
+      "description": "Assorted vegetables and red beans in a rich tomato-herb broth",
+      "price_cents": 700,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Caesar Salad",
+      "description": "Traditional preparation with romaine, Parmesan & freshly made croutons (may contain raw egg)",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Spinach Salad",
+      "description": "Fresh baby spinach, arugula, apples, goat cheese, candied walnuts with balsamic vinaigrette",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "House Salad",
+      "description": "Spring mix, cucumber, cherry tomatoes, candied pistachio and red wine vinaigrette",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pollo Piccata",
+      "description": "Chicken breast sautéed with capers and garlic in a lemon butter sauce. Served with pasta and vegetables.",
+      "price_cents": 2700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pollo Marsala",
+      "description": "Chicken breast served with mushrooms and fresh basil in a sweet Marsala cream sauce. Served with pasta and vegetables.",
+      "price_cents": 2700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pollo Saltimbocca",
+      "description": "Chicken breast with prosciutto, sage, pepper in a butter wine sauce. Served with pasta and vegetables.",
+      "price_cents": 2700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lasagna",
+      "description": "Ground beef, pork, veal, onion, ricotta and mozzarella cheeses, baked in marinara sauce",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Melanzane alla Parmigiana",
+      "description": "Layers of fried eggplant, covered in marinara, grated grana and fresh mozzarella",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Veal Marsala",
+      "description": "Thinly sliced veal scaloppini, pan seared in a marsala sauce. Served with pasta and vegetables.",
+      "price_cents": 3200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Veal Piccata",
+      "description": "Tender veal scaloppine sauteed in butter with a pan sauce of white wine and lemon. Served with pasta and vegetables.",
+      "price_cents": 3200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Veal Saltimbocca",
+      "description": "Veal scallopine pan seared with butter, oil and white wine, topped with prosciutto and sage. Served with pasta and vegetables.",
+      "price_cents": 3200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cioppino",
+      "description": "Seafood medley sautéed in white wine and stewed tomatoes. Served with grilled bread.",
+      "price_cents": 3000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Fish of the Day",
+      "description": "Ask your server",
+      "price_cents": 3500,
+      "price_note": "Market fish — ask your server",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Penne al Pesto con Pomodori Secchi",
+      "description": "Garlic, basil, mint, dried tomatoes, black olives, extra virgin olive oil",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Penne Primavera",
+      "description": "Fresh sautéed vegetables with basil in a tomato sauce",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Spaghetti Aglio e Olio",
+      "description": "Extra Virgin Olive Oil, garlic, chili flakes, salt & pepper",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Spaghetti al Pomodoro",
+      "description": "EVOO, cherry tomatoes, garlic, basil",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Fettuccine Alfredo",
+      "description": "Pasta tossed with butter and Parmesan cheese",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Gnocchi Pomodoro",
+      "description": "Hand-made potato dumplings simmered in a creamy tomato sauce, topped with cheese",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tortellini Burro e Salvia",
+      "description": "Four cheeses tortellini simmered in a buttery sauce with sage, topped with cheese",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Linguine alla Puttanesca",
+      "description": "Linguine pasta tossed with capers, garlic, anchovies, olives, a dash of chili in a tomato sauce",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Fettuccine with Pesto and Shrimp",
+      "description": "Shrimp and linguine pasta tossed in a creamy pesto sauce. *Reminder: consumption of undercooked fish may result in foodborne illness.",
+      "price_cents": 2600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Linguine con Vongole",
+      "description": "Manila clams steamed in white wine, sautéed with garlic and tomato sauce. *Reminder: consumption of undercooked fish may result in foodborne illness.",
+      "price_cents": 2500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bucatini All'Amatriciana",
+      "description": "Pancetta, tomatoes, pecorino cheese, chili flakes, EVOO, wine, salt and pepper",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tortellini ai Formaggi e Prosciutto",
+      "description": "Four cheeses tortellini served with prosciutto and green peas in a vodka cream sauce",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Spaghetti alla Carbonara",
+      "description": "Pancetta, peas, pecorino cheese, salt and pepper, eggs. *Consumption of raw eggs and undercooked pork may result in foodborne illness.",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Spaghetti & Meatballs",
+      "description": "Classic spaghetti served with marinara or Alfredo sauce and two meatballs made with pork and beef",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Spaghetti alla Bolognese",
+      "description": "Hearty tomato sauce with ground beef, pork, veal, topped with cheese",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Penne Salsiccia e Pomodoro",
+      "description": "Traditionally prepared with crumbled Italian sausage, parsley, crushed red pepper, tossed in marinara",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Linguine di Mare",
+      "description": "Linguine served with shrimp, calamari, clams and mussels. Gluten-free available.",
+      "price_cents": 2900,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cheese Ravioli",
+      "description": "Cheese filled ravioli in a creamy tomato sauce",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Butternut Squash Ravioli",
+      "description": "Ravioli stuffed with pear and walnuts in a gorgonzola cream sauce",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Beef Ravioli",
+      "description": "Beef filled pasta, mushrooms, Marsala cream sauce",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Penne alla NoLIta",
+      "description": "Penne with shrimp, sundried tomatoes, mushrooms and artichokes in a cream sauce. Also available with gluten free pasta.",
+      "price_cents": 2600,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Capellini with Shrimp",
+      "description": "Angel hair pasta sautéed in tomato sauce with shrimp",
+      "price_cents": 2600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cacio e Pepe",
+      "description": "Spaghetti tossed with black pepper and Parmesan cheese",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Capellini di Chef Corona",
+      "description": "Named for the chef, angel hair pasta sautéed in a 'raw sauce' of arugula, mozzarella cheese, pine nuts and tomatoes",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Linguine con Calamari",
+      "description": "Long, wide pasta served with calamari sautéed with Kalamata olives, capers, tomatoes and a hint of chili",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Risotto del Contadino",
+      "description": "Vegetarian risotto (full description not provided)",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Risotto di Mare",
+      "description": "Risotto with shrimp, calamari, clams and mussels",
+      "price_cents": 2900,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lobster Ravioli",
+      "description": "Lobster ravioli with a pink shrimp sauce",
+      "price_cents": 2800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Gnocchi al Burro e Salvia",
+      "description": "Hand-made potato dumplings simmered in buttery sauce with sage, topped with cheese",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Risotto dell'Orto",
+      "description": "Zucchini pesto, mushrooms, carrots, peas, zucchini",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Ravioli agli Spinaci",
+      "description": "Spinach ravioli with tofu ricotta and zucchini pesto sauce",
+      "price_cents": 2600,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Almond Torte",
+      "description": "Moist, delicious almond torte made using a family recipe",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Chocolate Cake",
+      "description": "Perfect cake designed to satisfy your chocolate craving",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Tiramisu",
+      "description": "Coffee flavored Italian dessert made of ladyfingers, eggs, sugar and mascarpone cheese",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Cannoli",
+      "description": "Traditional Sicilian pastry of tube-shaped shells of fried pastry dough, filled with a sweet, creamy ricotta filling",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Crème Brûlée",
+      "description": "A rich custard base topped with a layer of hardened caramelized sugar. Available only in the dining room.",
+      "price_cents": 1100,
+      "price_note": "Dine-in only",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Affogato",
+      "description": "Vanilla ice cream 'drowned' in hot espresso. Available only in the dining room.",
+      "price_cents": 1100,
+      "price_note": "Dine-in only",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Ice Cream",
+      "description": "Flavors vary, ask your server. Available only in the dining room.",
+      "price_cents": 1100,
+      "price_note": "Dine-in only; flavors vary",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Bread and Olive Oil",
+      "description": "Bread and extra virgin olive oil. Enough for 4 people.",
+      "price_cents": 300,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Bread (Whole Loaf)",
+      "description": "Take home the whole loaf.",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "na",
+      "name": "S. Pellegrino Sparkling Water",
+      "style": "Sparkling mineral water",
+      "glass_cents": null,
+      "bottle_cents": 800,
+      "region": "Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "S. Pellegrino Essenza",
+      "style": "Flavored sparkling mineral water",
+      "glass_cents": 300,
+      "bottle_cents": null,
+      "region": "Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Coca Cola",
+      "style": "Soft drink",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Hot Tea",
+      "style": "Hot tea — varieties vary",
+      "glass_cents": 350,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Espresso",
+      "style": "Espresso",
+      "glass_cents": 400,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Coffee",
+      "style": "Regular or decaf drip coffee",
+      "glass_cents": 400,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    }
+  ]
+}

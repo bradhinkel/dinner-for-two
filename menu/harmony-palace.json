@@ -1,0 +1,51 @@
+{
+  "restaurant": "Harmony Palace",
+  "neighborhood": "",
+  "cuisine": "Chinese",
+  "venue_format": "full-menu",
+  "menu_completeness": "partial",
+  "source_url": "https://www.bestnoodleseattle.com/",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "unknown",
+  "extraction_method": "html (rendered)",
+  "notes": "Only three sample dishes are shown on the landing/marketing page as teasers; the full menu is hosted on Chowbus and was not captured. No beverages listed.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Barbecue Pork Bun",
+      "description": "Classic Cantonese BBQ pork bun (char siu bao).",
+      "price_cents": 685,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Vegetarian Spring Rolls",
+      "description": "Crispy spring rolls with vegetarian filling.",
+      "price_cents": 495,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Wonton Soup",
+      "description": "Hong Kong-style wonton noodle soup; special ingredients sourced directly from Hong Kong.",
+      "price_cents": 1299,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

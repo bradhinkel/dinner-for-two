@@ -1,0 +1,66 @@
+{
+  "restaurant": "Flair Taco Taqueria",
+  "neighborhood": "",
+  "cuisine": "Mexican",
+  "venue_format": "full-menu",
+  "menu_completeness": "partial",
+  "source_url": "https://flairtaco.com/",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "unknown",
+  "extraction_method": "image (vision OCR)",
+  "notes": "No text menu was provided — only food/drink photos and a decorative maracas graphic. Dishes and one cocktail were inferred visually from the images: a nopales salad, pozole rojo, frijoles de olla, and a margarita made with Hornitos tequila. No prices or dietary markers are present in any image, so all prices are null.",
+  "dishes": [
+    {
+      "course_type": "salad",
+      "name": "Ensalada de Nopales",
+      "description": "Chopped cactus paddles tossed with diced tomato, onion, queso fresco, and fresh cilantro on a dark plate.",
+      "price_cents": null,
+      "price_note": "Price not shown in image",
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pozole Rojo",
+      "description": "Red chile broth soup with hominy and pork, topped with shredded cabbage and sliced radishes, served alongside handmade flour tortillas.",
+      "price_cents": null,
+      "price_note": "Price not shown in image",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Frijoles de Olla",
+      "description": "Rustic bean soup cooked in a traditional clay pot with a tomato-based broth, finished with a dollop of crema.",
+      "price_cents": null,
+      "price_note": "Price not shown in image",
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "cocktail",
+      "name": "Margarita",
+      "style": "Classic lime margarita on the rocks with a chili-salt rim and lime garnish, made with Hornitos tequila",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    }
+  ]
+}

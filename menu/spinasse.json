@@ -1,0 +1,411 @@
+{
+  "restaurant": "Spinasse",
+  "neighborhood": "Capitol Hill",
+  "cuisine": "Italian",
+  "venue_format": "full-menu",
+  "menu_completeness": "full",
+  "source_url": "https://spinasse.com/menu/",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Full à la carte menu captured including antipasti, primi (with half/full portions), secondi, contorni, dolci, and cocktails. A degustazione tasting option ($128/person) is also offered. Wine list noted as curated but not detailed in raw text — bottle list skipped; aperitivi listed without prices.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Prosciutto di Parma",
+      "description": "Pio Tosini 20 month-aged prosciutto with heirloom melons.",
+      "price_cents": 3900,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Peperoni Marinati con Purea di Ceci",
+      "description": "Marinated peppers with soft boiled eggs, anchovies and chickpea puree. May be raw or under-cooked.",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Insalata di Cetrioli",
+      "description": "Cucumber salad with goat cheese vinaigrette, mint and hazelnuts.",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Capricciosa",
+      "description": "Arugula salad with fennel maionese, cherry tomatoes, prosciutto cotto, green beans and fennel. May be raw or under-cooked.",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Antipasto Misto della Casa",
+      "description": "A taste of all four antipasti: prosciutto di Parma, peperoni marinati, insalata di cetrioli, and capricciosa.",
+      "price_cents": 4100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Crespelle",
+      "description": "Crespelle filled with taleggio and fig mostarda with roasted figs and walnuts.",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tajarin con Burro e Salvia (Half)",
+      "description": "Fine hand-cut egg yolk pasta with cultured butter and sage. All pastas are handmade in-house.",
+      "price_cents": 2000,
+      "price_note": "Half portion",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tajarin con Burro e Salvia (Full)",
+      "description": "Fine hand-cut egg yolk pasta with cultured butter and sage. All pastas are handmade in-house.",
+      "price_cents": 3700,
+      "price_note": "Full portion",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tajarin al Ragù (Half)",
+      "description": "Fine hand-cut egg yolk pasta with pork and beef ragù. All pastas are handmade in-house.",
+      "price_cents": 2200,
+      "price_note": "Half portion",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tajarin al Ragù (Full)",
+      "description": "Fine hand-cut egg yolk pasta with pork and beef ragù. All pastas are handmade in-house.",
+      "price_cents": 3800,
+      "price_note": "Full portion",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Risotto di Mais (Half)",
+      "description": "Risotto with fresh corn and tomato butter. All pastas are handmade in-house.",
+      "price_cents": 2100,
+      "price_note": "Half portion",
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Risotto di Mais (Full)",
+      "description": "Risotto with fresh corn and tomato butter.",
+      "price_cents": 3800,
+      "price_note": "Full portion",
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cavatelli al Ragù di Costolette (Half)",
+      "description": "Cavatelli with short rib ragu and marinated cherry tomatoes. All pastas are handmade in-house.",
+      "price_cents": 2400,
+      "price_note": "Half portion",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cavatelli al Ragù di Costolette (Full)",
+      "description": "Cavatelli with short rib ragu and marinated cherry tomatoes. All pastas are handmade in-house.",
+      "price_cents": 4000,
+      "price_note": "Full portion",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Polpette di Coniglio con Peperonata e Polenta",
+      "description": "Rabbit meatballs with peperonata and polenta.",
+      "price_cents": 5000,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bistecca",
+      "description": "Bavette with eggplant and potato involtini, roasted eggplant condimento and balsamico.",
+      "price_cents": 7000,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Salmone Reale",
+      "description": "Pan-roasted king salmon with sauteed chanterelles, crimini brodo and thyme oil.",
+      "price_cents": 6100,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Zucchini Estive con Salsa Agliata",
+      "description": "Sauteed summer squash with salsa agliata.",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Pomodori",
+      "description": "Sliced heirloom tomatoes with extra virgin olive oil.",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Zuppa Inglese",
+      "description": "Ladyfingers soaked in acqua di cedro with lemon curd, ricotta mousse and crème fraiche.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Torta di Mais e Formaggio",
+      "description": "Corn cheesecake with corn cookies, poached peaches and lime curd.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Panna Cotta",
+      "description": "Cucumber panna cotta with strawberry-rosé gelée, melon and mint.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Crostata al Pistacchio",
+      "description": "Pistachio tart with mixed berry cremeux, roasted nectarines and lavender tuile.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Mousse al Cioccolato",
+      "description": "Chocolate mousse with apricot compote, almond feuilletine and chocolate almond shell.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "cocktail",
+      "name": "Aperol Spritz",
+      "style": "Classici Cocktail Italiani",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Martinez",
+      "style": "Classici Cocktail Italiani",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Negroni",
+      "style": "Classici Cocktail Italiani",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Boulevardier",
+      "style": "Classici Cocktail Italiani",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Old Pal",
+      "style": "Classici Cocktail Italiani",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Paper Plane",
+      "style": "Classici Cocktail Italiani",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Tramoto",
+      "style": "Cocktail della Casa",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Bello Bandito",
+      "style": "Cocktail della Casa",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Timo Tempo",
+      "style": "Cocktail della Casa",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    }
+  ]
+}

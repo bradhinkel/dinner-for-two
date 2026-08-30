@@ -1,0 +1,1205 @@
+{
+  "restaurant": "Itto's vino",
+  "neighborhood": "",
+  "cuisine": "Wine bar",
+  "venue_format": "share-plate",
+  "menu_completeness": "full",
+  "source_url": "https://www.ittosvino.com/",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Full food, by-the-glass, cocktail, and non-alcoholic menus captured. Bottle list is extensive (Spain, Morocco, Portugal, France, Georgia, Slovenia, Argentina, USA) and has been included in beverages as bottle_cents only; by-the-glass wines captured with glass_cents. Dietary tags inferred only from explicit menu symbols (VEG, GF, VEGAN). Some column bleed in bottle list (La Ferme 'Terres Rouges' description truncated to 'mar').",
+  "dishes": [
+    {
+      "course_type": "plate",
+      "name": "Olives",
+      "description": "Moroccan olives, piparra, cornichon, olive oil",
+      "price_cents": 600,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Mixed Nuts",
+      "description": "Marcona almonds, fava beans, chickpeas, corn nuts",
+      "price_cents": 500,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Basque Cheese Platter",
+      "description": "Mix of aged sheep and goat cheeses, pickled veg, fruit, crostinis. Sub GF bread +$2.",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Chacinería Española",
+      "description": "Choice of three or all six Spanish cured meats: Chorizo Rioja (whole-cased spicy garlic sausage), Chorizo Iberico (acorn-fed pimenton salume), Morcilla (pumpkin-seasoned blood sausage), Jamón Serrano (15-month aged Spanish ham), Coppa de Bellota (rich marbled collar of Iberian pig), Lomo de Bellota (lean cured tenderloin of Iberian pig). Served with cheeses, pickled veg, fruit, and crostinis. Sub GF bread +$2.",
+      "price_cents": 2200,
+      "price_note": "$22 for three, $34 for all six",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Sardines in EVOO",
+      "description": "NURI • Portugal. Served with whipped feta, pickled veg, and Itto's olive bread.",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Spicy Sardines in EVOO",
+      "description": "NURI • Portugal. Served with whipped feta, pickled veg, and Itto's olive bread.",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Smoked Salmon in EVOO",
+      "description": "JOSE GOURMET • Portugal. Served with whipped feta, pickled veg, and Itto's olive bread.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Stuffed Piquillo Peppers",
+      "description": "Two peppers, quinoa, mixed veggies, lemon garlic aioli",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Bacon Wrapped Dates",
+      "description": "Three dates, stuffed with manchego, wrapped in bacon",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Beet Salad",
+      "description": "Pickled beets, goat cheese, walnuts, Spanish vinaigrette",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Lamb Meshwi",
+      "description": "Roasted shredded leg of lamb, baguette, blueberry compote, dijon, micro greens",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Boquerones",
+      "description": "Olive tapenade, micro greens",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Patata Diabla",
+      "description": "Baby potatoes, guajillo peppers, chile de adobo, onions, lemon garlic aioli",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Beef Tartare",
+      "description": "3oz hand-minced tenderloin, egg yolk, capers, mustard, crostinis. Sub GF bread +$2.",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Octopus",
+      "description": "Grilled with seasonal vegetable, cherry tomatoes, harissa aioli",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Meatballs",
+      "description": "Moroccan spiced beef, onion, tomato sauce, baguette bread. Add fried egg +$1.50, sub GF bread +$2.",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Paella Negra",
+      "description": "Octopus, shrimp, baby scallops",
+      "price_cents": 2500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Spanish Sando",
+      "description": "Lomo de bellota, copa, Serrano ham, arugula, roasted tomato jam, mayo",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Chicken Bastilla",
+      "description": "Phyllo pocket with almond-spiced chicken, onion, saffron honey, cinnamon, toasted almonds",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Basque Cheesecake",
+      "description": "Slice of light, fluffy cheesecake, cooked at high heat for a burnt, cracked surface, fresh fruit",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Bacon-wrapped Dates",
+      "description": "Three dates, stuffed with Mahón cheese, wrapped in bacon",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Champagne Pairing",
+      "description": "Pair any decadent dessert with a demi bottle (just over two servings) of Blanc de Noir, Grower Champagne",
+      "price_cents": 5500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "wine",
+      "name": "Agricola de Cadalso",
+      "style": "Red – Garnacha",
+      "glass_cents": 1600,
+      "bottle_cents": 5600,
+      "region": "DO Vinos de Madrid, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "La Nave Casa Aurora",
+      "style": "Red – 90% Mencía 10% Garnacha",
+      "glass_cents": 1300,
+      "bottle_cents": 5200,
+      "region": "Villa de Albares, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Familia Torres Rioja Altos Ibericos Reserva",
+      "style": "Red – 100% Tempranillo",
+      "glass_cents": 2200,
+      "bottle_cents": null,
+      "region": "DOC Rioja, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Espara Vinho Tinto",
+      "style": "Red – 100% Castelao",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": "DO Lisboa, PT",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Syrocco",
+      "style": "Red – 100% Syrah",
+      "glass_cents": 1800,
+      "bottle_cents": 6300,
+      "region": "AOG Zenata, MA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Txampian Rosé",
+      "style": "Rosé – Hondarrabi blend",
+      "glass_cents": 1600,
+      "bottle_cents": 5600,
+      "region": "DO Getariako Txakolina, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Granbazan Etiqueta Verde",
+      "style": "White – 100% Albariño",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": "DO Rias Baixas, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Pago del Cielo Celeste",
+      "style": "White – Verdejo",
+      "glass_cents": 1400,
+      "bottle_cents": 4900,
+      "region": "DO Rueda, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "La Bicicleta Voladora",
+      "style": "White – 100% Tempranillo Blanco",
+      "glass_cents": 1300,
+      "bottle_cents": 4900,
+      "region": "DO Rioja, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Ritme",
+      "style": "Orange – 100% Garnatxa Blanca",
+      "glass_cents": 1800,
+      "bottle_cents": 6300,
+      "region": "DOQ Priorat, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Espara Curtimenta",
+      "style": "White/Orange – Arinto & Bical blend",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": "DO Lisboa, PT",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Bohigas Brut Reserva",
+      "style": "Sparkling – Xarello blend",
+      "glass_cents": 1200,
+      "bottle_cents": 4200,
+      "region": "DO Cava, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Alma Negra Brut Rosé",
+      "style": "Sparkling Rosé – Malbec",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": "Mendoza, AR",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Alvaro Palacios Camins del Priorat",
+      "style": "Red – Garnacha blend",
+      "glass_cents": null,
+      "bottle_cents": 7700,
+      "region": "DOCa Priorat, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Can Blau",
+      "style": "Red – Carignan blend",
+      "glass_cents": null,
+      "bottle_cents": 5300,
+      "region": "DO Montsant, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Clos Pepin",
+      "style": "Red – Mencía field blend",
+      "glass_cents": null,
+      "bottle_cents": 6000,
+      "region": "DO Bierzo, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Cuné Gran Reserva",
+      "style": "Red – Tempranillo blend",
+      "glass_cents": null,
+      "bottle_cents": 8500,
+      "region": "DOCa Rioja, ES",
+      "vintage": "2012",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Decendientes de J. Palacios Pétalos",
+      "style": "Red – Mencía field blend",
+      "glass_cents": null,
+      "bottle_cents": 6300,
+      "region": "DO Bierzo, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "El Petit Carlania",
+      "style": "Red – Trepat",
+      "glass_cents": null,
+      "bottle_cents": 5300,
+      "region": "DO Conca de Barberá, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "El Rey Del Glam",
+      "style": "Red – Garnacha Carbonico",
+      "glass_cents": null,
+      "bottle_cents": 7000,
+      "region": "Castilla y León, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "López de Heredia Viña Tondonia Reserva",
+      "style": "Red – Tempranillo blend",
+      "glass_cents": null,
+      "bottle_cents": 12600,
+      "region": "DOCa Rioja, ES",
+      "vintage": "2011",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Marqués de Cáceres Gran Reserva",
+      "style": "Red – Tempranillo",
+      "glass_cents": null,
+      "bottle_cents": 9100,
+      "region": "DOCa Rioja, ES",
+      "vintage": "2015",
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Montaña Crianza",
+      "style": "Red – Tempranillo and Graciano",
+      "glass_cents": null,
+      "bottle_cents": 4900,
+      "region": "DOCa Rioja, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Pardas Negre Franc",
+      "style": "Red – Cabernet Sauvignon & Cabernet Franc",
+      "glass_cents": null,
+      "bottle_cents": 6700,
+      "region": "DO Penedés, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Peccadillo",
+      "style": "Red – Tempranillo Carbonico",
+      "glass_cents": null,
+      "bottle_cents": 5600,
+      "region": "DOCa Rioja, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Plaer",
+      "style": "Red – Cariñena & Garnatxa",
+      "glass_cents": null,
+      "bottle_cents": 7700,
+      "region": "DOQ Priorat, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Quinta Milú La Cometa",
+      "style": "Red – Tempranillo",
+      "glass_cents": null,
+      "bottle_cents": 7400,
+      "region": "DO Ribera del Duero, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Románico",
+      "style": "Red – Tempranillo",
+      "glass_cents": null,
+      "bottle_cents": 5600,
+      "region": "DO Toro, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Baldovar 923 Cañada París",
+      "style": "White – Merseguera",
+      "glass_cents": null,
+      "bottle_cents": 5300,
+      "region": "Valencia, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Baron de Ley",
+      "style": "White – off-dry Sauvignon Blanc",
+      "glass_cents": null,
+      "bottle_cents": 4200,
+      "region": "DOCa Rioja, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Izadi Blanco",
+      "style": "White – Viura blend",
+      "glass_cents": null,
+      "bottle_cents": 4900,
+      "region": "DOCa Rioja, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "La Raspa",
+      "style": "White – Moscatel & Doradilla",
+      "glass_cents": null,
+      "bottle_cents": 5200,
+      "region": "DO Sierras de Málaga, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Martínsancho",
+      "style": "White – Verdejo",
+      "glass_cents": null,
+      "bottle_cents": 5200,
+      "region": "DO Rueda, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Monopole Clásico",
+      "style": "White – Viura & Manzanilla Sherry",
+      "glass_cents": null,
+      "bottle_cents": 7000,
+      "region": "DOCa Rioja, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Monticara",
+      "style": "White – Moscatel",
+      "glass_cents": null,
+      "bottle_cents": 9100,
+      "region": "DO Sierras de Málaga, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Morgadío",
+      "style": "White – Albariño",
+      "glass_cents": null,
+      "bottle_cents": 5300,
+      "region": "DO Rías Baixas, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Muga Rioja Blanco",
+      "style": "White – Viura blend",
+      "glass_cents": null,
+      "bottle_cents": 4600,
+      "region": "DOCa Rioja, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Txampian",
+      "style": "White – Hondarrabi Zuri",
+      "glass_cents": null,
+      "bottle_cents": 5600,
+      "region": "DO Getariako Txakolina, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Valduero",
+      "style": "White – Albillo",
+      "glass_cents": null,
+      "bottle_cents": 6700,
+      "region": "DO Ribera del Duero, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Voladeros",
+      "style": "White – Pedro Ximenez",
+      "glass_cents": null,
+      "bottle_cents": 9100,
+      "region": "DO Sierras de Málaga, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Los Conejos Malditos con Madre",
+      "style": "Orange – Malvar & Airén",
+      "glass_cents": null,
+      "bottle_cents": 4600,
+      "region": "Tierra de Castilla, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Pardas Pell a Pell",
+      "style": "Orange – Xarello",
+      "glass_cents": null,
+      "bottle_cents": 5600,
+      "region": "DO Penedés, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Peccadillo Orange",
+      "style": "Orange – Viura",
+      "glass_cents": null,
+      "bottle_cents": 5600,
+      "region": "DOCa Rioja, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "UGABE Laranja",
+      "style": "Orange – Hondarabbi Zuri",
+      "glass_cents": null,
+      "bottle_cents": 6000,
+      "region": "DO Bizkaiko Txakolina, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Can Sumoi Ancestral",
+      "style": "Sparkling – Montónega",
+      "glass_cents": null,
+      "bottle_cents": 5600,
+      "region": "Catalonia, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Naveran Brut",
+      "style": "Sparkling – Xarello blend",
+      "glass_cents": null,
+      "bottle_cents": 4900,
+      "region": "DO Cava, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Pardas Hermós",
+      "style": "Sparkling – Xarello & Sumoll",
+      "glass_cents": null,
+      "bottle_cents": 7700,
+      "region": "Corpinnat, ES",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "La Ferme Grand Vin Rouge",
+      "style": "Red – Carignan & Syrah",
+      "glass_cents": null,
+      "bottle_cents": 5600,
+      "region": "AOG Zaër, MA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "La Ferme Petite Rouge",
+      "style": "Red – Cabernet Sauvignon blend",
+      "glass_cents": null,
+      "bottle_cents": 5200,
+      "region": "AOG Zaër, MA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "La Ferme Terres Rouges",
+      "style": "Red",
+      "glass_cents": null,
+      "bottle_cents": 5200,
+      "region": "AOG Zaër, MA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "La Ferme Le Gris",
+      "style": "Rosé – Cinsault",
+      "glass_cents": null,
+      "bottle_cents": 5200,
+      "region": "AOG Zaër, MA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "La Ferme Grand Vin Blanc",
+      "style": "White – Sauvignon Blanc",
+      "glass_cents": null,
+      "bottle_cents": 5600,
+      "region": "AOG Zaër, MA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "La Ferme Petite Blanc",
+      "style": "White – Vermentino & Sauvignon Blanc",
+      "glass_cents": null,
+      "bottle_cents": 5200,
+      "region": "AOG Zaër, MA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "La Ferme Terres Blanche",
+      "style": "White – Chardonnay blend",
+      "glass_cents": null,
+      "bottle_cents": 5200,
+      "region": "AOG Zaër, MA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "A Touriga Vai Nua",
+      "style": "Red – Touriga Nacional",
+      "glass_cents": null,
+      "bottle_cents": 7400,
+      "region": "DOP Alentejo, PT",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Altano Tinto",
+      "style": "Red – Touriga Franca blend",
+      "glass_cents": null,
+      "bottle_cents": 4200,
+      "region": "DOC Douro, PT",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Espera",
+      "style": "Red – Castelão",
+      "glass_cents": null,
+      "bottle_cents": 5300,
+      "region": "Alcobaça, PT",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Quinta de Côrte Princesa",
+      "style": "Red – Touriga Franca field blend",
+      "glass_cents": null,
+      "bottle_cents": 8100,
+      "region": "DOC Douro, PT",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Quinta de Saes Tinto",
+      "style": "Red – Portuguese field blend",
+      "glass_cents": null,
+      "bottle_cents": 4900,
+      "region": "DOC Dão, PT",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Altano Branco",
+      "style": "White – Viosinho blend",
+      "glass_cents": null,
+      "bottle_cents": 4200,
+      "region": "DOC Douro, PT",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Vinho Verde Granito",
+      "style": "White – Loureiro",
+      "glass_cents": null,
+      "bottle_cents": 4600,
+      "region": "DOC Vinho Verde, PT",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Vinho Verde Xisto",
+      "style": "White – Loureiro",
+      "glass_cents": null,
+      "bottle_cents": 4600,
+      "region": "DOC Vinho Verde, PT",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "São João Bruto Rosé",
+      "style": "Sparkling Rosé – Baga & Touriga Nacional",
+      "glass_cents": null,
+      "bottle_cents": 5600,
+      "region": "IGP Bairrada, PT",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Jeaunaux Robin Blanc de Noir",
+      "style": "Champagne – Pinot Meunier blend",
+      "glass_cents": null,
+      "bottle_cents": 6300,
+      "region": "AOC Champagne, FR",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Philippe Gonet TER Blanc de Blanc",
+      "style": "Champagne – Chardonnay",
+      "glass_cents": null,
+      "bottle_cents": 12600,
+      "region": "AOC Champagne, FR",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Vazisubani Estate Dry Red",
+      "style": "Red – Saperavi",
+      "glass_cents": null,
+      "bottle_cents": 7400,
+      "region": "Kakheti, GE",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Vazisubani Estate Dry Amber",
+      "style": "Orange – Kakhuri Mtsvane",
+      "glass_cents": null,
+      "bottle_cents": 7400,
+      "region": "Kakheti, GE",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Cuvée Anna Rosé",
+      "style": "Rosé – Žametna Črnina blend",
+      "glass_cents": null,
+      "bottle_cents": 4900,
+      "region": "Štajerska, SI",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Gordia Amfora Orange",
+      "style": "Orange – Pinot Gris blend",
+      "glass_cents": null,
+      "bottle_cents": 6300,
+      "region": "PGO Deželno, SI",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Benegas Estate",
+      "style": "Red – Cabernet Franc",
+      "glass_cents": null,
+      "bottle_cents": 5600,
+      "region": "Mendoza, AR",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Corazon del Sol",
+      "style": "Red – Malbec",
+      "glass_cents": null,
+      "bottle_cents": 8100,
+      "region": "Valle de Uco, AR",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "La Posta Fazzio",
+      "style": "Red – Malbec",
+      "glass_cents": null,
+      "bottle_cents": 4200,
+      "region": "Tupungato, Mendoza, AR",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Rocamadre Orange",
+      "style": "Orange – Malbec",
+      "glass_cents": null,
+      "bottle_cents": 6000,
+      "region": "La Consulta, AR",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Idilico Reserva",
+      "style": "Red – Graciano",
+      "glass_cents": null,
+      "bottle_cents": 7000,
+      "region": "AVA Snipes Mountain, WA, US",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Gin & Tonic – Mediterranean",
+      "style": "Gin & Tonic",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Gin & Tonic – Sicilian Lemon",
+      "style": "Gin & Tonic",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Gin & Tonic – Pink Grapefruit",
+      "style": "Gin & Tonic",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Gin & Tonic – Elderflower",
+      "style": "Gin & Tonic",
+      "glass_cents": 1500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Sangre de Itto",
+      "style": "Dry Sangria",
+      "glass_cents": 1400,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Basque Punch",
+      "style": "Punch",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Nordés Negroni",
+      "style": "Negroni",
+      "glass_cents": 1800,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Spanish Manhattan",
+      "style": "Manhattan",
+      "glass_cents": 1600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Fuerza de Flor",
+      "style": "Spritz",
+      "glass_cents": 1000,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "The Khalid",
+      "style": "Martini-style",
+      "glass_cents": 1700,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Taza Throb",
+      "style": "Mule-style",
+      "glass_cents": 1300,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Solstice",
+      "style": "Floral sour",
+      "glass_cents": 1400,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Oddbird Blanc de Blanc",
+      "style": "Sparkling Chardonnay (de-alcoholized)",
+      "glass_cents": 1000,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Oddbird Rosé",
+      "style": "Sparkling Tempranillo (de-alcoholized)",
+      "glass_cents": 1000,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Itto's Shurb",
+      "style": "Shrub mocktail",
+      "glass_cents": 800,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Smoked Daisies",
+      "style": "N/A Mezcal mocktail",
+      "glass_cents": 1300,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Seasonal Spritz",
+      "style": "N/A Spritz",
+      "glass_cents": 1100,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "French 0.07",
+      "style": "N/A French 75-style",
+      "glass_cents": 1200,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Lapo's Negroni",
+      "style": "N/A Negroni",
+      "glass_cents": 1200,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Noughty Sparkling Chardonnay",
+      "style": "Sparkling Chardonnay (de-alcoholized)",
+      "glass_cents": 1000,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    }
+  ]
+}

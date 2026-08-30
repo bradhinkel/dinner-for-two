@@ -1,0 +1,541 @@
+{
+  "restaurant": "Rimini Restaurant",
+  "neighborhood": "Kirkland",
+  "cuisine": "Italian",
+  "venue_format": "full-menu",
+  "menu_completeness": "full",
+  "source_url": "https://riminirestaurant.net/menu",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Full à la carte menu captured including antipasti, salads, mains, pasta cones, and desserts. No beverage or wine list was present in the raw text. Fresh Fish del Giorno is market price. Cacio e Pepe is offered Tuesday–Thursday only.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Bruschetta",
+      "description": "Classic with chopped tomatoes topped with fresh mozzarella.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Lemon Garlic Clams",
+      "description": "Fresh clams in a lemon garlic cream sauce with capers and peppers.",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Sicilian Pizza Pie",
+      "description": "Cheese base; optional add-ons: prosciutto, arugula, salumi, mushroom, mortadella, or sausage.",
+      "price_cents": 1800,
+      "price_note": "Base price; toppings may be additional",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Scampi Sinatra",
+      "description": "Large prawns in a white wine, garlic, paprika rose sauce.",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Calamari & Prawns Fritti",
+      "description": "Fresh lightly battered calamari and prawns topped with spicy red peppers and aioli.",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Salumi & Mozzarella",
+      "description": "Assorted quality imported salumi with pickled vegetables and fresh mozzarella.",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Meatball Plate",
+      "description": "Mama's recipe — classic large meatball in a traditional San Marzano tomato sauce.",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Caesar Salad",
+      "description": "Classic Caesar salad.",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Arugula, Fig & Gorgonzola Salad",
+      "description": "Arugula with fig and gorgonzola.",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Caprese Salad",
+      "description": "Classic Caprese salad.",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Fresh Fish del Giorno",
+      "description": "Fresh fish of the day — preparation varies.",
+      "price_cents": null,
+      "price_note": "Market price",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cacio e Pepe Pasta",
+      "description": "Prepared tableside in a cheese wheel (Tuesday through Thursday only). Aged pecorino romano cheese and freshly ground black pepper. Choice of side: chicken or prawn.",
+      "price_cents": 4500,
+      "price_note": "Available Tuesday–Thursday only",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Steak and Lobster Ravioli",
+      "description": "Filet mignon with Maine lobster stuffed ravioli in a butter rose sauce. Option to add a grande 14oz lobster tail.",
+      "price_cents": 5900,
+      "price_note": "Add grande 14oz lobster tail +$29",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Veal Chop Cutlet Parmigiano",
+      "description": "Tender breaded veal chop in a pomodoro sauce with cheese, served with gnocchi.",
+      "price_cents": 4200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Short Rib Ravioli",
+      "description": "Beef stuffed ravioli in a creamy panna mushroom sauce topped with tender beef rib.",
+      "price_cents": 3800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Filetto Mignon alla Marsala",
+      "description": "Aged prime filet mignon cooked to perfection in a mushroom marsala sauce with house pasta.",
+      "price_cents": 5500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pasta Scampi Rose",
+      "description": "House made pasta in a creamy lemon pomodoro sauce topped with fresh prawns.",
+      "price_cents": 3400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Paccheri di Mare",
+      "description": "Special paccheri pasta with a medley of fresh seafood; choice of piccata or tomato sauce. Option to add grande 14oz lobster tail.",
+      "price_cents": 4200,
+      "price_note": "Add grande 14oz lobster tail +$29",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pasta Lobster Grande",
+      "description": "Fresh pasta of the day in a tomato cream sauce topped with a large 14oz lobster tail.",
+      "price_cents": 5500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Malfaldine Pistachio Pesto",
+      "description": "House made malfaldine pasta in a pistachio pesto sauce.",
+      "price_cents": 3400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "The Sunday Sauce Pasta",
+      "description": "Fresh rigatoni in a tomato gravy sauce with beef sausage, pulled pork, and short rib.",
+      "price_cents": 4500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Filetto Mignon Gorgonzola",
+      "description": "Aged prime filet mignon cooked to perfection in a gorgonzola sauce with house pasta.",
+      "price_cents": 5500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pollo Marsala con Sacchetti",
+      "description": "Tender chicken in a creamy marsala porcini mushroom sauce with cheese stuffed pasta.",
+      "price_cents": 3600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Baked Kobe Ziti",
+      "description": "Fresh homemade ziti pasta in a meat sauce, baked and topped with melted mozzarella.",
+      "price_cents": 3500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Spicy Breaded Chicken Pasta",
+      "description": "Organic breaded chicken with fresh spicy red peppers, tomato cream sauce, and fresh mozzarella.",
+      "price_cents": 2900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Panna Bolognese",
+      "description": "Pappardelle pasta in a white creamy cheese meat sauce topped with fresh mozzarella.",
+      "price_cents": 2900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pasta Carbonara",
+      "description": "House version with pecorino, parmigiano, guanciale, and meat in a cream egg sauce.",
+      "price_cents": 3200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Three Cheese Mushroom Risotto",
+      "description": "Arborio rice with parmigiano, mozzarella, and pecorino in a sauce with porcini mushrooms.",
+      "price_cents": 2800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Ravioli Lobster Rose Butter",
+      "description": "Fresh ravioli stuffed with Maine lobster in a lemon rose butter sauce. Option to add grande 14oz lobster tail.",
+      "price_cents": 3200,
+      "price_note": "Add grande 14oz lobster tail +$29",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Wild Boar Rose Bolognese",
+      "description": "House made pasta in a northern Italian tradition tomato cream meat sauce with wild boar.",
+      "price_cents": 3400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tortellini Fredo",
+      "description": "Large fresh tortellini in a creamy cheese sauce with peas. Option to add chicken.",
+      "price_cents": 2600,
+      "price_note": "Add chicken +$8",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Francese",
+      "description": "Organic chicken in a lemon butter wine cream sauce with fresh rigatoni.",
+      "price_cents": 2900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Sausage & Peppers Rigatoni",
+      "description": "Fresh fennel sausage with roasted spicy red peppers in a rose sauce over rigatoni.",
+      "price_cents": 2900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Gnocchi Pesto or Panna Prosciutto",
+      "description": "Potato gnocchi with choice of fresh pesto or cream sauce, topped with prosciutto.",
+      "price_cents": 2700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Parm alla Vodka",
+      "description": "Chicken cutlet in a rich rose-vodka parmigiano sauce served with pasta.",
+      "price_cents": 3500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bucatini Meatballs",
+      "description": "Fresh bucatini pasta with Mama's recipe veal, pork, and beef meatballs; choice of marsala or tomato sauce.",
+      "price_cents": 2800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cioppino al Rimini",
+      "description": "Medley of fresh fish in a classic tomato broth with a touch of cream. Option to add grande 14oz lobster tail.",
+      "price_cents": 4000,
+      "price_note": "Add grande 14oz lobster tail +$29",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pasta Cones (to go only) — Bolognese, Fredo, or Pomodoro",
+      "description": "Pasta served in a cone, to-go only. Choice of Bolognese, Fredo (creamy cheese), or Pomodoro sauce.",
+      "price_cents": 1500,
+      "price_note": "To-go only",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "It's My Birthday Italian Sundae",
+      "description": "Birthday sundae served with a sparkler candle.",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Nutella Cheesecake",
+      "description": "Cheesecake with Nutella.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "White Chocolate Tiramisu",
+      "description": "Tiramisu made with white chocolate.",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Gelato Limoncello",
+      "description": "Limoncello-flavored gelato.",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Cannoli Corleone",
+      "description": "Classic Italian cannoli.",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Affogato",
+      "description": "Espresso poured over gelato or ice cream.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Flaming Italian Bomba Cocolata",
+      "description": "Flaming chocolate Italian dessert bomb.",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

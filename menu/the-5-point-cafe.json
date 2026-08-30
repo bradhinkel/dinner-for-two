@@ -1,0 +1,1490 @@
+{
+  "restaurant": "The 5 Point Café",
+  "neighborhood": "Belltown",
+  "cuisine": "Diner",
+  "venue_format": "full-menu",
+  "menu_completeness": "full",
+  "source_url": "https://www.the5pointcafe.com/main-menu",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "static",
+  "extraction_method": "html (rendered)",
+  "notes": "Full diner menu captured across breakfast, lunch/dinner, appetizers, sides, beverages, and desserts. Alcoholic beverages are limited to a few breakfast cocktails; no separate cocktail or bottle list exists. Soup of the day and pie selections noted as rotating.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Hot Oatmeal",
+      "description": "Topped with raisins and brown sugar. Substitute blueberries for $1.49.",
+      "price_cents": 949,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Granola",
+      "description": "Local granola served with Greek yogurt and fresh seasonal berries.",
+      "price_cents": 949,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Short Stack",
+      "description": "3 large, fluffy buttermilk pancakes with butter & maple syrup.",
+      "price_cents": 1049,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Blueberry Pancakes",
+      "description": "3 pancakes loaded with blueberries.",
+      "price_cents": 1375,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chocolate Chip Pancakes",
+      "description": "3 large pancakes with chocolate chips & a chocolate drizzle.",
+      "price_cents": 1375,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "The Basic",
+      "description": "2 extra large eggs any style, toast, and hash browns.",
+      "price_cents": 1375,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "5 Point French Toast",
+      "description": "3 slices of thick Texas Toast with our special house batter, made with Frangelico, Grand Marnier, Bailey's, and Kahlúa.",
+      "price_cents": 1499,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Custard French Toast",
+      "description": "Our famous French Toast served with vanilla custard and fruit.",
+      "price_cents": 1925,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tilikum Slam",
+      "description": "2 Pancakes or 2 slices of French Toast, with choice of 2 strips of bacon, 2 sausage links, or a sausage patty served with 2 eggs your way.",
+      "price_cents": 2249,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "The Deck Hand",
+      "description": "3 extra large eggs any style, 2 strips of bacon, 2 links, 2 pancakes & hash browns. For the hearty appetite!",
+      "price_cents": 2575,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "2 Egg Combo",
+      "description": "2 extra large eggs, your choice of ham steak, 4 strips of bacon, 4 links, or 2 sausage patties, served with toast and hash browns.",
+      "price_cents": 2249,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Biscuits & Gravy",
+      "description": "A giant fluffy buttermilk biscuit covered in our country sausage gravy with 2 scrambled eggs.",
+      "price_cents": 1899,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken & Biscuits",
+      "description": "Crispy fried chicken strips served on a giant fluffy buttermilk biscuit and smothered with white pepper gravy. With 2 eggs any style.",
+      "price_cents": 2099,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Fried Steak",
+      "description": "Beef steak pounded tender, battered and fried, drowned in country sausage gravy. Served with 2 eggs, hash browns and toast. Can be spiced up with Chorizo Corn Gravy.",
+      "price_cents": 2375,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Eggs Benedict",
+      "description": "Toasted English muffin halves with two poached eggs, Canadian bacon and house made hollandaise sauce. Comes with a side of hash browns.",
+      "price_cents": 2225,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Salmon Benedict",
+      "description": "Toasted English muffin halves with two poached eggs, Alaskan smoked salmon and house made hollandaise sauce. Comes with a side of hash browns.",
+      "price_cents": 2349,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "The Californian",
+      "description": "Toasted English muffin halves with two poached eggs, avocado, grilled tomato and house made hollandaise sauce. Comes with a side of hash browns.",
+      "price_cents": 2225,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Crab Cake Benedict",
+      "description": "Two hand-breaded and pan-fried Dungeness crab cakes in place of the English muffin, with two poached eggs and house made hollandaise sauce. Comes with a side of hash browns.",
+      "price_cents": 2399,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Ham and Cheese Omelette",
+      "description": "Chunks of honey-stung ham, melted cheddar. Served with hash browns.",
+      "price_cents": 1299,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Goat Cheese Scramble",
+      "description": "Sautéed cherry tomatoes, basil, onion and goat cheese. With 3 extra large eggs and served with hash browns.",
+      "price_cents": 2099,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "The Cedar Street",
+      "description": "Omelette with avocado, pepper jack, cilantro, and red onions topped with sour cream. Served with hash browns.",
+      "price_cents": 2049,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "The Meat 3-Way",
+      "description": "Omelette with thick sliced bacon, diced sausage links, ham, green onions, and cheddar cheese. Served with hash browns.",
+      "price_cents": 2099,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Denver",
+      "description": "Omelette with diced ham, onions, green peppers and cheddar cheese. Served with hash browns.",
+      "price_cents": 2025,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Smoked Salmon Scramble",
+      "description": "Diced red onions, capers, fresh dill and cream cheese scrambled with smoked salmon. Served with hash browns.",
+      "price_cents": 2325,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Veggie Omelette",
+      "description": "Omelette with spinach, tomato, onions, mushrooms, and cheddar cheese. Served with hash browns.",
+      "price_cents": 2025,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Fractured Vegetarian Omelette",
+      "description": "Omelette with bacon, mushrooms, Swiss cheese, peppers, olives, onions, tomatoes and spinach topped with sour cream. Served with hash browns.",
+      "price_cents": 2075,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Build Your Own Omelette",
+      "description": "Choose any three items from cheese, meats, or veggies list. Comes with hash browns.",
+      "price_cents": 2075,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Breakfast Sandwich",
+      "description": "Egg (scrambled or fried), your choice of cheese and choice of meat on an English muffin or fluffy biscuit.",
+      "price_cents": 1075,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Steak and Eggs",
+      "description": "An 8oz premium breakfast steak cooked to your liking and served with 2 eggs, toast and hash browns.",
+      "price_cents": 2699,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Homemade Corned Beef Hash",
+      "description": "Chopped house-roasted corned beef grilled with peppers, onions and crispy hash browns. Comes with 2 eggs and toast.",
+      "price_cents": 2249,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Huevos Rancheros",
+      "description": "Two extra large eggs any style on top of warmed corn tortillas layered with spicy black beans, queso fresco, pico de gallo, sour cream, guacamole and drizzled with ranchero sauce. Add chorizo/soyrizo for $3.49.",
+      "price_cents": 1975,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Steak Chilaquiles",
+      "description": "6oz grilled Mexican spice-rubbed steak alongside tortilla chips tossed in our house salsa topped with avocado, queso fresco and cilantro lime crema. Served with two eggs any style.",
+      "price_cents": 2099,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "The Mess",
+      "description": "A massive pile-up of seasoned hash browns, onions, peppers, mushrooms, jalapeños, tomatoes, bacon, sausage and cheddar cheese topped with 2 eggs any style and served with toast.",
+      "price_cents": 2375,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Monte Cristo Sandwich",
+      "description": "Turkey, bacon, ham and melted Swiss cheese served on French toast, lightly dusted with powdered sugar and garnished with fresh berries.",
+      "price_cents": 2049,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Breakfast Burrito",
+      "description": "Your choice of bacon, ham, pulled pork, chorizo or soyrizo with 3 scrambled eggs, red potatoes, spicy black beans & pico de gallo in a large flour tortilla with guacamole, sour cream and salsa roja on the side.",
+      "price_cents": 1875,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Impossible Chicken Fried Steak",
+      "description": "A vegetarian version of Chicken Fried Steak made with vegan Impossible burger meat coated in spiced batter and pan fried in olive oil, topped with vegetarian white pepper gravy, served with 2 eggs, hash browns and toast.",
+      "price_cents": 2499,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "3 Strips Bacon",
+      "description": "3 strips of bacon.",
+      "price_cents": 775,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "2 Sausage Links or 1 Sausage Patty",
+      "description": "Choice of 2 sausage links or 1 sausage patty.",
+      "price_cents": 775,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "2 Slices Beef Bacon",
+      "description": "2 slices of beef bacon.",
+      "price_cents": 775,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "2 Chicken Links or 1 Chicken Sausage Patty",
+      "description": "Choice of 2 chicken links or 1 chicken sausage patty.",
+      "price_cents": 749,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Vegetarian Bacon 2 Strips",
+      "description": "2 strips of vegetarian bacon.",
+      "price_cents": 749,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Impossible Sausage 2 Patties",
+      "description": "2 Impossible sausage patties.",
+      "price_cents": 825,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Ham or Canadian Bacon (4 Slices)",
+      "description": "4 slices of ham or Canadian bacon.",
+      "price_cents": 1075,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "2 Eggs Any Style",
+      "description": "2 extra large eggs cooked any style.",
+      "price_cents": 299,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Hash Browns",
+      "description": "Hash browns.",
+      "price_cents": 399,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Gravy",
+      "description": "Choice of turkey, beef, country sausage, white pepper or chorizo corn gravy.",
+      "price_cents": 325,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Toast or Biscuit with Butter & Jam",
+      "description": "Choice of wheat, multigrain, sourdough, marbled rye, white, or English muffin.",
+      "price_cents": 399,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Tortillas",
+      "description": "3 corn or 1 large flour tortilla.",
+      "price_cents": 399,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Hot Cinnamon Roll",
+      "description": "Hot cinnamon roll with butter.",
+      "price_cents": 975,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Spicy Black Beans",
+      "description": "Spicy black beans.",
+      "price_cents": 299,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Cup of Seasonal Fresh Fruit",
+      "description": "Cup of seasonal fresh fruit.",
+      "price_cents": 825,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Philly Cheesesteak",
+      "description": "A huge sandwich with thinly sliced rib eye steak or chicken with grilled onions and your choice of Cheez Whiz, Provolone, or White American cheese on our special roll. Optional add-ons: mushrooms, jalapeños, grilled peppers, extra cheese.",
+      "price_cents": 2125,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Veggie Reuben",
+      "description": "Grilled zucchini, yellow squash, portabella mushroom, onions, red peppers and tomatoes with Swiss cheese, sauerkraut and 1000 island dressing on rye bread (or sub a black bean patty for the veggies).",
+      "price_cents": 1925,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Turkey Club",
+      "description": "Turkey, bacon, lettuce, tomatoes & mayo on 3 slices of toasted bread.",
+      "price_cents": 2049,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "BLT",
+      "description": "Thick sliced bacon or veggie bacon on sourdough with lettuce, tomato & mayo. Optional avocado add-on for $2.25.",
+      "price_cents": 1649,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Monorail",
+      "description": "Heated Italian style sub; pastrami, salami, pepperoni and sliced provolone cheese on a toasted hoagie roll with lettuce, tomato, pepperoncini peppers and garlic aioli.",
+      "price_cents": 2349,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tuna Melt",
+      "description": "Grilled tuna and cheddar cheese on choice of bread.",
+      "price_cents": 1825,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Grilled Cheese",
+      "description": "Two slices of melted American, Swiss, pepper jack or cheddar on your choice of bread. Add ham, bacon, tomato or avocado for extra charge. Optional cup of tomato basil soup add-on for $5.99.",
+      "price_cents": 1449,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "French Dip",
+      "description": "Thin-sliced roast beef on a toasted roll served with au jus. Optional add-ons: caramelized onions, sautéed mushrooms, cheese.",
+      "price_cents": 1925,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Reuben",
+      "description": "Thick slabs of slow-cooked corned beef, sauerkraut, Swiss cheese, and Russian dressing on grilled rye bread.",
+      "price_cents": 1949,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Patty Melt",
+      "description": "6oz. beef patty served on grilled marbled rye with caramelized onions and Swiss cheese.",
+      "price_cents": 1949,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Spicy Chicken Sandwich",
+      "description": "Crispy, hand-breaded chicken breast on a 'fobatta' roll with grilled poblano peppers, tomato, onion and chipotle ranch.",
+      "price_cents": 2049,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Soup of the Day",
+      "description": "Cup or bowl of the chef's daily soup.",
+      "price_cents": 599,
+      "price_note": "Cup $5.99 / Bowl $8.49",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Tomato Basil Soup",
+      "description": "Cup or bowl of house tomato basil soup.",
+      "price_cents": 599,
+      "price_note": "Cup $5.99 / Bowl $8.49",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Soup & Salad Combo",
+      "description": "Cup of soup and small dinner salad with choice of dressing.",
+      "price_cents": 1449,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Homemade Chili",
+      "description": "Cup or bowl of homemade chili with cheese and onions.",
+      "price_cents": 949,
+      "price_note": "Cup $9.49 / Bowl $11.49",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Dinner Salad",
+      "description": "Small or large salad with fresh tomatoes, onions, cucumbers, cheese, croutons, and your choice of dressing.",
+      "price_cents": 725,
+      "price_note": "Small $7.25 / Large $9.75",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Caesar Salad",
+      "description": "Small or large. Fresh romaine lettuce tossed with croutons, Parmesan cheese and Caesar dressing. Add blackened chicken for $4.99.",
+      "price_cents": 1349,
+      "price_note": "Small $13.49 / Large $15.99",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Chopped Salad",
+      "description": "Chopped romaine with diced cucumbers, pepperoncinis, garbanzo beans, cherry tomatoes, green olives, fresh mozzarella, and strips of salami tossed in a red wine vinaigrette.",
+      "price_cents": 2049,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Sauces",
+      "description": "Tartar, Ranch, Italian, Bleu Cheese, Chipotle Ranch, Sweet Thai Chili Sauce, Red Wine Vinaigrette, House Sauce, Garlic Aioli, BBQ Sauce, Honey Mustard, 1000 Island, Caesar, Fry Sauce, or Cranberry Sauce.",
+      "price_cents": 199,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Cheez Whiz",
+      "description": "A 5oz side of the original Cheez Whiz.",
+      "price_cents": 399,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Five Point Fries",
+      "description": "1lb hand-cut fries.",
+      "price_cents": 749,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Tater Tots",
+      "description": "1lb tater tots.",
+      "price_cents": 849,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Cup of Mac & Cheese",
+      "description": "Cup of macaroni and cheese.",
+      "price_cents": 649,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Mashed Potatoes and Gravy",
+      "description": "Mashed potatoes with gravy.",
+      "price_cents": 775,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Potato Salad",
+      "description": "House potato salad.",
+      "price_cents": 649,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Coleslaw",
+      "description": "House coleslaw.",
+      "price_cents": 549,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Garlic Bread",
+      "description": "Garlic bread.",
+      "price_cents": 599,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Side of Veggies",
+      "description": "Side of vegetables.",
+      "price_cents": 649,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "The 5 Point Burger",
+      "description": "Simple and delicious! 6oz lean ground beef with fresh sliced tomato, crisp lettuce, onion, pickles and house sauce on a toasted brioche bun. Served with hand-cut fries. Optional cheese add-on.",
+      "price_cents": 1425,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Double Cheese Burger",
+      "description": "Double the meat, double the cheese! Served with hand-cut fries.",
+      "price_cents": 2149,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "The Dick Burger",
+      "description": "An homage to former 5 Point owner 'Dick' Smith. All beef patty with American cheese, dill pickle slices, diced onions and our special sauce. Served a la carte.",
+      "price_cents": 725,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Double Dick Burger",
+      "description": "Twice the meat & cheese version of the Dick Burger. Served a la carte.",
+      "price_cents": 975,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Black Bean Burger",
+      "description": "Vegetarian black bean patty topped with guacamole. Served with hand-cut fries.",
+      "price_cents": 1799,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bacon Cheese Burger",
+      "description": "Piled high with savory, smoked bacon and cheddar cheese. Served with hand-cut fries.",
+      "price_cents": 1899,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Hickory BBQ Burger",
+      "description": "Melted cheddar cheese with smoked bacon and a large crispy onion ring topped with our own zesty hickory BBQ sauce. Served with hand-cut fries.",
+      "price_cents": 2075,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Mushroom Swiss Burger",
+      "description": "Fresh grilled mushrooms and Swiss cheese. Served with hand-cut fries.",
+      "price_cents": 1949,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bourbon Bacon Bleu Burger",
+      "description": "Melted bleu cheese, bourbon grilled onions and smoked bacon. Served with hand-cut fries.",
+      "price_cents": 2075,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Sriracha Burger",
+      "description": "Frizzled onions, pepper jack cheese, jalapeños and Sriracha mayo. Served with hand-cut fries.",
+      "price_cents": 2049,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Jalapeño Curd Burger",
+      "description": "Deep fried cheese curds, roasted jalapeños, bacon and chipotle ranch. Served with hand-cut fries.",
+      "price_cents": 2099,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Build Your Own Burger",
+      "description": "6oz beef patty on brioche bun with standard toppings. Add cheese, veggies, or meat extras at additional cost. Served with hand-cut fries.",
+      "price_cents": 1425,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pot Roast",
+      "description": "A house specialty. Slow roasted, seasoned beef, served with beef gravy, mashed potatoes and veggies.",
+      "price_cents": 2325,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Mama's Meatloaf",
+      "description": "Handcrafted ground beef with fresh veggies and herbs, slow-baked to perfection, served with homemade gravy, mashed potatoes and veggies.",
+      "price_cents": 2325,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Charbroiled 10oz Steak",
+      "description": "10oz NY steak served with mashed potatoes & beef gravy and veggies.",
+      "price_cents": 2325,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Fish and Chips",
+      "description": "A pair of Alaskan cod fillets, fried to a golden brown, served with tartar sauce, coleslaw and a mound of hand-cut fries. Upgrade to 3 fillets for $20.49.",
+      "price_cents": 1825,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Halibut and Chips",
+      "description": "A large filet of Pacific halibut, beer-battered and deep fried. Served with fries, coleslaw and a lemon wedge.",
+      "price_cents": 2249,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Fried Steak (Lunch/Dinner)",
+      "description": "Beef steak fried and served with country sausage gravy, mashed potatoes and veggies.",
+      "price_cents": 2325,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Mac & Cheese",
+      "description": "Elbow pasta with our own special blend of 5 cheeses. Optional add-ons: jalapeño peppers, bacon, ham, or chicken breast.",
+      "price_cents": 1499,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cajun Shrimp Pasta",
+      "description": "Sautéed prawns and Cajun-style andouille sausage tossed with creamy pappardelle pasta, topped with Parmesan cheese and parsley.",
+      "price_cents": 2399,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Hot Turkey Sandwich",
+      "description": "House roasted turkey with mashed potatoes and cranberry sauce, served open faced on egg bread, covered in turkey gravy.",
+      "price_cents": 2049,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Liver & Onions",
+      "description": "Seared veal liver with lots of grilled onions, topped with a strip of bacon, served with veggies, mashed potatoes and beef gravy.",
+      "price_cents": 2075,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Chicken Strips & Fries",
+      "description": "Deep fried, breaded, chicken breast tenders served with fries & choice of dipping sauce.",
+      "price_cents": 1749,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Wings",
+      "description": "A basket of wings in your choice of Buffalo, BBQ, Spicy BBQ or Sweet Chili Sauce served with celery sticks, carrots, and bleu cheese dressing.",
+      "price_cents": 1999,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Beer Battered Deep Fried Cheese Curds",
+      "description": "Beer battered and deep fried cheese curds with a side of roasted garlic aioli.",
+      "price_cents": 1399,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Poutine",
+      "description": "1/2 lb of hand-cut fries topped with cheese curds and smothered with hot beef gravy.",
+      "price_cents": 1675,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "1lb Jojos",
+      "description": "Housemade potato wedges lightly fried and served with your choice of dipping sauce.",
+      "price_cents": 1075,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Nachos Grande",
+      "description": "With sour cream, pico de gallo, guacamole, spicy black beans, olives, jalapeños, salsa, and cheese. Optional add-ons: taco meat, pulled pork, grilled chicken, or blackened chicken.",
+      "price_cents": 1899,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Chicken Quesadilla",
+      "description": "An extra large flour tortilla loaded with cheddar cheese, black olives, fresh pico de gallo, diced chicken breast and jalapeños accompanied by salsa, sour cream and guacamole.",
+      "price_cents": 1749,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Onion Rings",
+      "description": "Thick cut and beer battered onion rings.",
+      "price_cents": 1499,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Jalapeño Poppers",
+      "description": "Deep fried jalapeños filled with cream cheese & diced bacon. Served with chipotle ranch.",
+      "price_cents": 1499,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Assorted Pies (slice)",
+      "description": "Selections rotate frequently; ask your server what's available today.",
+      "price_cents": 799,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "cocktail",
+      "name": "Bloody Mary",
+      "style": "Pint-sized Bloody Mary",
+      "glass_cents": 1475,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Irish Coffee",
+      "style": "Hot cocktail",
+      "glass_cents": 1399,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Mimosa",
+      "style": "Pint-sized sparkling wine and orange juice",
+      "glass_cents": 1399,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Mimosa Pitcher",
+      "style": "2 full-sized bottles of sparkling wine and fresh orange juice",
+      "glass_cents": null,
+      "bottle_cents": 5999,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Brass Monkey",
+      "style": "Pint of domestic beer with a splash of orange juice",
+      "glass_cents": 849,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Drip Coffee",
+      "style": "Hot drip coffee",
+      "glass_cents": 525,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Cranberry or Tomato Juice",
+      "style": "Juice",
+      "glass_cents": 449,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Fresh Squeezed Orange or Grapefruit Juice",
+      "style": "Fresh squeezed juice",
+      "glass_cents": 675,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Apple Juice",
+      "style": "Juice",
+      "glass_cents": 625,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Milk",
+      "style": "Dairy milk",
+      "glass_cents": 475,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Hot Chocolate or Hot Cider",
+      "style": "Hot beverage",
+      "glass_cents": 475,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Fountain Soda (from Seattle Soda)",
+      "style": "Fountain soda — Cola, Diet Cola, Lemon Lime, Ginger Ale, Orange or Grape",
+      "glass_cents": 549,
+      "bottle_cents": null,
+      "region": "Seattle, WA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Lemonade or Iced Tea",
+      "style": "Cold beverage",
+      "glass_cents": 625,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Cock'n Bull Ginger Beer",
+      "style": "Ginger beer",
+      "glass_cents": 649,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Bottled Americana Sodas (from Mukilteo)",
+      "style": "Craft soda — Root Beer, Honey Cream, Black Cherry or Huckleberry",
+      "glass_cents": 649,
+      "bottle_cents": null,
+      "region": "Mukilteo, WA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "San Pellegrino Sparkling Aranciata",
+      "style": "Sparkling Italian orange beverage",
+      "glass_cents": 675,
+      "bottle_cents": null,
+      "region": "Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Rishi Hot Tea",
+      "style": "Assorted hot tea",
+      "glass_cents": 549,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    }
+  ]
+}

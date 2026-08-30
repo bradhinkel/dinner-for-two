@@ -1,0 +1,280 @@
+{
+  "restaurant": "DeLille En Ville",
+  "neighborhood": "",
+  "cuisine": "Restaurant",
+  "venue_format": "full-menu",
+  "menu_completeness": "full",
+  "source_url": "https://delillecellars.com/wp-content/uploads/2026/04/Sample-Menu-Dinner-EnVille.pdf",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Full dinner menu captured including shareables, salads, mains, and vegetables/sides. Some prices had minor column bleed (e.g. Steak Tartare and Seared Ahi Tuna prices not clearly attached); those are noted. Protein add-ons captured in notes. Wine bottle list skipped — DeLille is a winery-restaurant with suggested pairings noted per dish.",
+  "dishes": [
+    {
+      "course_type": "side",
+      "name": "Daily Bread",
+      "description": "Sourdough, baguette, sea salted butter",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Pomme Frites",
+      "description": "Sea salt & espelette pepper, smoked onion aioli",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Steak Tartare",
+      "description": "Beef tenderloin, shallot, caper, dijon, egg yolk, nduja butter baguette",
+      "price_cents": 2600,
+      "price_note": "Price inferred at $26 from layout; confirm on menu",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Cheese & Charcuterie",
+      "description": "Variety of cured meats & cheeses, house jam, pickled vegetables, cornichon, dried fruit, marcona almond, crostinis. Suggested pairing: DeLille Chaleur Blanc white blend.",
+      "price_cents": 3800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Oysters on the Half Shell",
+      "description": "Burnt shallot mignonette, lemon. Choice of single, half dozen, or dozen. Suggested pairing: DeLille Forget-Me-Not Blanc de Blancs.",
+      "price_cents": null,
+      "price_note": "Single $4.50 / Half dozen $25 / Dozen $48",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Halibut Croquette",
+      "description": "French remoulade, microgreens",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Burrata",
+      "description": "Stone fruit, huckleberry balsamic gastrique, jambon de bayonne",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Crab & Salmon Spread",
+      "description": "Dungeness crab, smoked salmon, cream cheese, horseradish, chives, grilled baguette",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Seared Ahi Tuna",
+      "description": "Dijon yuzu vinaigrette, avocado mousse, cucumber",
+      "price_cents": 2600,
+      "price_note": "Price inferred at $26 from layout; confirm on menu",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Beet & Orange",
+      "description": "Marinated red beet, arugula, mandarin, goat cheese, green goddess dressing, pistachio",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Grilled Gem Caesar",
+      "description": "Parmesan, herbes de provence bread crumbs, boquerones",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Washington Salad",
+      "description": "Mesclun mix, cherry vinaigrette, honeycrisp apple, northwest dried cherries, sunflower seed, ossau-iraty fermier",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Crispy Duck Confit",
+      "description": "Braised corona bean, swiss chard, herbed breadcrumb. Suggested pairing: DeLille Signature Syrah.",
+      "price_cents": 4600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Steak Frites",
+      "description": "Pomme frites, beurre café de paris, demi-glace. Choice of 10oz ribeye or 6oz wagyu tenderloin. Suggested pairing: DeLille Shaw Cabernet Sauvignon.",
+      "price_cents": 5800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "DeLille Burger",
+      "description": "New American cheese, butter lettuce, sweet onion, cornichon dijonnaise, potato bun, pomme frites. Suggested pairing: DeLille D2 Red Blend.",
+      "price_cents": 3200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Moules Marinières",
+      "description": "Mussels, pernod & white wine butter, grilled baguette. Suggested pairing: DeLille Chaleur Blanc white blend.",
+      "price_cents": 3200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pâtes à la Crème",
+      "description": "Tagliatelle, crème fraîche, asparagus, shaved truffle. Suggested pairing: DeLille Minuit Malbec.",
+      "price_cents": 3000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Seared Steelhead",
+      "description": "Corn pudding, frisée herb salad, bitter greens, kelp caviar. Suggested pairing: DeLille Red Willow Chardonnay.",
+      "price_cents": 4200,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Roasted Carrot",
+      "description": "Feta yogurt, spiced carrot gastrique, almond gremolata",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Grilled Asparagus",
+      "description": "Shaved black summer truffle, hollandaise",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Heirloom Panzanella",
+      "description": "Sourdough, sherry balsamic vinaigrette, parmesan, basil",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

@@ -1,0 +1,330 @@
+{
+  "restaurant": "Ray’s Café",
+  "neighborhood": "Ballard",
+  "cuisine": "Seafood",
+  "venue_format": "share-plate",
+  "menu_completeness": "partial",
+  "source_url": "https://www.rays.com/boathouse/boathouse-menu/",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Captured Ray's Café dinner menu sections: smaller plates, shareables, and mains. No beverages, cocktails, desserts, or wine list were present in the raw text; those tabs exist on the site but were not included. Some items span both 'smaller' and 'shareable' sections typical of a share-plate format.",
+  "dishes": [
+    {
+      "course_type": "plate",
+      "name": "Green Papaya Salad",
+      "description": "Bay shrimp, cherry tomatoes, long beans, peanuts, basil, serrano peppers",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Mixed Greens Salad",
+      "description": "Strawberry balsamic vinaigrette, strawberries, goat cheese, toasted almonds",
+      "price_cents": null,
+      "price_note": "Half $9 / Full $18",
+      "dietary_tags": [
+        "GF",
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Gem Salad",
+      "description": "Green goddess dressing, pickled red onions, radish, bacon, toasted sesame seeds",
+      "price_cents": null,
+      "price_note": "Half $9 / Full $18",
+      "dietary_tags": [
+        "GF",
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Korean Chili and Sesame Crusted Albacore",
+      "description": "Avocado mousse, chili cucumbers, chive oil",
+      "price_cents": 2800,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Ray's Pacific Northwest Chowder",
+      "description": "Clams, house smoked-bacon, red potato",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Bacon–Scallop Skewer",
+      "description": "Alaska weathervane scallops wrapped in house-made bacon, butter sauce, mixed greens",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Bread Plate",
+      "description": "Seawolf Bakery white sourdough, charred scallion-furikake butter",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Ahi Tuna Tartare",
+      "description": "Salsa macha, avocado, pickled jalapeño, cilantro, chips",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "PNW Mussels",
+      "description": "Jalapeño lime butter, spiced pepitas, fresh jalapeño, micro cilantro, toasted baguette",
+      "price_cents": 2500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "PNW Manila Clams",
+      "description": "Miso butter, pickled daikon, furikake, toasted baguette",
+      "price_cents": 2500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Pan-Seared Diver Scallops",
+      "description": "Carrot ginger purée, French lentils, carrots, spinach, chorizo, toasted bread crumbs, salsa verde",
+      "price_cents": 4200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Wild Mushroom Risotto",
+      "description": "Caramelized onion, garlic-caper-chili vinaigrette",
+      "price_cents": 3000,
+      "price_note": null,
+      "dietary_tags": [
+        "GF",
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Steamed Alaskan Tanner Crab Cluster",
+      "description": "Butter sauce, lemon",
+      "price_cents": 4200,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Crispy Fried Calamari",
+      "description": "Mama Lil's peppers, lemon aïoli",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Dungeness Crab Cakes",
+      "description": "Sweet corn purée, corn and cherry tomato salad, cotija, scallions",
+      "price_cents": 4200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Fresh Burrata",
+      "description": "Heirloom tomatoes, lemon vinaigrette, balsamic, basil, pistachio, olive oil",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Crispy Brussels Sprouts",
+      "description": "Sweet chili peanut sauce, house smoked bacon, toasted peanuts, basil, cilantro, lime",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Crispy Fried Yukon Gold Potatoes",
+      "description": "Hollandaise, chives",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Applewood Grilled Sablefish in Sake Kasu",
+      "description": "Coconut red curry, jasmine rice, summer squash, scallions, chili oil, herbs",
+      "price_cents": 5500,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Applewood Grilled Wild PNW King Salmon",
+      "description": "Fried Yukon Gold potatoes, asparagus, beurre blanc",
+      "price_cents": 5500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Seared Halibut",
+      "description": "Garlic whipped potatoes, sautéed green beans, beurre blanc",
+      "price_cents": 5600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Double R Ranch Ribeye",
+      "description": "Shoestring fries, au poivre, chives",
+      "price_cents": 6400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Double R Ranch Filet Mignon",
+      "description": "Garlic whipped potatoes, seared broccolini, bordelaise sauce",
+      "price_cents": 6800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Shrimp Scampi Bucatini",
+      "description": "Scampi butter, house smoked bacon, parmesan, herbs",
+      "price_cents": 4200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Roasted Cauliflower",
+      "description": "Spice roasted cauliflower, lemon-tahini dressing, pickled Fresno chili, walnuts",
+      "price_cents": 3000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "House-Smoked Sablefish",
+      "description": "Spiced labneh, pearl couscous, red pepper, crimini mushrooms, harissa oil, herbed pistachio",
+      "price_cents": 5500,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

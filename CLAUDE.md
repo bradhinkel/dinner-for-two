@@ -15,7 +15,9 @@ Read this first. It orients you, pins the decisions that aren't obvious from the
   - `npm run enrich -- <slug> …` (no args = all un-enriched imports) — Stage 4: Google Places (lat/long + `business_status` closure signal + price) **+** LLM attributes (price_tier, vibe_tags, date_night_score, dietary, product-voice description) → `data/import_attributes.json`.
   - `npm run build:catalog && npm run build:embeddings` — rebuild the in-memory catalog + Voyage embeddings.
 
-**Catalog: 95 restaurants, 73 active** (19 → 32 → 78 → 88 → 95; 90 with dishes, ~2,934 dishes). 7 are `CLOSED_PERMANENTLY` (Places-flagged, auto-suppressed) and 15 are `curation:"hide"`; **retrieval serves the 73 active**. Data model carries `curation` (`use`/`hide`), `latitude`/`longitude`, `business_status`.
+**Catalog: 146 restaurants, 124 active — the Phase 3 "100 solid" gate is CLEARED (2026-08-30)** (19 → 32 → 78 → 88 → 95 → 129 → 146; 141 with dishes, ~4,997 dishes). 7 are `CLOSED_PERMANENTLY` (Places-flagged, auto-suppressed) and 15 are `curation:"hide"`; **retrieval serves the 124 active**. Data model carries `curation` (`use`/`hide`), `latitude`/`longitude`, `business_status`.
+
+**Places discovery pipeline (2026-08-30)** — `npm run discover` (`src/pipeline/discover.ts`): Google Places Text Search → dedupe (name + hostname vs worklist/menus/catalog) → inline liveness-style probe → appends classified worklist rows tagged `source:"places-discover"` (rating/price in `tags`). Flags: `--sweep` (Seattle thin-bucket queries), `--eastside` (Kirkland/Bellevue/Redmond), `--city <name>`, `--dry`, `--max <n>`. Retries transient Places 500s; one failed query doesn't abort a sweep. Discovery yield ran 47–55% vs ~11% on the exhausted original-worklist tail. OpenTable has NO public data API (partner-only) — Places is the renewable source. **Eastside (Kirkland/Bellevue/Redmond) added for the beta testers: non-Seattle rooms carry their CITY as `neighborhood`**, which flows worklist→menu→catalog, so retrieval's existing neighborhood filter serves "date night in Kirkland" briefs (verified end-to-end) and enrich's Places query disambiguates to the right city. MVP location UX (product decision): the user mentions their city/neighborhood in the brief; geo-aware retrieval is a future phase. Also fixed: vision `imageBlockFromUrl` now sniffs image magic bytes instead of trusting content-type headers (webp-as-jpeg 400s), and skips unsupported/undownloadable images instead of poisoning the whole call with a URL fallback.
 
 **DEPLOYED: https://dinner.bradhinkel.com** (2026-08-25) — DigitalOcean droplet `root@137.184.234.166`, `/opt/dinner-for-two`, systemd `dinner-frontend.service` on port **3003**, nginx + certbot, DNS at WordPress.com. Redeploy: push to GitHub, then on the droplet `git pull && npm ci && npm run build && systemctl restart dinner-frontend`.
 
@@ -27,11 +29,12 @@ The full scale batch (blocked + live-js + **live**, 2026-06-22) is **done**: ing
 
 **Vision-OCR pass — built + proven, but low-yield here** (`extractMenuFromVision` in `extractMenu.ts`; `fetchMenu` captures vision sources). Sends image URLs / a base64 PDF document block to Sonnet 4.6 (OCRs both). Image URLs are downloaded to **base64 ourselves** (host-independent) with URL-source fallback — Anthropic's server 400s on hotlink-protected hosts. Menu images are read from the **page HTML source** (`page.content()`), NOT live `<img>` DOM, because lazy galleries (Squarespace) swap `currentSrc` to a placeholder and lazy-UNLOAD off-screen images. **Validated on Rob Roy (7 PNG scans → 42 beverages).** Verdict from the live re-run: image menus are RARE in this catalog — most vision triggers were hero/food photos (0 dishes), and the genuine image menus (Ethan Stowell sites, Flatstick) serve images even base64 can't fetch. Net vision win: Elliott Bay Brewery (23/12). The render fixes mattered more than vision: re-running `live` recovered ~8 new TEXT menus (Ben Paris, Ivar's, Le Pichet, Harvest Vine, Marination, San Fermo, Shiro's Sushi 66, …).
 
-### ▶ NEXT STEPS (toward the Phase 3 "100 solid" gate — at 73 active now)
+### ▶ NEXT STEPS (100-active gate cleared at 124; growth + hardening)
 
-1. **Truncation lever is spent** (cap now 32000; Momiji/Sushi Zen/Tamarind Tree recovered). Remaining failure modes in the ~147 unworked viable rooms: image menus on un-fetchable hosts, bot-blocked/marketing-only shells, photo-only vision sources (the 19 deleted zero-dish rooms are the documented retry pool). `--url <menu-or-pdf>` remains the escape hatch for hostile sites (Daniel's Broiler 3-hop Shopify). `Cafe Munir` → drop (off-domain redirect).
-2. **Fix the Google Places key** (403 PERMISSION_DENIED — re-enable "Places API (New)" / check key restrictions), then re-run `npm run enrich -- --force` on the 7 new rooms to backfill geo + `business_status`.
-3. Still-thin buckets after this batch: Mexican (La Carta de Oaxaca render-failed; Fonda La Catrina marketing-only), Chinese (Tai Tung homepage-only), budget tier ($ ×1), and splurge steakhouses with hostile sites (El Gaucho, Capital Grille, Daniel's ×2 — try `--url` with their direct menu/PDF links).
+1. **Redmond is thin** (2 rooms vs Kirkland 8 / Bellevue 7 — its sites failed disproportionately). ~90 live Eastside discoveries remain in the worklist; run a Redmond-heavy second batch.
+2. **Google Places key works again** (fixed 2026-08-29 — was 403). Discovery + enrich are fully operational; run `npm run discover` sweeps whenever the catalog needs depth (a new query set costs minutes).
+3. **Retry pool is exhausted, not just spent**: the original-worklist stragglers (El Gaucho, Sushi Kashiba, Ba Bar, Daniel's, Ethan Stowell rooms) failed again post-fixes — their sites are marketing shells, photo-only menus, or CDNs that block ALL image fetches. Only `--url <direct-menu-or-pdf>` hand-feeds will recover them; don't re-batch them.
+4. **Phase 3 hardening** is now the gate: MMR λ / parse-prompt tuning, then the deferred geo-aware retrieval (lat/long is on every room; MVP UX is "mention your city in the brief").
 
 Pacing: a ~30-room batch ≈ 10–15 min of rendering + ~30 Claude extraction calls — run a batch, review, continue.
 
@@ -134,6 +137,7 @@ Setup: `npm install`; copy `.env.example` → `.env.local` and set `ANTHROPIC_AP
 | `npm run typecheck` | `tsc --noEmit` |
 | `npm run build` / `start` | Next.js production build / serve |
 | `npm run liveness` | Stage 1 — probe the raw list → `data/worklist.json` |
+| `npm run discover -- "query" \| --sweep \| --eastside [--city <name>]` | Places Text Search → new classified worklist rows |
 | `npm run ingest -- "Name" \| --state blocked \| --url <pdf>` | Stage 2/3 — render/PDF → Claude → `menu/<slug>.json` |
 | `npm run enrich -- [slugs]` | Stage 4 — Places geo/closure + LLM attrs → `data/import_attributes.json` |
 | `npm run build:catalog` / `build:embeddings` | rebuild `data/restaurants.json` / `data/embeddings.json` |

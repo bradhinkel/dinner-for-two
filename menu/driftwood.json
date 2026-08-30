@@ -1,0 +1,161 @@
+{
+  "restaurant": "Driftwood",
+  "neighborhood": "",
+  "cuisine": "American",
+  "venue_format": "full-menu",
+  "menu_completeness": "partial",
+  "source_url": "https://www.driftwoodseattle.com/menus/",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "daily",
+  "extraction_method": "html (rendered)",
+  "notes": "Daily-changing seasonal menu; this is described explicitly as a sample. Dessert and Beverages/Wine sections are listed in navigation but no items were captured in the raw text — those sections are omitted here. Prices for rolls and mussels reflect two size options.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Taylor Shellfish Mediterranean Mussel Escabeche",
+      "description": "Pickled Little Big Farm Carrot and Cauliflower, Mussel Liquor, Beach Daisy Greens",
+      "price_cents": 1400,
+      "price_note": "$14 half dozen / $22 dozen",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Washington Coastal Rockfish Crudo",
+      "description": "Collins Family Orchards Stone Fruit, Preserved Tomato and Pluot Gazpacho, Todd's Garden Shiso, Aji Crystal Chili Pepper Salt",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Makah Nation Chinook Salmon (Cured)",
+      "description": "Cured Salmon Belly, Pickled Green Elderberry Relish, Elderberry and Blueberry Compote, Shaved Radish, Tempura Amaranth Leaves",
+      "price_cents": 2800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "House Pull-Apart Rolls",
+      "description": "West Hill St. Lavender Brown Butter, Blackberry Blossom Honey, Bee Pollen",
+      "price_cents": 700,
+      "price_note": "$7 small / $14 large",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Sungold Tomato, Little Big Farm, Olympia",
+      "description": "Marinated Sungolds, Basil Pistu, House Ricotta, Pickled Green Coriander, Toasted Hazelnut Aillade, Grilled Ben's Bread, Smoked Tomato Skin Powder",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Stuffed Squash Blossoms, Alvarez Farm, Mabton",
+      "description": "Charred Corn Hush Puppy Stuffed Squash Blossom, Mariposa Farms Spicy Chilies, Tomatillo Salsa, Pickled Chanterelle Remoulade",
+      "price_cents": 3500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Mexicana Summer Squash, Little Big Farm, Olympia",
+      "description": "Summer Squash Ganoush, Squash Caponata, Raspberry Vinegar, OJ Farm's Thai Basil, Whipped Chèvre, Toasted Oat and Flax Dukkah",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "The Big Salad, Piece by Piece Farm, Rochester",
+      "description": "Spiced Sunflower Seeds, Red Haven Yellow Peach, Glendale Shepard Sheep's Milk Feta, Pickled Shallot, Marinated Blackberry, Roasted Berry Jam Vinaigrette",
+      "price_cents": 2500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Summer Brassicas, River Run Farm, Sequim",
+      "description": "Fried Cauliflower, Grilled Broccolini, Cauliflower Hummus, Pickled Cauliflower, Lebnah, Cilantro and Mint Chutney, Grilled Palm Bread, Black Sesame and Sumac",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Savory Watermelon, Alvarez Farms, Mabton",
+      "description": "Compressed and Smoked Black Diamond Watermelon, Roasted Chiogga Beets, Fresh Yellow Watermelon, Pickled Watermelon Rind, Lebnah, Opal Basil",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Washington Coast Lingcod, Westport",
+      "description": "Crispy Olsen Farm's Heirloom Yukon Potatoes, Steamer Clam Butter, Grilled House Toulouse Sausage, Confit Fennel Stems, Pickled Fennel, Herbs and Greens",
+      "price_cents": 4800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Makah Nation Chinook Salmon, Neah Bay",
+      "description": "Summer Bean Succotash, Corn and Shishito Peppers, Walla Walla Onion Soubise, Roasted Carmen Peperonata, Garden Herbs and Greens",
+      "price_cents": 5600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Butcher's Cut Pork Chop, Moses Lake",
+      "description": "Creamy Cornmeal Grits, Buttermilk and Whey, Charred Purple Broccoli Florets, Pickled Broccoli Stems, Fermented Spiced Green Nectarine, Puffed Sorghum. Serves 1–2.",
+      "price_cents": 6000,
+      "price_note": "Serves 1–2",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

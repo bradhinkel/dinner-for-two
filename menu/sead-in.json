@@ -1,0 +1,295 @@
+{
+  "restaurant": "Sea'd In",
+  "neighborhood": "",
+  "cuisine": "Restaurant",
+  "venue_format": "share-plate",
+  "menu_completeness": "full",
+  "source_url": "https://seadinseattle.com/food-menu",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Full food menu captured across six sections; seasonal sides listed without prices (likely market/rotating). No drinks menu text was provided despite a DRINKS nav link — beverages list is empty.",
+  "dishes": [
+    {
+      "course_type": "plate",
+      "name": "Wood-Fired Bread",
+      "description": "Served with seasonal cultured butter",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Dry-Aged Pacific Mackerel",
+      "description": "Hearth-kissed and served with herb butter, basil aioli, ginger-apple marmalade, and grilled sourdough",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Hot Mentaiko Spread",
+      "description": "Spicy cod roe, cream cheese, Kewpie mayo, and dashi-soy, topped with crunchy togarashi breadcrumbs and served with freshly baked bread",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Whipped Ricotta",
+      "description": "Lemon-pistachio ricotta enhanced with shio koji, dried tart cherry, vanilla, and premium olive oil, served with grilled sourdough",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Compressed Spot Prawn",
+      "description": "Avocado, yuzu kosho vinaigrette, coriander, shrimp oil, and caviar, served with a house-made shrimp chip",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Dry-Aged Sea Bream Ceviche",
+      "description": "Wood-fired pineapple, lime vinaigrette, aji amarillo, coconut milk, serrano, and herb oil",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Otoro Tuna Tataki",
+      "description": "House-rubbed bluefin with compressed watermelon, yuzu koji vinaigrette, velvety wasabi cream, avocado, and radish",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Charred Cabbage",
+      "description": "Gochujang butter, fermented umami cream, gochujang-tahini, and togarashi breadcrumbs",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Wood-Fired Asparagus",
+      "description": "Tahini miso, brown butter pine nuts, mustard seed vinaigrette, and fresh dill",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Hearth-Charred Bitter Greens",
+      "description": "Endive, radicchio, and frisée, ripe peaches, toasted almonds, olives, Parmesan, and a sharp sherry vinaigrette",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Grilled Spanish Octopus",
+      "description": "Crispy potato, savory koji tare glaze, salsa macha, tomato kimchi, and fresh garden herbs",
+      "price_cents": 2600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Giant Tiger Prawn",
+      "description": "Basted in fiery harissa butter, paired with dehydrated apricot and a refreshing herbed einkorn salad",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Wood-Fired American Wagyu Coulotte",
+      "description": "Celery root purée, rich beef au jus, pickled vegetables, and freshly grated wasabi",
+      "price_cents": 3600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Black Cod",
+      "description": "Glazed in black koji tare, pickled green strawberry, wasabi-buttermilk emulsion",
+      "price_cents": 3800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Whole Red Snapper",
+      "description": "Dry-aged in-house, wood-fired; served with wood-fired tomato chutney, shrimp oil, pickled sea beans, and tomato-koji water. Includes choice of one side.",
+      "price_cents": 5200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Whole Pacific Dover Sole",
+      "description": "Dry-aged in-house, hearth-charred on the bone; served with shaved fennel, green apple, yuzu kosho, and celery water vinaigrette. Includes choice of one side.",
+      "price_cents": 4800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Whole Branzino",
+      "description": "Dry-aged in-house; infused with bright preserved lemon, fresh thyme, garlic, and an umami-rich shio koji glaze. Includes choice of one side.",
+      "price_cents": 5400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bluefin Tuna Steak",
+      "description": "Dry-aged in-house; premium thick-cut grilled loin served alongside a vibrant house-smoked chimichurri. Includes choice of one side.",
+      "price_cents": 6300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Grilled Broccolini",
+      "description": "Preserved lemon & caper vinaigrette",
+      "price_cents": null,
+      "price_note": "Price not listed; included with dry-aged fish selections, may be available à la carte",
+      "dietary_tags": [
+        "VEG",
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Grilled Avocado",
+      "description": "EVOO and smoked Maldon salt",
+      "price_cents": null,
+      "price_note": "Price not listed; included with dry-aged fish selections, may be available à la carte",
+      "dietary_tags": [
+        "VEG",
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Heirloom Tomato",
+      "description": "House-made ricotta, EVOO",
+      "price_cents": null,
+      "price_note": "Price not listed; included with dry-aged fish selections, may be available à la carte",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Grilled Shishito Pepper",
+      "description": "Smoked garlic aioli",
+      "price_cents": null,
+      "price_note": "Price not listed; included with dry-aged fish selections, may be available à la carte",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Fava Beans",
+      "description": "Mint, lemon, Maldon salt",
+      "price_cents": null,
+      "price_note": "Price not listed; included with dry-aged fish selections, may be available à la carte",
+      "dietary_tags": [
+        "VEG",
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

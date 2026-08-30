@@ -1,0 +1,148 @@
+{
+  "restaurant": "The Pumphouse Bar & Grill",
+  "neighborhood": "Bellevue",
+  "cuisine": "Bar",
+  "venue_format": "full-menu",
+  "menu_completeness": "partial",
+  "source_url": "https://www.pumphousebellevue.com/menu",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "static",
+  "extraction_method": "html (rendered)",
+  "notes": "Only the breakfast section was captured from this multi-section menu (Breakfast, Lunch/Dinner, Daily Specials, Craft Beers, Specialty Cocktails, Bottles and Cans, Wines). All other sections including lunch/dinner, beverages, and specials were not present in the raw text.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Pancake Combo",
+      "description": "Two hot buttermilk pancakes fresh off the grill with warm maple syrup and butter. Served with two eggs, bacon or link sausage, and potatoes. Available with blueberries or chocolate chips for $1 more.",
+      "price_cents": 1800,
+      "price_note": "With blueberries or chocolate chips $19.00",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Almond French Toast Breakfast",
+      "description": "Almond French toast served with bacon or link sausage, topped with whipped cream. Regular French toast also available.",
+      "price_cents": 1750,
+      "price_note": "Regular French Toast $15.50",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Joe's Special",
+      "description": "Fresh spinach, ground beef, eggs, onions, and parmesan cheese. Served with potatoes, toast, and jam.",
+      "price_cents": 1850,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Pumphouse Breakfast — Bacon or Links",
+      "description": "Two eggs, potatoes, toast, and jam served with bacon or link sausage.",
+      "price_cents": 1650,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Pumphouse Breakfast — Steak",
+      "description": "Two eggs, potatoes, toast, and jam served with steak.",
+      "price_cents": 2450,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Spanish Omelette",
+      "description": "Ham, cheddar cheese, fresh salsa, onion, red, green, and jalapeño peppers.",
+      "price_cents": 1950,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Veggie Omelette",
+      "description": "Mushrooms, provolone cheese, tomato, onion, red and green peppers.",
+      "price_cents": 1850,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Chicken Fried Steak and Eggs",
+      "description": "Served with country gravy, potatoes, and a biscuit.",
+      "price_cents": 1950,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Eggs Benedict — Classic with Ham",
+      "description": "Served on English muffin with hollandaise and potatoes.",
+      "price_cents": 1850,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Eggs Benedict — California with Avocado and Bacon",
+      "description": "Served on English muffin with hollandaise and potatoes.",
+      "price_cents": 1950,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Eggs Benedict — Florentine with Spinach and Tomato",
+      "description": "Served on English muffin with hollandaise and potatoes.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Breakfast Burrito",
+      "description": "A scramble of eggs, cheese, salsa, and hashbrowns inside a flour tortilla with your choice of ham, bacon, or links.",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}
