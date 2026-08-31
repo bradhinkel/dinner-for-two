@@ -1,0 +1,95 @@
+{
+  "restaurant": "Forum Social House",
+  "neighborhood": "Bellevue",
+  "cuisine": "Restaurant",
+  "venue_format": "share-plate",
+  "menu_completeness": "partial",
+  "source_url": "https://www.forumsocialhouse.com/",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Only the Happy Hour menu was captured with a $3/$6/$9 tier structure; the $6 and $9 tier items were not listed in the raw text. The full regular food menu, drinks menu, and specials were not rendered. Bottle list and full beverage menu skipped entirely.",
+  "dishes": [
+    {
+      "course_type": "plate",
+      "name": "Candied Bacon",
+      "description": "One piece of candied bacon. Happy Hour item.",
+      "price_cents": 300,
+      "price_note": "Happy Hour price (1 each)",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Carne Asada Taco",
+      "description": "One carne asada taco. Happy Hour item.",
+      "price_cents": 300,
+      "price_note": "Happy Hour price (1 each)",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Cheese Quesadilla",
+      "description": "Cheese quesadilla. Happy Hour item.",
+      "price_cents": 300,
+      "price_note": "Happy Hour price",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Fries",
+      "description": "Available in Plain, Crack, or Malt Vinegar. Happy Hour item.",
+      "price_cents": 300,
+      "price_note": "Happy Hour price",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Onion Rings",
+      "description": "Onion rings. Happy Hour item.",
+      "price_cents": 300,
+      "price_note": "Happy Hour price",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Roasted Salsa & Chips",
+      "description": "Roasted salsa served with chips. Happy Hour item.",
+      "price_cents": 300,
+      "price_note": "Happy Hour price",
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "wine",
+      "name": "House Sparkling Rose",
+      "style": "Sparkling Rosé",
+      "glass_cents": 300,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    }
+  ]
+}

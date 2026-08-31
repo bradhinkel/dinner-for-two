@@ -1,0 +1,504 @@
+{
+  "restaurant": "Woodblock",
+  "neighborhood": "Redmond",
+  "cuisine": "Cocktail bar",
+  "venue_format": "full-menu",
+  "menu_completeness": "partial",
+  "source_url": "https://www.woodblockredmond.com/dinner",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Full dinner menu captured including snacks, salads, entrees, handhelds, and non-alcoholic beverages. No cocktail or spirits list was present in the raw text despite Woodblock being described as a cocktail bar — the cocktail menu was not included and is skipped here.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "WB Feature: Halibut Ceviche",
+      "description": "Alaskan Halibut, Mango, Tomato, Lime, Onion, Cilantro, Crispy Wonton wrappers + Thai Chili sauce",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Chicken Karaage Bites",
+      "description": "Buttermilk marinated chicken tenders, spiced yumyum sauce",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Corn Ribs",
+      "description": "Corn ribs, tajin, roasted garlic aioli + cilantro",
+      "price_cents": 1100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Frito Misto",
+      "description": "Fried calamari & shrimp, gochujang aioli",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Crab Cakes",
+      "description": "Chilean crab & red crab, romesco, frisee, watermelon radish",
+      "price_cents": 2800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Grilled Octopus",
+      "description": "Grilled Spanish octopus, roasted garlic lemon caper sauce, patatas bravas, crema, micro cilantro",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Charcuterie Board",
+      "description": "Variety of cured meats, artisanal cheeses, castelvetrano olives, gherkins, marcona almonds, apricot jam, toasted rustic bread. Sub gluten-free crackers available. Add burrata +$8.",
+      "price_cents": 3200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Chorizo Scotch Egg",
+      "description": "Chorizo wrapped soft-boiled egg, breaded & fried, mama lil's peppers, currant-grain aioli. 1 for $9 or 2 for $16.",
+      "price_cents": 900,
+      "price_note": "1 for $9 / 2 for $16",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Parmesan Truffle Fries",
+      "description": "Garlic-shallot salt, served with roasted garlic aioli & harissa aioli",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Fried Cauliflower",
+      "description": "Cilantro crema, chili, tajin, cotija",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [
+        "GF",
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Mac & Cheese",
+      "description": "Penne, four cheese sauce, granny smith apple, bread crumbs, blue cheese, truffle oil. Add-ons: brisket +$10, chicken +$9, pork belly +$4, bacon +$4.",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Woodblock Caesar",
+      "description": "Romaine, parmesan, seasoned bread crumbs, marinated anchovy, roasted red pepper & lemon-anchovy vinaigrette. Available in two sizes.",
+      "price_cents": 1100,
+      "price_note": "Small $11 / Large $15",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Burrata Salad",
+      "description": "Burrata, heirloom tomato, strawberries, spring mix, mango vinaigrette, pistachio, grilled bread",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Tomato Soup",
+      "description": "Tomatoes blended with caramelized onions, touch of cream, crema. Available in cup or bowl.",
+      "price_cents": 600,
+      "price_note": "Cup $6 / Bowl $11",
+      "dietary_tags": [
+        "GF",
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Carrot Gazpacho",
+      "description": "Rain Dog Farm carrots, pipian verde, crème fraiche. Available in cup or bowl.",
+      "price_cents": 600,
+      "price_note": "Cup $6 / Bowl $11",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "WB Feature Summer Pappardelle",
+      "description": "Pappardelle pasta, sautéed asparagus, cherry tomatoes, garlic, chili flakes, parmesan + cream sauce. Add-ons: chicken +$9, steelhead or shrimp +$10, burrata +$8.",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Brisket Pappardelle",
+      "description": "All-natural, grass-fed beef brisket, tomato sauce, arugula + parmesan cheese. Sub vegetarian version for $18. Add burrata +$8.",
+      "price_cents": 2600,
+      "price_note": "Vegetarian sub $18",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Duet",
+      "description": "Half chicken, mushroom corn mix, asparagus, red potato, garlic, chili flake, lemon juice pan sauce",
+      "price_cents": 2600,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Skirt Steak",
+      "description": "Market vegetables, patatas bravas, red chimichurri",
+      "price_cents": 3600,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Achiote Salmon",
+      "description": "Achiote marinated king salmon, sautéed asparagus with garlic, hibiscus glaze, patatas bravas, crema, cilantro",
+      "price_cents": 4000,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bacon Jam Blue Cheese Burger",
+      "description": "All-natural, 21-day dry-aged beef, arugula, blue cheese, tomato, sweet onion, bacon onion jam, truffle aioli, potato bun. Served with crispy fries. GF bun available.",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Woodblock Burger",
+      "description": "All-natural, 21-day dry-aged beef, green leaf lettuce, cheddar, tomato, sweet onion, garlic-chili aioli, potato bun. Served with crispy fries. GF bun available.",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Impossible Burger",
+      "description": "Impossible patty, green leaf lettuce, cheddar, tomato, sweet onion, garlic-chili aioli, potato bun. Served with crispy fries. GF bun available.",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Spicy Chicken Sandwich",
+      "description": "Fried chicken thigh, arugula, pickled onion, tomato, green goddess & buffalo sauces, potato bun. Served with crispy fries. GF bun available.",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Fish & Chips",
+      "description": "Tempura batter haddock, French fries, greens + house tartar sauce",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "na",
+      "name": "Stingray",
+      "style": "Zero Proof / Non-Alcoholic (boozy option available)",
+      "glass_cents": 1100,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "The Indigo Updraft",
+      "style": "Zero Proof / Non-Alcoholic with N/A Gin (boozy option available)",
+      "glass_cents": 1100,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Super Sonic Gin Free Tonic",
+      "style": "Zero Proof / Non-Alcoholic",
+      "glass_cents": 800,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "A Better Buzz",
+      "style": "Zero Proof / Non-Alcoholic (boozy option available)",
+      "glass_cents": 800,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Boylan Creme Soda",
+      "style": "Soda",
+      "glass_cents": 600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Boylan Root Beer",
+      "style": "Soda",
+      "glass_cents": 600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Lemonade",
+      "style": "Soft Drink",
+      "glass_cents": 400,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Strawberry Lemonade",
+      "style": "Soft Drink",
+      "glass_cents": 500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Mexican Coke",
+      "style": "Soda",
+      "glass_cents": 600,
+      "bottle_cents": null,
+      "region": "Mexico",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Diet Coke",
+      "style": "Soda",
+      "glass_cents": 500,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Mexican Fanta",
+      "style": "Soda",
+      "glass_cents": 600,
+      "bottle_cents": null,
+      "region": "Mexico",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Mexican Sprite",
+      "style": "Soda",
+      "glass_cents": 600,
+      "bottle_cents": null,
+      "region": "Mexico",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Ginger Ale",
+      "style": "Soda",
+      "glass_cents": 400,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Iced Tea",
+      "style": "Soft Drink",
+      "glass_cents": 400,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Cafe Vita Queen City Roast Drip Coffee",
+      "style": "Hot Coffee",
+      "glass_cents": 350,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Cafe Vita Decaf Drip Coffee",
+      "style": "Hot Coffee",
+      "glass_cents": 350,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Hot Tea",
+      "style": "Hot Drink",
+      "glass_cents": 400,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Hot Chocolate",
+      "style": "Hot Drink",
+      "glass_cents": 600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Hot Apple Cider",
+      "style": "Hot Drink",
+      "glass_cents": 800,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    }
+  ]
+}

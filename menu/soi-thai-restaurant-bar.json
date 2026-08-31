@@ -1,0 +1,856 @@
+{
+  "restaurant": "SOI Thai Restaurant & Bar",
+  "neighborhood": "Kirkland",
+  "cuisine": "Thai",
+  "venue_format": "full-menu",
+  "menu_completeness": "full",
+  "source_url": "https://soi-kirkland.com/kirkland-bellevue-soi-thai-restaurant-and-bar-food-menu",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Full Thai restaurant menu captured including small bites, chef's specials, curries, soups, salads, BBQ plates, entrees, fried rice, noodles, vegan section, lunch specials, and desserts. Many entree/noodle/fried rice dishes have tiered protein pricing rather than a single price; base prices captured with price_note for upgrades. Beverage/drinks menu was not present in the raw text and was skipped.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Larb Tod / Thai-Ko-Ya-Ki",
+      "description": "Thai style pork meat balls, lime leaf, shallots, cucumber and lemongrass, deep fried and served with fresh ginger, peanut and spicy lime sauce.",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Crispy Spring Rolls",
+      "description": "Deep fried roll mix vegetable and spices wrapped in wonton wrapper and served with plum sauce. Vegetarian.",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Garden Roll with Tofu",
+      "description": "Fresh roll with fried tofu, lettuce, carrot, cucumber, cilantro, basil and noodle wrapped in rice wrapper served with peanut sauce and zesty Thai-style lime sauce. Vegetarian.",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Garden Roll with Prawn",
+      "description": "Fresh roll with prawn, lettuce, carrot, cucumber, cilantro, basil and noodle wrapped in rice wrapper served with peanut sauce and zesty Thai-style lime sauce.",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Crab Rangoon",
+      "description": "Crab meat and cream cheese wrapped in wonton wrapper, deep fried, and served with plum sauce.",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Spicy Curry Prawn",
+      "description": "Prawns in a coconut milk curry with shallot, galangal, lemongrass, lime leaf, shrimp paste, and garlic, served with rice cracker and fried basil on top.",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Bang Bang Calamari",
+      "description": "Golden crispy calamari served with house-made bang bang sauce.",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "SOI Pork Belly Bao Buns",
+      "description": "Flat steamed bread Asian inspired served with pork belly, green onion, cilantro, carrot, cucumber and house-made hoisin sauce.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "SOI Roasted Duck Bao Buns",
+      "description": "Flat steamed bread Asian inspired served with roasted duck, green onion, cilantro, carrot, cucumber and house-made hoisin sauce.",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Soi Thai Style Sausage",
+      "description": "House-made Northern style curry sausage stuffed with chili, shallot, lime leaf and lemongrass served with fresh ginger and Thai fresh chili.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Thai Style Pork Jerky",
+      "description": "Thai pork jerky marinated in soy sauce, garlic and palm sugar, deep fried and served with Thai sriracha sauce.",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Fried Tofu with Coconut",
+      "description": "Crispy golden tofu with panko crumb toasted in coconut flakes dipped with sweet Thai chili sauce and ground peanut.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Fried Pork Belly",
+      "description": "Fried marinated pork belly served with spicy tamarind sauce.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Corn Fritter",
+      "description": "Fritters made of crunchy sweet corn, lime leaf, curry paste, deep fried and served with sweet chili sauce.",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Duck Curry (Gang Dang Ped)",
+      "description": "Half roasted duck served with Thai-style red curry sauce, bell pepper, tomato, pineapple, and sweet basil. Served with jasmine or brown rice.",
+      "price_cents": 3200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chu-Chi Salmon",
+      "description": "Grilled wild-caught Alaska salmon in Panang curry sauce served with carrot, broccoli, and sweet basil. Served with jasmine or brown rice.",
+      "price_cents": 3000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Crispy Garlic Chicken",
+      "description": "Stir-fried crispy garlic chicken with SOI house-made sauce, sweet and spicy. Served with jasmine or brown rice.",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Spicy Duck Basil (Krao Pao Ped)",
+      "description": "Thai comfort food — Thai holy basil stir-fried with bell pepper, onion, mushroom, and Thai fresh chili. Served with jasmine or brown rice.",
+      "price_cents": 3200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Mixed Seafood Spicy Stir Fried (Pad-Cha-Ta-Lay)",
+      "description": "Mixed seafood stir-fried with red curry paste, peppercorn, onion, garlic, bell pepper, and sweet basil. Served with jasmine or brown rice.",
+      "price_cents": 3000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pork Belly Stir Fried with Chinese Broccoli (Ka-na-Moo-Krob)",
+      "description": "Stir-fried crispy pork belly with garlic, soybean paste, house-made brown sauce, a touch of fish sauce, and Chinese broccoli. Served with jasmine or brown rice.",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Crispy Salted Garlic",
+      "description": "Choice of crispy pork belly, fried tofu, or crispy chicken stir-fried with house-made crispy salted garlic sauce. Served with jasmine or brown rice.",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Red Curry",
+      "description": "Thai red curry paste in coconut milk with tender bamboo shoots, bell peppers and sweet basil. Served with jasmine or brown rice.",
+      "price_cents": 1900,
+      "price_note": "Base price $19 chicken/pork/vegetables/tofu; beef or prawn $25; seafood $27",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Panang Curry",
+      "description": "Panang curry paste with kaffir lime leaves and bell peppers in coconut milk. Served with jasmine or brown rice.",
+      "price_cents": 1900,
+      "price_note": "Base price $19 chicken/pork/vegetables/tofu; beef or prawn $25; seafood $27",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Yellow Curry",
+      "description": "Yellow curry with carrot, onions, bell peppers and roasted cashew nuts in coconut milk. Served with jasmine or brown rice.",
+      "price_cents": 1900,
+      "price_note": "Base price $19 chicken/pork/vegetables/tofu; beef or prawn $25; seafood $27",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chef's Special: Lamb Shank Massaman",
+      "description": "Thai dish featuring tender lamb, coconut milk, massaman curry paste, potatoes, peanuts, fried shallots, and pickled baby cucumber, served with pan-fried roti.",
+      "price_cents": 3200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Tom Yum Soup",
+      "description": "Thai traditional spicy lime lemongrass soup with kaffir lime leaf, galangal, lemongrass, fresh Thai chili, lime juice, mushroom, and tomato. Recommended with seafood.",
+      "price_cents": 1800,
+      "price_note": "Base price $18 chicken/vegetables/tofu; shrimp $20; seafood $25",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Tom Kha Soup",
+      "description": "SOI coconut milk soup with mushroom, lemongrass, lime leaf, and cilantro with fresh squeezed lime juice.",
+      "price_cents": 1800,
+      "price_note": "Base price $18 chicken/vegetables/tofu; shrimp $20; seafood $25",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Thai Papaya Salad (Som Tum Thai)",
+      "description": "Fresh crisp green papaya, garlic, carrot, tomato, green bean, and lime juice topped with peanut. Can be made Isarn style with salted crab and anchovy for $17.50.",
+      "price_cents": 1400,
+      "price_note": "Isarn style with salted crab and anchovy $17.50",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Waterfall Salmon",
+      "description": "Pan-fried Alaska salmon tossed with lime dressing, red onion, mint, and cilantro. Served with fresh lettuce and cucumber.",
+      "price_cents": 3100,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Waterfall Steak (Nam Tok Nua)",
+      "description": "Grilled Wagyu steak tossed in red onion, toasted rice powder, mint, and house-made lime dressing. Served with fresh lettuce and cucumber.",
+      "price_cents": 3600,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Crispy Rice Salad (Yum Nem Kaw Tord)",
+      "description": "Crispy rice salad with ground pork, peanuts, fresh ginger, onion, lime leaf, and cilantro, mixed with house-made lime dressing.",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Larb Salad (Chicken or Pork)",
+      "description": "Minced pork tossed in lime juice with red onion and toasted rice powder. Served with fresh lettuce and cucumber.",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Nice to MEAT you, SOI",
+      "description": "Wagyu steak USA 8 oz marinated in soy sauce, garlic, black pepper and lemongrass, grilled to perfection. Served with sticky rice.",
+      "price_cents": 3600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "SOI Chicken BBQ",
+      "description": "Chicken thigh marinated with SOI special sauce, garlic, cilantro roots, pepper, and curry powder. Served with sticky rice.",
+      "price_cents": 2500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "SOI Pork BBQ on Skewers",
+      "description": "Pork tenderloin marinated with SOI secret recipe sauce on skewers. Served with sticky rice.",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Cashew Nut Stir Fry",
+      "description": "Stir-fried with roasted cashew nut, broccoli, carrot, onion, bell pepper, and mushroom in sweet chili paste. Served with jasmine or brown rice.",
+      "price_cents": 1900,
+      "price_note": "Base price $19 chicken/pork/vegetables/tofu; pork belly or crispy chicken $23; beef or shrimp $25; seafood $27",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Thai Holy Basil (Pad Kra Pao)",
+      "description": "The most popular comfort rice dish — stir-fried with your choice of meat, fresh holy basil, onion, green bean, bell pepper and fresh Thai chili. Served with jasmine or brown rice.",
+      "price_cents": 1900,
+      "price_note": "Base price $19 chicken/pork/vegetables/tofu; pork belly or crispy chicken $23; beef or shrimp $25; seafood $27",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Eggplant Stir Fried",
+      "description": "Thai traditional stir-fried with oyster sauce, lightly deep-fried Chinese eggplant, bell pepper, and sweet basil. Served with jasmine or brown rice.",
+      "price_cents": 1900,
+      "price_note": "Base price $19 chicken/pork/vegetables/tofu; pork belly or crispy chicken $23; beef or shrimp $25; seafood $27",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Mixed Vegetable Stir Fried",
+      "description": "Mixed veggies — broccoli, cabbage, carrot, mushroom, green bean, and bell pepper stir-fried in house-made brown sauce topped with fried garlic. Served with jasmine or brown rice.",
+      "price_cents": 1900,
+      "price_note": "Base price $19 chicken/pork/vegetables/tofu; pork belly or crispy chicken $23; beef or shrimp $25; seafood $27",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Stir Fried Green Bean",
+      "description": "Fresh green bean stir-fried with onion, sweet basil in savory chili sauce. Served with jasmine or brown rice.",
+      "price_cents": 1900,
+      "price_note": "Base price $19 chicken/pork/vegetables/tofu; pork belly or crispy chicken $23; beef or shrimp $25; seafood $27",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Kra Pao Gai Kai Daw",
+      "description": "Stir-fried minced chicken with fresh holy basil and green beans, bell peppers, served with rice and topped with fried egg.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Kana Moo Krob",
+      "description": "Stir-fried Chinese broccoli in oyster sauce served with rice and crispy pork belly.",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lunch: Thai Holy Basil Stir-fried (Pad Kra Pao)",
+      "description": "Stir-fried with fresh holy basil and green beans, bell peppers, and fresh Thai chili. Served with fried egg on top, jasmine or brown rice, and a complimentary vegetable crispy spring roll (dine-in only).",
+      "price_cents": 1500,
+      "price_note": "Lunch special. Pork belly or crispy chicken +$3; beef or shrimp +$4; seafood +$6",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lunch: Crispy Salted Garlic Stir-fried (Pad Prik Glur)",
+      "description": "Choice of crispy pork belly, fried tofu, or crispy chicken. Stir-fried in Thai-style house-made garlic sauce topped with crispy basil and fried egg. Served with jasmine or brown rice and a complimentary vegetable crispy spring roll (dine-in only).",
+      "price_cents": 1500,
+      "price_note": "Lunch special. Pork belly or crispy chicken +$3; beef or shrimp +$4; seafood +$6",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lunch: Emerald Green Beans Stir-fried (Pad Prik Khing)",
+      "description": "Red curry paste stir-fried with fresh green beans, served with fried egg on top, jasmine or brown rice, and a complimentary vegetable crispy spring roll (dine-in only).",
+      "price_cents": 1500,
+      "price_note": "Lunch special. Pork belly or crispy chicken +$3; beef or shrimp +$4; seafood +$6",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lunch: Red Curry Lunch Box",
+      "description": "Thai-style red curry with herbs cooked in coconut milk, bamboo shoots, bell peppers, and sweet basil. Served with jasmine or brown rice and a complimentary vegetable crispy spring roll (dine-in only).",
+      "price_cents": 1500,
+      "price_note": "Lunch special. Pork belly or crispy chicken +$3; beef or shrimp +$4; seafood +$6",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lunch: Panang Curry Lunch Box",
+      "description": "Panang curry paste with kaffir lime leaves, bell pepper and sweet basil. Served with jasmine or brown rice and a complimentary vegetable crispy spring roll (dine-in only).",
+      "price_cents": 1500,
+      "price_note": "Lunch special. Pork belly or crispy chicken +$3; beef or shrimp +$4; seafood +$6",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lunch: Yellow Curry Lunch Box",
+      "description": "Yellow curry with carrot, onion, bell pepper, and roasted cashew nut. Served with jasmine or brown rice and a complimentary vegetable crispy spring roll (dine-in only).",
+      "price_cents": 1500,
+      "price_note": "Lunch special. Pork belly or crispy chicken +$3; beef or shrimp +$4; seafood +$6",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Thai Fried Rice",
+      "description": "Thai jasmine rice stir-fried with egg, onions, peas, carrot, and tomatoes in a blend of garlic, soy sauce, and oyster sauce.",
+      "price_cents": 1900,
+      "price_note": "Base price $19 chicken/pork/vegetables/tofu; pork belly or crispy chicken $23; shrimp or beef $25; seafood $27",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tom Yum Fried Rice",
+      "description": "Thai jasmine rice stir-fried with lemongrass, mushroom, egg, lime leaf, galangal, cilantro, chili paste, and lime, topped with cilantro.",
+      "price_cents": 1900,
+      "price_note": "Base price $19 chicken/pork/vegetables/tofu; pork belly or crispy chicken $23; shrimp or beef $25; seafood $27",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Thai Spicy Basil Fried Rice",
+      "description": "Thai spicy basil stir-fried with jasmine rice, broccoli, onions, fresh Thai chili, bell pepper, green bean, and sweet basil.",
+      "price_cents": 1900,
+      "price_note": "Base price $19 chicken/pork/vegetables/tofu; pork belly or crispy chicken $23; shrimp or beef $25; seafood $27",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Crab Fried Rice",
+      "description": "Thai-style jasmine rice stir-fried with egg, onion, peas, carrot, and tomatoes in a blend of garlic, soy sauce and oyster sauce with crab meat.",
+      "price_cents": 3000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pineapple Fried Rice",
+      "description": "Thai-style jasmine rice stir-fried with egg, chicken sausage, onion, cashew nuts, pineapple, raisin in a blend of garlic soy sauce and yellow curry powder with chicken and shrimp (or veggies and tofu).",
+      "price_cents": 2800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "V-Crispy Coconut Tofu",
+      "description": "Crispy golden tofu with panko crumb toasted in coconut flakes dipped with sweet Thai chili sauce.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "V-Red Curry / Tofu Veggies",
+      "description": "Red curry with coconut milk, broccoli, carrot, cabbage, bamboo shoot, bell pepper, and sweet basil.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "V-Tom Yum Tofu Veggies",
+      "description": "Thai traditional hot and sour soup with kaffir lime leaf, galangal, lemongrass, fresh Thai chili, lime juice, mushroom, and tomato with mixed veggies and tofu.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "V-Mixed Veggies / Tofu Stir Fried",
+      "description": "Assorted veggies stir-fried in house special vegan sauce served with rice on the side.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "V-Eggplant Stir Fried with Tofu Veggies",
+      "description": "Thai traditional stir-fried with house-made vegan sauce, lightly deep-fried Chinese eggplant, bell pepper, and sweet basil.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "V-Glass Noodle with Mushroom and Veggie",
+      "description": "Stir-fried glass noodles with mixed veggies and mushrooms in house-made vegan sauce.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN",
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pad Thai",
+      "description": "Classic thin rice noodles stir-fried with egg, homemade tamarind sauce, green onion, bean sprouts with lime, and ground peanut on the side.",
+      "price_cents": 1900,
+      "price_note": "Base price $19 chicken/pork/vegetables/tofu; pork belly or crispy chicken $23; beef or shrimp $25; seafood $27",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Drunken Noodle (Pad Kee Mao)",
+      "description": "Fresh wide rice noodles stir-fried with egg, broccoli, mushroom, bell pepper, tomato, and onion in oyster sauce with a hint of sweet basil and Thai chili.",
+      "price_cents": 1900,
+      "price_note": "Base price $19 chicken/pork/vegetables/tofu; pork belly or crispy chicken $23; beef or shrimp $25; seafood $27",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pad See Eiw",
+      "description": "Fresh wide rice noodles stir-fried with Chinese broccoli, carrot, and sweet black soy sauce.",
+      "price_cents": 1900,
+      "price_note": "Base price $19 chicken/pork/vegetables/tofu; pork belly or crispy chicken $23; beef or shrimp $25; seafood $27",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Rad Nah Noodle",
+      "description": "Wide rice noodle drenched in a tasty brown soybean gravy with Chinese broccoli, carrot, and mushroom.",
+      "price_cents": 1900,
+      "price_note": "Base price $19 chicken/pork/vegetables/tofu; pork belly or crispy chicken $23; beef or shrimp $25; seafood $27",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Khao Soi Noodle Soup",
+      "description": "Northern-style curry noodle soup with egg noodles in coconut milk curry of cumin powder, turmeric, shallot, lemongrass, topped with bean sprout, pickle cabbage, cilantro, green onion, and crispy egg noodles.",
+      "price_cents": 2100,
+      "price_note": "Chicken or tofu $21; shrimp $23; seafood $25",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Boat Noodle Pork",
+      "description": "Thai-style noodle dish with strong flavor and Thai spices served with pork slices and pork balls, bean sprouts, Chinese broccoli, cilantro, onion, and fried garlic.",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tom Yum Noodle Soup",
+      "description": "Thai-style noodle dish with spicy and sour flavor, minced chicken, crispy pork belly, lemongrass, bean sprout, green onion, spinach, cilantro, and fried wonton on top.",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Monthly Special: Emerald Duck Pad Thai",
+      "description": "Classic Pad Thai topped with crispy, golden-brown duck, adding rich flavor and crunch to the traditional noodle dish.",
+      "price_cents": 3200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Thai Donut with Custard",
+      "description": "Thai-style fried donuts served with custard.",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Fried Banana & Ice Cream",
+      "description": "Fried banana served with ice cream.",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Black Rice Pudding",
+      "description": "Thai black rice pudding.",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Mango with Sticky Rice",
+      "description": "Seasonal mango served with sweet sticky rice.",
+      "price_cents": 1300,
+      "price_note": "Seasonal availability",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

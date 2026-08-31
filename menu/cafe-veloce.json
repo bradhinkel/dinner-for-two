@@ -1,0 +1,283 @@
+{
+  "restaurant": "Cafe Veloce",
+  "neighborhood": "Kirkland",
+  "cuisine": "Italian",
+  "venue_format": "full-menu",
+  "menu_completeness": "partial",
+  "source_url": "https://cafeveloce.hrpos.heartland.us/menu",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "unknown",
+  "extraction_method": "html (rendered)",
+  "notes": "Online pickup menu captured; only one pasta dish and one pizza dish appear (likely partial online listing vs. full in-restaurant menu). Bottle wine list is minimal (one featured wine to-go). Pricing shown reflects online ordering prices, some items listed with 'for Half' portion notes.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Garlic Cheese Bread",
+      "description": "Italian bread with garlic-herb butter, melted provolone cheese, and a side of marinara.",
+      "price_cents": 600,
+      "price_note": "for Half",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Pesto Olive Cheese Bread",
+      "description": "Italian bread with a basil pesto spread, kalamata olives and melted fontina & romano cheeses. Served with a side of marinara.",
+      "price_cents": 700,
+      "price_note": "for Half",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Caprese",
+      "description": "Sliced mozzarella, basil leaves and roma tomatoes drizzled with extra virgin olive oil and topped with herbs, served with balsamic vinegar.",
+      "price_cents": 700,
+      "price_note": "for Half",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Olive Bruschetta",
+      "description": "Toasted Italian bread with a garlic, red-pepper flake and olive oil base, with diced roma & sun-dried tomatoes, pepperoncini, green peppers, a variety of olives, romano and fontina cheese, basil & herbs.",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Scallops Beurre Blanc",
+      "description": "Sea scallops sautéed in a white wine cream sauce with capers, served with sliced tomatoes and toasted bread for dipping.",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Veloce Signature Meatballs",
+      "description": "Homemade meatballs served with marinara and a topping of parmesan cheese. Contains beef and pork.",
+      "price_cents": 600,
+      "price_note": "for 3 Meatballs",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Gorgonzola Meatballs",
+      "description": "Five smaller gorgonzola-filled meatballs in a red wine-marinara sauce, served with toasted bread for dipping. Contains beef and pork.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Minestrone Soup",
+      "description": "Traditional Italian Minestrone soup with chicken, beef, and pork broth, with vegetables and herbs, garnished with romano cheese and fresh basil. Contains gluten.",
+      "price_cents": 500,
+      "price_note": "for Cup",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Caesar Salad",
+      "description": "Romaine and croutons, tossed to order with homemade zesty anchovy, parmesan and garlic Caesar dressing, topped with parmesan cheese.",
+      "price_cents": 800,
+      "price_note": "for Half",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Vinaigrette Salad",
+      "description": "Romaine, sliced tomato, olives, red onions, and artichoke hearts with homemade Italian balsamic vinaigrette dressing and parmesan cheese.",
+      "price_cents": 800,
+      "price_note": "for Half",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Athena Salad",
+      "description": "Romaine with sliced tomato, kalamata olives, red onions and feta, with herbs, pepperoncini and homemade balsamic vinaigrette dressing.",
+      "price_cents": 800,
+      "price_note": "for Half",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Capri Salad",
+      "description": "Mixed greens with walnuts, goat cheese and creamy lemon-poppyseed dressing.",
+      "price_cents": 800,
+      "price_note": "for Half",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Antipasto Chop Salad",
+      "description": "Chopped ham, salami, red onion, a variety of olives, and artichoke on shredded romaine hearts with a lemon balsamic vinaigrette dressing, topped with provolone, parmesan and tomatoes.",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Chicken Pasta Salad",
+      "description": "Sautéed chicken, bowtie pasta, sun-dried tomatoes, croutons & walnuts on a bed of romaine, topped with parmesan and house vinaigrette dressing.",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Shrimp & 'Shroom Salad",
+      "description": "Sautéed shrimp and mushrooms in signature scampi oil with sun-dried tomatoes on a bed of mixed greens with creamy lemon-poppyseed dressing and shredded parmesan cheese.",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Barbecue Italiano Pasta",
+      "description": "Penne pasta with sauteed chicken, red and green peppers, garlic, red onions, Italian barbeque sauce, topped with gouda and provolone, green onions and cilantro.",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Barbecue Italiano Pizza",
+      "description": "Sauteed chicken, peppers, garlic, red onions, Italian barbecue sauce, with gouda and provolone cheeses, green onions and cilantro.",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Veloce Signature Meatballs (A La Carte)",
+      "description": "Homemade meatballs served with marinara and a topping of parmesan cheese. Contains beef and pork.",
+      "price_cents": 600,
+      "price_note": "for 3 Meatballs",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Kids Cheese Pizza",
+      "description": "7 inch pizza with sauce and mozzarella cheese.",
+      "price_cents": 800,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Tiramisu",
+      "description": "Delicate espresso drenched cake layers enhanced with mascarpone cheese mousse, topped with cocoa sugar and a drizzle of chocolate syrup.",
+      "price_cents": 700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "na",
+      "name": "San Pellegrino Aranciata Rossa",
+      "style": "Sparkling blood orange beverage",
+      "glass_cents": 400,
+      "bottle_cents": null,
+      "region": "Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Peroni 0.0 Non Alcoholic",
+      "style": "Non-alcoholic lager",
+      "glass_cents": null,
+      "bottle_cents": 700,
+      "region": "Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Orin Swift 8 Years in the Desert",
+      "style": "Red blend — Zinfandel, Petite Sirah, Syrah",
+      "glass_cents": null,
+      "bottle_cents": 3000,
+      "region": "Saint Helena, CA",
+      "vintage": "2023",
+      "flavor_tags": []
+    }
+  ]
+}

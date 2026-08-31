@@ -1,0 +1,353 @@
+{
+  "restaurant": "Volterra",
+  "neighborhood": "Kirkland",
+  "cuisine": "Italian",
+  "venue_format": "full-menu",
+  "menu_completeness": "partial",
+  "source_url": "https://volterrakirkland.com/menus/dinner-menu/",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Full dinner menu captured as of February 5, 2026; wine list referenced but not included in raw text — beverage section left empty. Dietary tags mapped from menu legend: GF=Gluten Free, **=Can be GF, V=Vegetarian, Ve=Can be Vegan, SS=GF option (spaghetti squash sub).",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Polenta and Wild Mushrooms",
+      "description": "Fontina-filled polenta custard topped with a truffle scented wild mushroom, Marsala and demi-glaze sauce.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Fried Tomatoes",
+      "description": "Fried tomatoes with fresh mozzarella, basil pesto aioli, balsamic reduction and crispy fried onions.",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Bruschetta",
+      "description": "Toasted slices of Tuscan bread topped with smoked mozzarella, roasted grape tomatoes, fresh basil, kalamata olives and garlic, drizzled with balsamic reduction.",
+      "price_cents": 1500,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Cured Meats and Cheese",
+      "description": "A selection of cured meats, truffle cheese, pecorino Toscano, bagna cauda and toasted Tuscan bread.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Fried Cauliflower",
+      "description": "Lightly breaded and fried cauliflower served on a spicy tomato cream sauce and topped with grated grana and chives.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Clams and Sausage",
+      "description": "Manila clams and spicy Italian sausage steamed in a spicy tomato sauce; served with roasted garlic bruschetta.",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Lamb Meatballs",
+      "description": "House made lamb meatballs with roasted spaghetti squash and goat cheese cream; topped with Calabrian chilies and Sicilian green olive relish.",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Pan Seared Salmon Cakes",
+      "description": "Sockeye salmon cakes seared and served on fresh fennel, red onion, arugula, and grape tomato salad with mustard aioli and chives.",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Appetizer Orders of Pasta or Risotto",
+      "description": "Smaller portions of any of the pasta or risotto dishes.",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tagliatelle Bolognese",
+      "description": "House made organic egg pasta tossed with the classic meat sauce made with aromatic vegetables, pork, and natural beef; topped with fresh grated grana.",
+      "price_cents": 3800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Spaghettini Puttanesca",
+      "description": "Barilla pasta tossed with garlic, capers, kalamata olives, red chili flakes and fresh basil in a plum tomato sauce; drizzled with extra virgin olive oil.",
+      "price_cents": 3000,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Roasted Eggplant Pouches",
+      "description": "House made organic egg pasta filled with roasted eggplant, ricotta salata, roasted garlic, and basil in a spicy tomato ragu; topped with baby arugula and Pecorino Romano.",
+      "price_cents": 3400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Fettuccine with Pesto Sauce",
+      "description": "House made egg pasta tossed with wild mushrooms, English peas, fresh tomatoes and spinach in a pesto cream sauce; topped with grated grana.",
+      "price_cents": 3400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pork Jowls and Wild Mushrooms",
+      "description": "House made organic egg pasta tossed with smoked pork jowls, wild and locally cultivated mushrooms, truffle butter and grated grana.",
+      "price_cents": 3500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Linguine with White Clam Sauce",
+      "description": "Linguine tossed with Manila clams, garlic, white wine, parsley, anchovies, red chili flakes and butter.",
+      "price_cents": 3500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Dungeness Crab Ravioli",
+      "description": "House made organic egg pasta filled with Dungeness crab, chives and Mascarpone in a light tomato cream.",
+      "price_cents": 3600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "House Salad",
+      "description": "Baby arugula, shaved fennel and Parmigiano Reggiano tossed in Chianti vinaigrette and sprinkled with fresh chives.",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [
+        "GF",
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Caesar Salad",
+      "description": "Crispy romaine hearts tossed in traditional Caesar dressing and topped with croutons and shaved Parmigiano Reggiano.",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Roasted Beet and Arugula Salad",
+      "description": "Roasted organic beets, baby arugula, and toasted walnuts tossed in vinaigrette and topped with aged Asiago cheese.",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [
+        "GF",
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Wedge Salad",
+      "description": "Iceberg lettuce, Gorgonzola crumbles, grape tomatoes, red onions, bacon bits, Gorgonzola dressing and chives.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Strawberry Salad",
+      "description": "Strawberries, red onions, arugula, and fresh basil tossed in a honey vinaigrette, topped with toasted hazelnuts and Manchego cheese, and finished with a balsamic reduction.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [
+        "GF",
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Wild Boar Tenderloin with Gorgonzola Sauce",
+      "description": "Roasted wild boar tenderloin with a Crème de Cassis, Gorgonzola and mustard sauce; served with seasonal vegetables and Yukon Gold potatoes roasted in duck fat with fresh rosemary.",
+      "price_cents": 4200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Grilled Salmon",
+      "description": "Served with Manila clams, shallots, basil pesto, mashed potatoes and sauteed spinach.",
+      "price_cents": 4500,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Crispy Herb Chicken",
+      "description": "Organic half chicken marinated in fresh herbs and seared to a crispy golden brown; served with mashed potatoes and seasonal vegetables. Cook time 25 minutes.",
+      "price_cents": 3600,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Sautéed Jumbo Prawns",
+      "description": "Jumbo gulf prawns sautéed with garlic, fresh tomatoes, basil, Calabrian chilies, white wine, lemon juice and butter; served on black rice with kalamata olives and sauteed spinach.",
+      "price_cents": 3600,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lobster and Shrimp Risotto",
+      "description": "Carnaroli rice simmered with diced shrimp, red bell peppers, green onions and lobster sauce; topped with a 6 oz. baked lobster tail.",
+      "price_cents": 4700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Braised Lamb Shank",
+      "description": "Braised lamb shank with onion, celery, sangiovese wine, demi glaze and chicken broth; served with creamy polenta and seasonal vegetables.",
+      "price_cents": 4200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Grilled Beef Tenderloin",
+      "description": "7 oz beef tenderloin grilled and topped with wild mushrooms and truffle butter. Served with mashed potatoes and grilled asparagus. Add baked lobster tail +$25.",
+      "price_cents": 4900,
+      "price_note": "Add baked lobster tail +$25",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

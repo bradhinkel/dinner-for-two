@@ -1,0 +1,49 @@
+{
+  "restaurant": "Takai by Kashiba",
+  "neighborhood": "Bellevue",
+  "cuisine": "Sushi",
+  "venue_format": "counter",
+  "menu_completeness": "partial",
+  "source_url": "https://www.exploretock.com/takai-by-kashiba-bellevue",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Takeaway/pickup program only captured via Tock booking page; three prepaid box packages listed with prices. Descriptions are truncated. No dine-in à la carte menu, beverages, or full omakase course list visible. Limit 20 per day per item.",
+  "dishes": [
+    {
+      "course_type": "plate",
+      "name": "Deluxe Omakase Dinner Box",
+      "description": "Curated by Chef Jun; filled with premium nigiri sushi, sashimi, chirashi, and seasonal sides. No substitutions or allergy accommodations.",
+      "price_cents": 10008,
+      "price_note": "$100.00 + $0.08 bag fee",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Toro Lover's Mini Box",
+      "description": "A medley of melt-in-your-mouth toro over shredded egg and premium sushi rice; description truncated.",
+      "price_cents": 4500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Executive Lunch Bento Box",
+      "description": "Takai by Kashiba's exclusive lunch box with premium slices of fish on a bed of Takai's special sushi rice; description truncated.",
+      "price_cents": 4500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

@@ -1,0 +1,470 @@
+{
+  "restaurant": "Matts' Rotisserie & Oyster Lounge",
+  "neighborhood": "Redmond",
+  "cuisine": "Steak house",
+  "venue_format": "full-menu",
+  "menu_completeness": "partial",
+  "source_url": "https://www.mattsrotisserie.com/menu/dinner/",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Dinner menu captured including August features, shareables, salad entrees, starters, and house specialties. No beverage list present in raw text; oysters priced per piece. Menu notes most items are GF or can be made GF but does not mark individual items explicitly.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Burrata & Peach",
+      "description": "Rustic basil pesto, balsamic glaze & olive oil, pistachios, toasted crostini.",
+      "price_cents": 1900,
+      "price_note": "August Feature",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Summer Soba & Peach Salad",
+      "description": "Chilled soba noodles, cabbage, cucumber, carrot, pepper, peanuts, sesame ginger vinaigrette.",
+      "price_cents": 2400,
+      "price_note": "August Feature",
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Roasted Corn & Chicken Rigatoni",
+      "description": "Corn cream sauce, caramelized onions, tomatoes, garlic toast crumble, cotija, chili flakes.",
+      "price_cents": 2600,
+      "price_note": "August Feature",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pan Seared Wild Alaskan Halibut",
+      "description": "Mashed potatoes, cherry tomatoes, sweet corn, snap peas, garlic, lemon vinaigrette.",
+      "price_cents": 4900,
+      "price_note": "August Feature",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Fresh Shucked Oysters",
+      "description": "All raw oysters are shucked on the half shell to order in our oyster lounge.",
+      "price_cents": 400,
+      "price_note": "Price per oyster",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Grilled Flatiron Steak Bites",
+      "description": "Frizzled onions, port demi, gorgonzola & grilled ciabatta bread.",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Garlic Truffle Fries",
+      "description": "Haystack fries, parmesan, rosemary, truffle salt, garlic aioli.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Flash Fried Calamari",
+      "description": "Mama Lil sweet peppers, lemon-garlic aioli.",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Hot Dungeness Crab & Artichoke Dip",
+      "description": "Cream cheese, rosemary crackers.",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Cambozola Flatbread",
+      "description": "White truffle oil, cambozola cheese, honey roasted garlic, balsamic reduction.",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Pan Roasted Manila Clams",
+      "description": "White wine, lemon, capers, tomato, basil, house-made bread.",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Buffalo Wings",
+      "description": "Drums & flappers, bleu cheese dressing & celery.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Prawn & Avocado Pizza",
+      "description": "Pico de gallo, lime crema, mozzarella, chili oil.",
+      "price_cents": 1700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Housemade Artisan Rolls",
+      "description": "Freshly baked to order, five pull apart rolls, whipped butter.",
+      "price_cents": 900,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Crispy Fried Oysters",
+      "description": "Chipotle seasoned PNW oysters, house-made ranch.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Rotisserie Chicken Salad",
+      "description": "Mixed greens & iceberg, roma tomatoes, bleu cheese, golden raisins, smoked almonds, house-made croutons & basil vinaigrette.",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Grilled Flatiron Steak Salad",
+      "description": "Mixed greens & romaine, frizzled onions, cherry tomatoes, bleu cheese crumbles, roasted corn, croutons, bleu cheese dressing & basil vinaigrette.",
+      "price_cents": 3100,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Matts' Buddha Bowl",
+      "description": "Brown quinoa, persian cucumbers, pickled red onions, carrots, purple cabbage, avocado, tomatoes, goat cheese, spinach, garlic confit, cilantro, harissa lemon vinaigrette.",
+      "price_cents": 2500,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Sesame Seared Ahi Salad",
+      "description": "Napa cabbage slaw, soy sauce, rice wine-sesame vinaigrette, ginger & wasabi sauce.",
+      "price_cents": 2500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Seafood Chowder",
+      "description": "Halibut & salmon in a creamy vegetable & port infused Dungeness crab stock.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Caesar Salad",
+      "description": "Shaved parmesan, lemon, house-made croutons & caesar dressing.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "The Wedge",
+      "description": "Iceberg lettuce, cherry tomatoes, peppered bacon, Walla Walla sweet onion, house-made bleu cheese dressing.",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Rotisserie Prime Rib (10 oz)",
+      "description": "Applewood fired rotisserie slow roasted for 8 hours. Served with Yukon gold mashed potatoes, seasonal vegetable, horseradish cream sauce, au jus.",
+      "price_cents": 4500,
+      "price_note": "Available daily at 4pm, while quantities last",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Rotisserie Prime Rib (14 oz)",
+      "description": "Applewood fired rotisserie slow roasted for 8 hours. Served with Yukon gold mashed potatoes, seasonal vegetable, horseradish cream sauce, au jus.",
+      "price_cents": 5500,
+      "price_note": "Available daily at 4pm, while quantities last",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Rotisserie Salt & Pepper Half Chicken",
+      "description": "Yukon gold mashed potatoes, seasonal vegetables, herb jus.",
+      "price_cents": 3200,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Beef Short Rib Stroganoff",
+      "description": "Port-braised short rib, onions & crimini mushrooms, egg noodles, sour cream, chives.",
+      "price_cents": 3200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pan Seared Fresh Scallop Risotto",
+      "description": "Pan seared, bacon, thyme, seasonal vegetables, balsamic reduction, goat cheese.",
+      "price_cents": 5200,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Rustic Trattoria Eggplant",
+      "description": "Red pepper coulis, pistachio pesto, arugula salad, creamy burrata, parmesan.",
+      "price_cents": 2100,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Grilled Halibut Tacos",
+      "description": "Chipotle slaw, pineapple salsa, guacamole, tomatillo pico de gallo, two wood-fired corn tortillas.",
+      "price_cents": 2700,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Rotisserie Prime Rib Tacos",
+      "description": "Chipotle slaw, guacamole, tomatillo pico, pickled red onion, wood-fired corn tortillas.",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Halibut & Chips",
+      "description": "Beer battered 6 oz halibut filet, haystack fries, tartar sauce, lemon.",
+      "price_cents": 2800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Matt's Killer Burger",
+      "description": "Lettuce, tomato, onion, BBQ sauce, dijon mayo, Tillamook cheddar, haystack fries.",
+      "price_cents": 2300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Rotisserie Prime Rib Dip",
+      "description": "Slow-roasted rotisserie prime rib, caramelized onions, swiss cheese, horseradish mayo, French Bakery baguette, au jus.",
+      "price_cents": 2900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Applewood Grilled Steak Frites",
+      "description": "Sliced flatiron, port demi, haystack fries.",
+      "price_cents": 3500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "10 oz Prime Filet Mignon",
+      "description": "Black truffle butter, crispy herb baby Yukon potatoes, seasonal vegetables, waffle cut chips.",
+      "price_cents": 6800,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "NW Classic King Salmon",
+      "description": "Yukon gold mashed potatoes, seasonal vegetables, lemon beurre blanc.",
+      "price_cents": 4100,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Matts' Meatloaf",
+      "description": "House-made bacon-wrapped, shallot jus, seasonal vegetables, Yukon gold smashers.",
+      "price_cents": 2700,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Garden Penne Pasta",
+      "description": "Mushrooms, seasonal vegetables, tomatoes, garlic, spinach, choice of cream sauce or marinara.",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}

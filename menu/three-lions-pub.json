@@ -1,0 +1,104 @@
+{
+  "restaurant": "Three Lions Pub",
+  "neighborhood": "Redmond",
+  "cuisine": "Pub",
+  "venue_format": "full-menu",
+  "menu_completeness": "partial",
+  "source_url": "https://thethreelionspubwa.com/",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "unknown",
+  "extraction_method": "image (vision OCR)",
+  "notes": "Source material consists entirely of food photography with no text-based menu; dishes were identified visually from plated items. No prices, dietary labels, or written descriptions are available. One image is a blank white logo placeholder and was ignored.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Smoked Salmon Plate",
+      "description": "Generous slices of smoked salmon topped with capers and diced red onion, served with cream cheese and an assortment of crackers",
+      "price_cents": null,
+      "price_note": "Price not shown",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Ploughman's Board",
+      "description": "British-style ploughman's platter with pork pie, crusty roll, cheese wedge, grapes, sliced apple, mixed greens with goat cheese, and chutney",
+      "price_cents": null,
+      "price_note": "Price not shown",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Grilled Salmon Salad",
+      "description": "Grilled salmon fillet served over mixed greens with tomato and a creamy dressing",
+      "price_cents": null,
+      "price_note": "Price not shown",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bangers and Mash",
+      "description": "Grilled sausages over creamy mashed potatoes with garden peas and rich brown gravy",
+      "price_cents": null,
+      "price_note": "Price not shown",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Parmesan Garlic Chicken Wings",
+      "description": "Crispy fried chicken wings dusted with parmesan and herbs, served with carrot sticks and a dipping sauce",
+      "price_cents": null,
+      "price_note": "Price not shown",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pub Burger",
+      "description": "Double-stacked burger with cheese, bacon, and onion ring on a brioche bun, served with seasoned fries",
+      "price_cents": null,
+      "price_note": "Price not shown",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Chicken Wings (Buffalo-style)",
+      "description": "Crispy fried chicken wings served in a checkered basket with a dipping sauce, visible in background of burger photo",
+      "price_cents": null,
+      "price_note": "Price not shown",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "beer",
+      "name": "Guinness",
+      "style": "Irish Dry Stout",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": "Ireland",
+      "vintage": null,
+      "flavor_tags": []
+    }
+  ]
+}

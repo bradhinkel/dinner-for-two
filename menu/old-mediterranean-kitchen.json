@@ -1,0 +1,710 @@
+{
+  "restaurant": "Old Mediterranean Kitchen",
+  "neighborhood": "Bellevue",
+  "cuisine": "Mediterranean",
+  "venue_format": "full-menu",
+  "menu_completeness": "full",
+  "source_url": "https://oldmediterraneankitchen.com/dinner-menu/",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "static",
+  "extraction_method": "html (rendered)",
+  "notes": "Dinner menu captured in full including signature dishes, shawarma/pasta, kabobs, vegan dishes, appetizers, and beer & wine list. The '(H)' tag appears throughout but is not defined on the menu; dietary_tags not applied as meaning is unclear. Soup of the Day description appears to have column bleed ('Ricotta, goat cheese, beetroot and datterini') likely from an unrelated source.",
+  "dishes": [
+    {
+      "course_type": "entree",
+      "name": "Uncle Toby's Chicken Wings",
+      "description": "Charbroiled marinated chicken wings served crispy and drizzled with garlic sauce. Accompanied with hummus.",
+      "price_cents": 2695,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Stefani's Spicy Salmon",
+      "description": "Salmon fillet marinated in fresh ginger, basil and cayenne, charbroiled to perfection, served with tahini & garlic sauce, garnished with pine nuts & basil. Accompanied with hummus.",
+      "price_cents": 3395,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Escallapines de Chef",
+      "description": "Old-fashioned French dish; charbroiled medallions of top sirloin served with sautéed vegetables in the Chef's special tomato basil sauce, drizzled with garlic sauce. Accompanied with hummus.",
+      "price_cents": 2895,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lamb Couscous",
+      "description": "Famous North African dish. Two tender lamb shanks served with onion, carrot, zucchini and potato, paired with semolina couscous.",
+      "price_cents": 3595,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Seafood Couscous",
+      "description": "Sautéed prawns, scallops and calamari cooked with broccoli, carrots, celery, zucchini and onions tossed with homemade spicy tomato basil sauce, served on a bed of semolina couscous.",
+      "price_cents": 3395,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lovers Sydon Prawns",
+      "description": "Charbroiled jumbo tiger prawns marinated in garlic, lemon juice, herbs and spices, served with sautéed vegetables, garnished with garlic sauce & basil.",
+      "price_cents": 2895,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Shawarma",
+      "description": "Marinated strips of chicken breast in red wine vinegar, spices and garlic. Grilled with onions, peppers, red cabbage and tomatoes, served with garlic sauce.",
+      "price_cents": 2395,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Beef Shawarma",
+      "description": "Beef strips marinated in red wine vinegar, spices and garlic, grilled with onions, tomatoes, peppers and red cabbage, served with tahini sauce.",
+      "price_cents": 2595,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lamb Shawarma",
+      "description": "Marinated lamb in a mixture of Mediterranean spices cooked with onions, peppers, red cabbage and tomatoes, served with tahini sauce.",
+      "price_cents": 2895,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Noodle",
+      "description": "Marinated strips of chicken breast grilled with vegetables in a tomato basil sauce, paired with linguine noodles and drizzled with garlic sauce.",
+      "price_cents": 2495,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Beef Noodle",
+      "description": "Marinated strips of top sirloin beef grilled with vegetables in a tomato basil sauce, paired with linguine noodles and drizzled with garlic sauce.",
+      "price_cents": 2695,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Kafta Kabob",
+      "description": "Three sizzling skewers of extra lean ground meat mixed with parsley, onions and spices, charbroiled with tomatoes and onions. Accompanied with hummus.",
+      "price_cents": 2295,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Shish Tawook",
+      "description": "Charbroiled chicken breast tenderloins marinated in garlic, lemon juice, herbs and spices. Accompanied with hummus.",
+      "price_cents": 2495,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lamb Shish Kabob",
+      "description": "Marinated lamb charbroiled to perfection with grilled onions and tomatoes. Accompanied with hummus.",
+      "price_cents": 2895,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Combination Kabob",
+      "description": "Kafta Kabob, Shish Tawook and Lamb Kabob charbroiled with tomatoes and onions. Accompanied with hummus.",
+      "price_cents": 2895,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Beef Shish Kabob",
+      "description": "Marinated top sirloin charbroiled to perfection with grilled onions and tomatoes. Accompanied with hummus.",
+      "price_cents": 2895,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Dajaj Mishwi",
+      "description": "Charbroiled boneless, skinless chicken thighs marinated in spices, served with house garlic sauce.",
+      "price_cents": 2195,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Algerian Chicken",
+      "description": "Charbroiled chicken breast filets topped with sautéed vegetables in a special tomato basil sauce, drizzled with garlic sauce, garnished with basil. Hummus not included.",
+      "price_cents": 2295,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Spanakopita",
+      "description": "Spinach pie stuffed with melted feta, served over rice, garnished with feta and garlic sauce. Accompanied with hummus. (Not vegan)",
+      "price_cents": 2195,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Falafel",
+      "description": "Ground garbanzo beans mixed with parsley, onions, garlic and spices, deep-fried and served on a bed of lettuce with cucumbers and tomatoes, topped with tahini sauce. Rice available upon request.",
+      "price_cents": 2195,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Veggie Couscous",
+      "description": "Sautéed broccoli, onions, celery, zucchini, tomatoes and carrots with Chef's spicy tomato basil sauce, garnished with garlic sauce and served on a bed of semolina couscous.",
+      "price_cents": 2295,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Gardener's Veggie Shawarma",
+      "description": "Grilled bell peppers, onions, red cabbage and tomatoes, served over saffron rice and garnished with garlic and tahini sauce.",
+      "price_cents": 2195,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Fool Moudamas",
+      "description": "A vegetarian delight packed with protein. Mashed fava beans, diced tomato & basil, drizzled with garlic sauce. Served with rice & pita chips.",
+      "price_cents": 2095,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Grape Leaves",
+      "description": "Stuffed with rice, cooked with Mediterranean spices and garnished with garlic sauce and basil. Accompanied with hummus.",
+      "price_cents": 2095,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Fatoush",
+      "description": "Famous Lebanese salad. Fresh lettuce tossed with toasted pita, sumac, extra virgin olive oil and fresh squeezed lemon.",
+      "price_cents": 1895,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Chef's Salad",
+      "description": "Tossed crisp romaine lettuce and spring mix with tomatoes, cucumbers, feta cheese, julienned pickled beets and kalamata olives. Served with garlic vinaigrette on the side. Available vegan.",
+      "price_cents": 1895,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Add Marinated Grilled Chicken or Shrimp",
+      "description": "Add-on to Chef's Salad.",
+      "price_cents": 895,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Mezza Tray",
+      "description": "An assortment of Middle Eastern appetizers: hummus, baba kanouj, labnie, tabouleh, zahrah, tomatoes and cucumbers, garnished with kalamata olives.",
+      "price_cents": 2495,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Zahrah",
+      "description": "Deep-fried cauliflower topped with tahini sauce, garnished with fresh tomato, cucumber and basil.",
+      "price_cents": 1495,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Hummous",
+      "description": "Mashed garbanzo beans with garlic, lemon and tahini.",
+      "price_cents": 1295,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Hummous with Meat",
+      "description": "Mashed garbanzo beans with garlic, lemon and tahini, topped with marinated lamb.",
+      "price_cents": 1595,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Baba Kanouj",
+      "description": "Mashed eggplant with garlic, lemon and tahini sauce.",
+      "price_cents": 1295,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Tabouleh",
+      "description": "Chopped parsley with onions and tomatoes tossed with extra virgin olive oil, lemon juice, bulgur and spices.",
+      "price_cents": 1295,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Lebanese Labnie",
+      "description": "Drained yogurt with olive oil, olives, tomatoes and cucumbers, topped with fresh basil.",
+      "price_cents": 1295,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Falafel",
+      "description": "Ground garbanzo beans mixed with parsley, onions, garlic and spices, deep-fried and served on a bed of lettuce with cucumbers, tomatoes and topped with tahini sauce.",
+      "price_cents": 1395,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Fool Moudamas",
+      "description": "Mashed fava beans, olive oil, lemon juice and diced tomato, garnished with garlic sauce and basil. Served with pita chips.",
+      "price_cents": 1395,
+      "price_note": null,
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Spanakopita",
+      "description": "Spinach pie stuffed with melted feta, served on a bed of labnie, garnished with garlic sauce.",
+      "price_cents": 1495,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Soup of the Day or Side Salad",
+      "description": "Daily soup or side salad.",
+      "price_cents": 950,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Baklava",
+      "description": "Traditional Middle Eastern pastry.",
+      "price_cents": 500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "wine",
+      "name": "Cantina Colli Euganei Pinot Grigio",
+      "style": "White — Pinot Grigio",
+      "glass_cents": 850,
+      "bottle_cents": 3000,
+      "region": "Veneto, Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Cour de Poce Sauvignon Blanc",
+      "style": "White — Sauvignon Blanc",
+      "glass_cents": 900,
+      "bottle_cents": 3200,
+      "region": "Loire Valley, France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Kind Stranger Chardonnay",
+      "style": "White — Chardonnay",
+      "glass_cents": 900,
+      "bottle_cents": 3700,
+      "region": "Columbia Valley, Washington",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Chateau Ksara Sunset Rosé",
+      "style": "Rosé",
+      "glass_cents": 1000,
+      "bottle_cents": 3800,
+      "region": "Lebanon",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Angelini Prosecco Brut",
+      "style": "Sparkling — Prosecco Brut, 200ml",
+      "glass_cents": 900,
+      "bottle_cents": null,
+      "region": "Veneto, Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Uva Non Grata Gamay",
+      "style": "Red — Gamay",
+      "glass_cents": 950,
+      "bottle_cents": 3300,
+      "region": "France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Mas Que Vinos Los Conejos Malditos Carbonico Tempranillo",
+      "style": "Red — Tempranillo, Carbonic",
+      "glass_cents": 1000,
+      "bottle_cents": 3700,
+      "region": "Spain",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Antonio Sanguinetti Chianti",
+      "style": "Red — Chianti",
+      "glass_cents": 1050,
+      "bottle_cents": 4200,
+      "region": "Tuscany, Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Chateau Buisson Redon Bordeaux Rouge",
+      "style": "Red — Bordeaux Blend",
+      "glass_cents": 900,
+      "bottle_cents": 3100,
+      "region": "Fronsac, France",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Sodo Deadbirds Cabernet Sauvignon by Kerloo",
+      "style": "Red — Cabernet Sauvignon",
+      "glass_cents": 1100,
+      "bottle_cents": 4600,
+      "region": "Horse Heaven Hills, Washington",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Chateau Kefraya Les Bretèches",
+      "style": "Red — Blend",
+      "glass_cents": 1000,
+      "bottle_cents": 4200,
+      "region": "Lebanon",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Paulaner Hefeweizen",
+      "style": "Hefeweizen",
+      "glass_cents": 850,
+      "bottle_cents": null,
+      "region": "Germany",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Estrella Galicia Especial Lager",
+      "style": "Lager",
+      "glass_cents": 850,
+      "bottle_cents": null,
+      "region": "Spain",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Almaza Pilsner",
+      "style": "Pilsner",
+      "glass_cents": 850,
+      "bottle_cents": null,
+      "region": "Lebanon",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Peroni Pilsner",
+      "style": "Pilsner",
+      "glass_cents": 850,
+      "bottle_cents": null,
+      "region": "Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Georgetown Bodhizafa IPA",
+      "style": "IPA",
+      "glass_cents": 800,
+      "bottle_cents": null,
+      "region": "Washington, USA",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Coffee",
+      "style": "Hot coffee",
+      "glass_cents": 250,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Mint Tea (Hot)",
+      "style": "Hot herbal tea",
+      "glass_cents": 250,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Orange Spice Tea",
+      "style": "Hot or iced tea",
+      "glass_cents": 250,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Lemonade",
+      "style": "Non-alcoholic",
+      "glass_cents": 350,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Mango Juice",
+      "style": "Non-alcoholic juice",
+      "glass_cents": 400,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Sweet Iced Mint Tea",
+      "style": "Iced tea",
+      "glass_cents": 400,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "San Pellegrino Sparkling Water",
+      "style": "Sparkling mineral water",
+      "glass_cents": 400,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Soda (Coke, Diet Coke, Sprite, Fanta Orange, Ginger Ale)",
+      "style": "Soft drink",
+      "glass_cents": 350,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    }
+  ]
+}

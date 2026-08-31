@@ -1,0 +1,1435 @@
+{
+  "restaurant": "Bombay Bistro",
+  "neighborhood": "Redmond",
+  "cuisine": "Indian",
+  "venue_format": "full-menu",
+  "menu_completeness": "partial",
+  "source_url": "https://bombaybistroredmond.square.site/?location_id=L84FCPS6JP7R9&fulfillment=PICKUP",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "unknown",
+  "extraction_method": "html (rendered)",
+  "notes": "Menu captured from online ordering page; most dishes lack prices (especially Chinese Plates, Bombay Chaats, Vegetarian/Meat Entrees, Breads, Desserts, and Drinks sections). Prices present only for appetizers and a few other items. No beverage alcohol list detected.",
+  "dishes": [
+    {
+      "course_type": "appetizer",
+      "name": "Baby Green Salad",
+      "description": "Crisp baby greens, cucumber, tomato and red onion dressed in fresh lime juice, roasted cumin and chaat masala. Add Chicken +$2, Paneer +$2, Shrimp +$3.",
+      "price_cents": 1299,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Vegetable Pakora",
+      "description": "",
+      "price_cents": 1099,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Rajma Galouti",
+      "description": "",
+      "price_cents": 1499,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Crispy Corn",
+      "description": "",
+      "price_cents": 1699,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Masala Papad",
+      "description": "",
+      "price_cents": 699,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Tandoori Paneer Tikka",
+      "description": "",
+      "price_cents": 1699,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Hara Bhara Kebab",
+      "description": "",
+      "price_cents": 1599,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Veg Platter",
+      "description": "",
+      "price_cents": 3099,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Dahi Kabab",
+      "description": "",
+      "price_cents": 1600,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Afghani Soya Chaap Kebab",
+      "description": "Soya strips marinated in cashew and hung yogurt, cooked to tender perfection.",
+      "price_cents": 2095,
+      "price_note": null,
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "\"BB\" Special Mutton Soup",
+      "description": "A hearty and flavorful broth made with tender mutton pieces, slow-cooked with aromatic spices and herbs.",
+      "price_cents": 1099,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Tandoori Chicken",
+      "description": "Bone-in chicken marinated in spiced yogurt, then flame-roasted in the tandoor; served with chutney and lemon.",
+      "price_cents": 2495,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Murgh Gilafi Seekh",
+      "description": "A flavorful Indian chicken kebab made from spiced minced chicken shaped onto skewers and covered with finely chopped vegetables like bell peppers, onions, and capsicum.",
+      "price_cents": 2395,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Lamb Galouti",
+      "description": "Melt-in-the-mouth minced lamb patties seasoned with exotic spices and lightly charred.",
+      "price_cents": 2395,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Chicken 65",
+      "description": "",
+      "price_cents": 1499,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Fish Amritsari",
+      "description": "A traditional Punjabi fried fish dish from Amritsar, known for its crispy golden exterior and bold, aromatic spice coating.",
+      "price_cents": 1995,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Bazaar Style Fish",
+      "description": "",
+      "price_cents": 1699,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Chicken Lollipop",
+      "description": "",
+      "price_cents": 1899,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Chicken Tikka",
+      "description": "",
+      "price_cents": 2399,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Non-Veg Platter",
+      "description": "A flavorful selection of lamb chops, sunhera chicken, Afghani chicken, and fish tikka, bringing together a delicious mix of meats.",
+      "price_cents": 3599,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Majestic Chicken",
+      "description": "",
+      "price_cents": 1499,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Sunehra Murga",
+      "description": "",
+      "price_cents": 2399,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Malai Chicken",
+      "description": "",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Afghani Chicken",
+      "description": "",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Tandoori Salmon",
+      "description": "Fresh wild-caught salmon marinated in authentic Indian spices and yogurt, then grilled in a traditional clay oven (tandoor) for a smoky, flavorful, and tender dish.",
+      "price_cents": 2599,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Manchow Soup (Vegetarian)",
+      "description": "Hearty, spicy broth infused with garlic, ginger, soy, and crowned with crispy fried noodles.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Manchow Soup (Chicken)",
+      "description": "Hearty, spicy broth infused with garlic, ginger, soy, and crowned with crispy fried noodles, with chicken.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Chilli Chicken",
+      "description": "Succulent chicken pieces tossed in fiery chili-garlic soy glaze.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Chili Paneer",
+      "description": "Cottage cheese cubes sautéed with capsicum, garlic, chilies and tangy sauces.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Chicken Noodles",
+      "description": "Stir-fried Hakka-style noodles tossed with peppers, onions, cabbage and soy chili sauce with tender chicken strips.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Veg Noodles",
+      "description": "Stir-fried Hakka-style noodles tossed with peppers, onions, cabbage and soy-chili sauce.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Fried Rice (Veg / Egg)",
+      "description": "Fiery rice tossed with crispy veggies, soy sauce and scallion.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Fried Rice (Chicken)",
+      "description": "Fiery rice tossed with chicken and crispy veggies, soy sauce and scallion.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Schezwan Fried Rice",
+      "description": "Fiery rice laced with ginger-garlic paste, chilies, and crispy veggies. Wok-tossed jasmine rice with veggies or protein, soy, and scallions.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Dahi Bhalla",
+      "description": "",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Aloo Papdi Chaat",
+      "description": "",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Samosa Chaat",
+      "description": "Per person. Minimum of 25 people.",
+      "price_cents": null,
+      "price_note": "Per person, minimum 25 people; price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Pani Puri",
+      "description": "",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Dahi Puri",
+      "description": "",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Aloo Tikki Chaat",
+      "description": "Crispy spiced potato patties layered with hearty spiced chickpea curry (chole), finished with cool yogurt, tangy tamarind and zesty green chutneys, crisp onions, and crunchy sev.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Bandra Vada Pao",
+      "description": "Deep-fried spiced potato fritter sandwiched in a buttered bun, smeared with fiery garlic chutney.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Bombay Bistro Pav Bhaji",
+      "description": "Slow-simmered mashed vegetables in butter and secret spice blend, served with grilled buns and lemon wedges.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Misal Pao",
+      "description": "A flavorful Maharashtrian specialty featuring a protein-packed sprouts curry simmered in an aromatic gravy, topped with crunchy farsan, fresh onions, cilantro, and served with soft buttery Indian dinner rolls.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "appetizer",
+      "name": "Chole Bhature",
+      "description": "",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Aloo Gobi Mutter",
+      "description": "Potatoes, cauliflower and peas sautéed with turmeric, coriander and cumin.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bhindi Do Peyazae",
+      "description": "A flavorful North Indian dish made with okra and a generous amount of onions, sautéed with aromatic spices. A mildly spiced dry curry known for its unique texture and savory taste.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Saag Paneer",
+      "description": "Fresh spinach slow-cooked with ginger, garlic, and warm spices, folded with golden-fried paneer cubes for a comforting, creamy green curry.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Baigan Bharta",
+      "description": "A smoky-flavored Indian dish made from fire-roasted eggplant mashed and cooked with onions, tomatoes, garlic, and spices.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Paneer Bharta",
+      "description": "Smoky, spiced mashed paneer cooked with onions, tomatoes, and aromatic Indian spices. A rich and flavorful vegetarian delicacy.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Paneer Tikka Masala",
+      "description": "Tandoor-grilled paneer in a spiced onion tomato sauce with yogurt and fenugreek.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Makhmali Kofta",
+      "description": "Vegetable dumplings in a silky nut-cream gravy.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Amritsari Chole",
+      "description": "Chickpeas simmered in onion-tomato gravy with Amritsari chole spices.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Paneer Butter Masala",
+      "description": "",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Veg Diwani Handi",
+      "description": "A rich and creamy mixed vegetable curry cooked in a blend of aromatic spices, herbs, and cream.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Kadhai Paneer",
+      "description": "Paneer sautéed with bell peppers and onions in a bold tomato masala infused with roasted spices.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Dal Makhani",
+      "description": "Black lentils and kidney beans slow-cooked overnight with butter, cream and spices.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Methi Mushroom Mutter",
+      "description": "A rich and aromatic North Indian dish made with mushrooms, green peas, and fresh fenugreek.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Paneer Pasanda",
+      "description": "Paneer pockets stuffed with nuts and raisins, cooked in a saffron-infused creamy sauce.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Jackfruit Kofta",
+      "description": "",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Veg Kolhapuri",
+      "description": "",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Butter Chicken",
+      "description": "Tandoori chicken pieces in a luscious tomato-butter gravy, finished with cream and fenugreek.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Salmon Makhni",
+      "description": "A rich and creamy North Indian-inspired curry featuring salmon cooked in a luscious tomato-based butter sauce infused with aromatic spices.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Goat Ghee Roast Masala",
+      "description": "",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Nilgiri",
+      "description": "Chicken simmered in a green coconut, curry leaf and herb-infused gravy.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Mango Chicken Curry",
+      "description": "Boneless chicken simmered in a sweet-tangy mango and aromatic curried cream sauce.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Kohlapuri",
+      "description": "A fiery and aromatic chicken curry from Kolhapur, Maharashtra, known for its bold, spicy flavors derived from freshly ground Kolhapuri masala made with roasted spices, dry coconut, and red chilies.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Murgh Kadhai",
+      "description": "A vibrant North Indian chicken curry cooked with fresh tomatoes, bell peppers, and a blend of bold spices, simmered in a thick flavorful gravy.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Korma (Chicken / Lamb)",
+      "description": "A rich and creamy North Indian curry with aromatic spices.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Tikka Masala",
+      "description": "",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Vindaloo",
+      "description": "",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lamb Vindaloo",
+      "description": "Fiery Goan-style lamb curry with vinegar, chilies and whole spices.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lamb Chettinadu",
+      "description": "South Indian lamb curry in a coconut, black pepper and chili masala.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Roganjosh (Goat)",
+      "description": "A signature aromatic curry from Kashmir, featuring tender goat meat slow-cooked in a rich deep red sauce infused with fragrant spices and mild heat.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lamb Rara",
+      "description": "A rich and aromatic North Indian dish made by cooking lamb pieces together with minced lamb in a thick flavorful gravy infused with whole and powdered spices.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Coastal Shrimp Curry",
+      "description": "Succulent shrimp simmered in coconut milk, curry leaves, mustard seeds and coastal masala, a rich and aromatic nod to Southern shores.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Bone-In Chicken Curry",
+      "description": "",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Ghee Roast Masala",
+      "description": "",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lamb/Goat Masala",
+      "description": "",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lamb Chop Masala",
+      "description": "",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Saag Chicken",
+      "description": "",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Saag Lamb",
+      "description": "",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Seekh Masala",
+      "description": "Hand rolled chicken seekh kebab simmered in a refined spicy gravy.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Fish Curry",
+      "description": "",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tofu Tikka Masala",
+      "description": "A vegan twist on the classic Indian dish, featuring marinated and grilled tofu cubes simmered in a rich, creamy, and spiced tomato-based sauce.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Peas and Soya Pulao",
+      "description": "A wholesome and fragrant rice dish cooked with green peas and protein-rich soya chunks, flavored with aromatic spices.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Daal Tadka",
+      "description": "Traditional yellow lentils tempered with ghee, cumin seeds and red chilies for an earthy, flavorful finish.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken Dum Biryani",
+      "description": "Marinated chicken layered with rice in a sealed pot, slow-cooked for aroma.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Vegetable Dum Biryani",
+      "description": "Layers of rice and vegetables slow-cooked with saffron and spices.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Chicken 65 Biryani",
+      "description": "Crispy fried chicken tossed in spicy South Indian seasoning and biryani rice.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Paneer 65 Biryani",
+      "description": "Crispy fried cottage cheese tossed in spicy South Indian seasoning with biryani rice.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Goat Dum Biryani",
+      "description": "Fragrant goat and rice biryani infused with whole spices and saffron.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Boneless Chicken Biryani",
+      "description": "",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Jeera Rice",
+      "description": "",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Plain Naan",
+      "description": "Plain soft tandoor flatbread.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Butter Naan",
+      "description": "Soft tandoor flatbread with a buttery glaze.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Garlic Naan",
+      "description": "Tandoor-baked with garlic and butter.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Cheese-Garlic Naan",
+      "description": "Cheesy, garlicky, buttery goodness.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Bullet Naan (Spicy)",
+      "description": "Spicy naan with chili and flair.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Paneer Kulcha",
+      "description": "Paneer stuffed tandoori bread.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Tandoori Roti",
+      "description": "Whole wheat flatbread with a charred finish.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Laccha Paratha",
+      "description": "Crispy layered and flaky paratha.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Aloo Paratha",
+      "description": "Whole wheat potato stuffed paratha.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Onion Kulcha",
+      "description": "Naan stuffed with spiced onions.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Pudina Paratha",
+      "description": "",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Cheese Naan",
+      "description": "Gooey cheese stuffed inside soft naan.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Gajar ka Halwa with Vanilla Ice Cream",
+      "description": "A perfect pairing of warm, spiced carrot pudding and cool vanilla ice cream.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Gulab Jamun with Blueberry Shrikhand",
+      "description": "A delightful fusion dessert featuring soft, syrup-soaked milk dumplings served alongside creamy, tangy blueberry-flavored shrikhand.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Rasmalai",
+      "description": "Soft cheese patties soaked in sweet, cardamom infused milk.",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "na",
+      "name": "Salted Lassi",
+      "style": "Savory yogurt drink",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Butter Milk",
+      "style": "Traditional Indian buttermilk",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Mango Milkshake",
+      "style": "Fruit milkshake",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Vanilla Milkshake",
+      "style": "Milkshake",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Chocolate Milkshake",
+      "style": "Milkshake",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Chikoo Milkshake",
+      "style": "Fruit milkshake",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Apple Juice",
+      "style": "Juice",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Cranberry Juice",
+      "style": "Juice",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Orange Juice",
+      "style": "Juice",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Pineapple Juice",
+      "style": "Juice",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Chai Chandini",
+      "style": "Masala chai",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": "India",
+      "vintage": null,
+      "flavor_tags": []
+    }
+  ]
+}

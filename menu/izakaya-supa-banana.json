@@ -1,0 +1,1130 @@
+{
+  "restaurant": "Izakaya Supa Banana",
+  "neighborhood": "Redmond",
+  "cuisine": "Japanese",
+  "venue_format": "share-plate",
+  "menu_completeness": "partial",
+  "source_url": "https://supabanana.square.site/?location_id=LMC5PG7W7FZ50&fulfillment=PICKUP",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Menu captured from online ordering interface; most sushi, sashimi, donburi, and small plate prices were not displayed (market/omitted), with only a handful of prices shown. Alcoholic beverage prices, sake bottle list, and wine bottle list were not captured. Long bottle list skipped. Some items (Wagyu kimchi sukiyaki, Parfait, Whisky neat) appeared with no description or price.",
+  "dishes": [
+    {
+      "course_type": "plate",
+      "name": "Kaki Furai",
+      "description": "Panko breaded fried oysters, mentaiko seasoning, honeycomb, chili milk",
+      "price_cents": 1800,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Poke Fish and Chips",
+      "description": "",
+      "price_cents": 1950,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Goma Satay Buri Aburi Sushi",
+      "description": "",
+      "price_cents": 1000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Kinpira Harumaki",
+      "description": "",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Awase Miso Soup",
+      "description": "House blend miso, tofu, radish, kelp, mushroom",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Brie Katsu",
+      "description": "Crisp mix breaded sliced brie, coconut curry",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Ginger Balsamic Tomato",
+      "description": "Heritage tomato, mizuna, onion, ginger balsamic vinaigrette, kelp",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Tori Karaage",
+      "description": "Panko crusted fried boneless chicken, choice of sesame nanban or gochujang honey",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Yasai Chips",
+      "description": "Crisp sweet potato, burdock, carrot, lotus root, purple potato, nori, togarashi",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEGAN"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "XO Butter Clams",
+      "description": "Manila clams, XO butter, sake-shellfish broth, braised radish",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Wagyu Gyoza",
+      "description": "Pan seared charred wagyu, cabbage and chive dumplings, capsicum wrap, ponzu, house chili",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Oyster Foie Oden",
+      "description": "Breaded fried oyster, seared foie gras, shiratake, daikon, mizuna, black miso broth",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Miso Tonkatsu",
+      "description": "Breaded heritage pork loin, espresso miso, radish, cabbage, whole grain mustard",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Pomegranate Honey Cod",
+      "description": "Black cod, pomegranate honey miso, kinzanji miso, cucumber",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Ebi Katsu",
+      "description": "Panko breaded prawns, cod and vegetables",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Wagyu Kimchi Sukiyaki",
+      "description": "",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Bintoro Sashimi",
+      "description": "Albacore sashimi 5 pieces",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Bintoro Sushi (2pc)",
+      "description": "Albacore sushi 2 pieces",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Botan Ebi Sashimi",
+      "description": "Spot prawn sashimi 5 pieces",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Botan Ebi Sushi (2pc)",
+      "description": "Spot prawn sushi 2 pieces",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Buri Sashimi",
+      "description": "Young yellowtail sashimi 2 pieces",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Buri Sushi (2pc)",
+      "description": "Young yellowtail sushi 2 pieces",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Ebi Sashimi",
+      "description": "Tiger prawn sashimi 5 pieces",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Ebi Sushi (2pc)",
+      "description": "Tiger prawn sushi 2 pieces",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Hotate Sashimi",
+      "description": "Scallop sashimi 5 pieces",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Hotate Sushi (2pc)",
+      "description": "Scallop sushi 2 pieces",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Ikura Sashimi",
+      "description": "Marinated salmon roe sashimi",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Ikura Sushi (2pc)",
+      "description": "Marinated salmon roe sushi 2 pieces",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Inari Sushi (2pc)",
+      "description": "Marinated tofu skin sushi 2 pieces",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Kampachi Sashimi",
+      "description": "Amberjack sashimi 5 pieces",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Kampachi Sushi (2pc)",
+      "description": "Amberjack sushi 2 pieces",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Kani Sashimi",
+      "description": "Dungeness crab sashimi",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Kani Sushi (2pc)",
+      "description": "Dungeness crab sushi 2 pieces",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Madai Sashimi",
+      "description": "Sea bream sashimi 5 pieces",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Madai Sushi (2pc)",
+      "description": "Sea bream sushi 2 pieces",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Maguro Sashimi",
+      "description": "Bluefin tuna sashimi 5 pieces",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Maguro Sushi (2pc)",
+      "description": "Bluefin tuna sushi 2 pieces",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Otoro Sashimi",
+      "description": "Fatty bluefin tuna sashimi 5 pieces",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Otoro Sushi (2pc)",
+      "description": "Fatty bluefin tuna sushi 2 pieces",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Sake Sashimi",
+      "description": "King salmon sashimi 5 pieces",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Sake Sushi (2pc)",
+      "description": "King salmon sushi 2 pieces",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Tako Sashimi",
+      "description": "Octopus sashimi 5 pieces",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Tako Sushi (2pc)",
+      "description": "Octopus sushi 2 pieces",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Uni Sashimi",
+      "description": "Sea urchin sashimi",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Uni Sushi (2pc)",
+      "description": "Sea urchin sushi 2 pieces",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Katsuo Sashimi",
+      "description": "Skipjack tuna sashimi 5 pieces (listed as tiger prawn in text — likely a menu error)",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Katsuo Sushi (2pc)",
+      "description": "Skipjack tuna sushi 2 pieces (listed as tiger prawn in text — likely a menu error)",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Cereal Mentaiko Salmon Sushi",
+      "description": "King salmon, mentaiko salmon tartare, toasted brie, cereal",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Char Siew Unagi Sushi",
+      "description": "Charred eel, HK style char siew glaze, fried shallot, house chili, whole grain mustard",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Coconut Laksa Crab & Scallop Sushi",
+      "description": "Scallop, dungeness crab, coconut laksa, curry leaf, shallot",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Foie Gras Musubi Sushi",
+      "description": "Seared duck liver, house made 'SPAM,' black garlic teriyaki, chive, kelp",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Garlic Spicy Salmon Aburi Sushi",
+      "description": "Marinated and seared king salmon, garlic tomato salsa, avocado, shallots",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Kani Inari Sushi",
+      "description": "Panko crusted dungeness crab, mixed rice, inari sushi rice, sweet chili",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Otoro Salsa Aburi Sushi",
+      "description": "Marinated and seared fatty tuna, tuna, black garlic-roasted tomato salsa",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Spicy Negitoro Avocado Sushi",
+      "description": "Cubed fatty tuna, smashed avocado, garlic-roasted tomato salsa, spring onions",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Spicy Toro Ceviche Sushi",
+      "description": "Fatty tuna, tuna ceviche, wasabi-chili, shallot, kelp",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Takoyaki Sushi (2pc)",
+      "description": "Grilled octopus, mozzarella, sesame, wasabi, house takoyaki sauce, crispy katsuobushi",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Truffle Kampachi Sushi",
+      "description": "Truffle nikiri, amberjack, whole grain barley miso, cucumber, yuzu pepper",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Kuroge Zabuton & Truffle Gochujang Sushi",
+      "description": "Charred wagyu, truffle gochujang, house whole grain-barley miso",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Yuzu Botan & Uni Sushi",
+      "description": "Sweet spot prawn, uni, sweet corn, prawn roe, wasabi salsa, shiso, kelp",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Kare Doria Unagi Sushi",
+      "description": "Charred mix panko crusted unagi, dried house curry, mozzarella, sesame tare, miso aioli",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Okonomiyaki Sushi",
+      "description": "Tiger prawns, prosciutto, mozzarella, miso-aioli, house okonomiyaki sauce, crispy katsuobushi",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Kuroge Wagyu Pastrami Sushi",
+      "description": "Japanese A5 wagyu pastrami, pink pepper kosho honey, miso",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "The Everything Tuna Sushi",
+      "description": "Sweet spot prawn, uni, sweet corn, prawn roe, wasabi salsa, shiso, kelp",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Nami Sashimi - 10 Piece",
+      "description": "10 piece assortment of otoro, sake, buri, bintoro, katsuo",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Omakase Sashimi - 11 Piece",
+      "description": "11 piece assortment: otoro, akami, sake, buri, katsuo, bintoro, madai, botan ebi, kani, ikura, uni",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Tokujo Sashimi - 15 Piece",
+      "description": "15 piece assortment of otoro, akami, sake, buri, katsuo, bintoro, madai, botan ebi",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Foie Gras-Gyu Donburi",
+      "description": "Pan seared foie gras, charred slow cooked beef, onsen egg, truffle soy & teriyaki, pickles, rice",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Gyu Donburi",
+      "description": "Charred slow cooked beef, onsen egg, pickles, rice",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Hiro Chirashi Donburi",
+      "description": "Otoro, botan ebi, uni, akami, kani, salmon, buri, madai, hotate, bintoro, ikura, spicy tuna, mentaiko salmon, mushroom, pickles, rice",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Kare Gyu Donburi",
+      "description": "Beef slow cooked in house blend curry, mushroom, carrot, house made curry, onsen egg, rice",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Kuroge Wagyu Yakiniku Donburi",
+      "description": "Charred Japanese A5 wagyu ribeye, onsen egg, yuzu kosho, black garlic yakiniku sauce, rice",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Zeitaku Hokkaido Donburi",
+      "description": "Otoro, uni, sake, kani, laksa crab, ikura, spicy negitoro, mentaiko salmon, nori, cucumber, miso, rice",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Yuzu Mazeudon",
+      "description": "Chilled udon, yuzu ponzu, nori",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "side",
+      "name": "Steamed Rice",
+      "description": "",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [
+        "VEGAN",
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Parfait",
+      "description": "",
+      "price_cents": null,
+      "price_note": "Price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": [
+    {
+      "type": "na",
+      "name": "Kagome Juice",
+      "style": "Japanese vegetable/fruit juice",
+      "glass_cents": 400,
+      "bottle_cents": null,
+      "region": "Japan",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Yuzu Oolong Lemonade",
+      "style": "Non-alcoholic lemonade",
+      "glass_cents": 750,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Hojicha",
+      "style": "Roasted Japanese green tea",
+      "glass_cents": 700,
+      "bottle_cents": null,
+      "region": "Japan",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Genmaicha",
+      "style": "Green tea with toasted brown rice",
+      "glass_cents": 600,
+      "bottle_cents": null,
+      "region": "Yakushima, Japan",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Iced Oolong Tea",
+      "style": "Iced oolong tea",
+      "glass_cents": 650,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "San Pellegrino (Small)",
+      "style": "Sparkling mineral water",
+      "glass_cents": 400,
+      "bottle_cents": null,
+      "region": "Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "San Pellegrino (Large)",
+      "style": "Sparkling mineral water",
+      "glass_cents": 700,
+      "bottle_cents": null,
+      "region": "Italy",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Fruit Refresher",
+      "style": "Lightly sparkling whole pressed fruit-nade",
+      "glass_cents": 800,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Japanese Mineral Water",
+      "style": "Natural spring water 500ml",
+      "glass_cents": 900,
+      "bottle_cents": null,
+      "region": "Oku-Aizu, Japan",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Ceremonial Grade Matcha Tea",
+      "style": "Stone-ground uji matcha",
+      "glass_cents": 800,
+      "bottle_cents": null,
+      "region": "Kyoto, Japan",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Soda",
+      "style": "Classic glass bottle Coca-Cola (classic or diet)",
+      "glass_cents": 350,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Kohi Milk - Iced",
+      "style": "Iced charcoal roasted coffee gelee with milk",
+      "glass_cents": 750,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Matcha Kohi Milk - Iced",
+      "style": "Iced uji matcha and charcoal roasted coffee gelee with milk",
+      "glass_cents": 950,
+      "bottle_cents": null,
+      "region": "Kyoto, Japan",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Pour Over Coffee",
+      "style": "Pour over; Tokyo Blend or Ginza Blend",
+      "glass_cents": 750,
+      "bottle_cents": null,
+      "region": "Japan (roasted); Guatemala, Brazil, Colombia origin beans",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "na",
+      "name": "Soft Drinks",
+      "style": "Classic glass bottle Coca-Cola (classic or diet)",
+      "glass_cents": 600,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Highball",
+      "style": "Japanese whiskey or gin with club soda",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": "Japan",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Chu-Hi",
+      "style": "Korean soju, pure fruit and club soda",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": "Korea",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Yo-Chu-Hi",
+      "style": "Korean soju or Japanese shochu, yogurt, pure fruit and club soda",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": "Korea/Japan",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "beer",
+      "name": "Makku Makgeolli",
+      "style": "Korean rice wine — smooth, hazy, lightly sweet, partially tart, lightly sparkling",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": "Korea",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "sake",
+      "name": "Bottle Sake - Small",
+      "style": "Sake, small bottle",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": "Japan",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "sake",
+      "name": "Bottle Sake - Large",
+      "style": "Sake, large bottle",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": "Japan",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Yuzu-Oolong-Hi",
+      "style": "Japanese whiskey or gin with yuzu oolong and club soda",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": "Japan",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Tokyo Mule",
+      "style": "Japanese spirit-based mule cocktail",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": "Japan",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "sake",
+      "name": "Sake Carafe & Wine by Glass",
+      "style": "Sake carafe and wine by the glass — details not specified",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": null,
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "wine",
+      "name": "Japanese Wine by the Bottle",
+      "style": "Japanese wine — bottle list not captured",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": "Japan",
+      "vintage": null,
+      "flavor_tags": []
+    },
+    {
+      "type": "cocktail",
+      "name": "Whisky Neat",
+      "style": "Japanese whisky served neat",
+      "glass_cents": null,
+      "bottle_cents": null,
+      "region": "Japan",
+      "vintage": null,
+      "flavor_tags": []
+    }
+  ]
+}

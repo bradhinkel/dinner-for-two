@@ -1,0 +1,553 @@
+{
+  "restaurant": "Anthony's HomePort Kirkland",
+  "neighborhood": "Kirkland",
+  "cuisine": "Seafood",
+  "venue_format": "full-menu",
+  "menu_completeness": "partial",
+  "source_url": "https://anthonys.com/restaurant/anthonys-homeport-kirkland/",
+  "captured_at": "2026-06-20",
+  "menu_status": "complete",
+  "menu_volatility": "seasonal",
+  "extraction_method": "html (rendered)",
+  "notes": "Dinner menu captured in full including small plates, soups/salads, entrees, chef specials, and the $35 Sunset Dinner 3-course prix fixe. Lunch, Sunday Brunch, Happy Hour, and Kids menus were listed as tabs but their item/price details were not present in the raw text. No beverage list was captured.",
+  "dishes": [
+    {
+      "course_type": "plate",
+      "name": "Crispy Calamari",
+      "description": "Served with lemon garlic aioli.",
+      "price_cents": 2400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Crispy Coconut Prawns",
+      "description": "Served with ginger-plum sauce.",
+      "price_cents": 2200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Dungeness Crab & Shrimp Dip",
+      "description": "Warm mix of Dungeness crab, Oregon Coast bay shrimp, artichoke served with toasted sourdough bread.",
+      "price_cents": 2900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Hawaiian Ahi Nachos",
+      "description": "Served on homemade taro chips with pineapple chutney and wasabi aioli.",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Jumbo Prawn Cocktail",
+      "description": "Cilantro poached jumbo prawns with cocktail sauce.",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Steamed Manila Clams",
+      "description": "Steamed in clam nectar with olive oil, garlic and lemon.",
+      "price_cents": 2700,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Northwest Mussels",
+      "description": "With shallots, herbs and white wine.",
+      "price_cents": 2000,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Tempura Asparagus",
+      "description": "Served with saffron aioli.",
+      "price_cents": 1200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "plate",
+      "name": "Crab Stuffed Mushrooms",
+      "description": "Northwest mushrooms, roasted with crab, shrimp and artichoke hearts.",
+      "price_cents": 1900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Caesar Salad",
+      "description": "Homemade dressing over crisp romaine, croutons and finished with parmesan cheese.",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Anthony's House Salad",
+      "description": "Crisp romaine, Napa cabbage and fennel with Oregon Coast shrimp, tomatoes and homemade blue cheese dressing.",
+      "price_cents": 1300,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Northwest Seasonal Peach Salad",
+      "description": "Field greens and spinach tossed with fresh peach dressing and topped with sugared peach slices, fresh raspberries, crumbled blue cheese and toasted hazelnuts.",
+      "price_cents": 1400,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Seasonal Salmon Salad",
+      "description": "Chargrilled salmon with citrus butter over field greens and spinach tossed with fresh peach dressing and topped with fresh peach slices, raspberries, Cambozola cheese, and toasted almonds.",
+      "price_cents": 3900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Roasted Scampi Prawns",
+      "description": "Roasted with garlic butter and topped with fresh lemon and gremolata. Served with rice and seasonal vegetables.",
+      "price_cents": 3100,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Tempura Prawns",
+      "description": "Dipped in tempura batter. Served with tempura vegetables and ginger slaw.",
+      "price_cents": 2900,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Pan Fried Oysters",
+      "description": "Fresh yearling oysters from Willapa Bay fried until golden brown. Served with rice and seasonal vegetables.",
+      "price_cents": 3600,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Portobello Mushroom",
+      "description": "Chargrilled portobello mushroom, zucchini, blistered tomato, roasted corn with rosemary olive oil, tamari glazed and served with champ potatoes and seasonal vegetables.",
+      "price_cents": 2800,
+      "price_note": null,
+      "dietary_tags": [
+        "GF",
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Fish & Chips",
+      "description": "Three pieces of wild Alaska true cod lightly panko crusted. Served with slaw and French fries.",
+      "price_cents": 3200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Seafood Fettuccine",
+      "description": "Ocean prawns, Oregon bay shrimp, Manila clams, mussels, Alaska Weathervane scallops and vegetables tossed with a garlic cream sauce.",
+      "price_cents": 4300,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Alaska Weathervane Scallops",
+      "description": "Alaska Weathervane scallops pan seared and sprinkled with gremolata.",
+      "price_cents": 4900,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Wild Alaska Black Cod",
+      "description": "Ginger-miso glazed, cashew crusted over crispy slaw & rice pilaf.",
+      "price_cents": 3500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Dungeness Crab Dinner",
+      "description": "Steamed or chilled, served with homemade Louie dressing and dipping butter.",
+      "price_cents": 6500,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Lobster Dinner",
+      "description": "Large North Atlantic Lobster Tail roasted with butter and served with rice and seasonal vegetables.",
+      "price_cents": 8500,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Double R Ranch Top Sirloin",
+      "description": "Top sirloin grilled to your liking with Anthony's special seasoning and butter blend, frizzled onions, potatoes and seasonal vegetables.",
+      "price_cents": 3900,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Filet Mignon",
+      "description": "A 7 oz. hand-cut tenderloin filet with Gorgonzola truffle butter, port demi sauce over roasted potatoes with blistered cherry tomatoes and seasonal vegetables.",
+      "price_cents": 7500,
+      "price_note": null,
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Royal Ranch Ribeye",
+      "description": "14 ounces and grilled to your liking. Served with roasted yellow potatoes and seasonal vegetables.",
+      "price_cents": 8200,
+      "price_note": null,
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Fresh Wild Alaska Halibut",
+      "description": "Chargrilled and topped with fresh chive oil and beurre blanc.",
+      "price_cents": 5200,
+      "price_note": "Chef Special — availability may vary",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Wild Alaska King Salmon with Sun-dried Tomato Basil Butter",
+      "description": "Chargrilled and finished with sun-dried tomato basil butter. Served with champ potatoes and seasonal vegetables.",
+      "price_cents": 5500,
+      "price_note": "Chef Special — availability may vary",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Wild Alaska Halibut 'n Chips",
+      "description": "Two pieces dipped in tempura batter and served with ginger slaw.",
+      "price_cents": 4200,
+      "price_note": "Chef Special — availability may vary",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Dungeness Crab & Shrimp Fettuccine",
+      "description": "Dungeness crab, Oregon shrimp, mushrooms, zucchini and tossed in garlic herb cream sauce.",
+      "price_cents": 3900,
+      "price_note": "Chef Special — availability may vary",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Fresh Ahi Tempura",
+      "description": "Dipped in tempura batter. Served with ginger slaw.",
+      "price_cents": 4400,
+      "price_note": "Chef Special — availability may vary",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Blackened Oregon Rockfish",
+      "description": "Rubbed with Cajun spices, blackened and topped with pineapple-mango salsa.",
+      "price_cents": 2900,
+      "price_note": "Chef Special — availability may vary",
+      "dietary_tags": [
+        "GF"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Wild Alaska Lingcod",
+      "description": "Oven roasted with fresh peaches and finished with peach-nectarine salsa, peach ginger coulis and toasted almonds.",
+      "price_cents": 3600,
+      "price_note": "Chef Special — availability may vary",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Fresh Pacific Swordfish",
+      "description": "Chargrilled with Cajun spices, finished with tequila-orange glaze and roasted corn salsa.",
+      "price_cents": 4600,
+      "price_note": "Chef Special — availability may vary",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Wild Alaska Silver Salmon with Red Pepper Beurre Blanc",
+      "description": "Roasted on an alder plank and finished with smoked sweet red pepper beurre blanc.",
+      "price_cents": 3900,
+      "price_note": "Chef Special — availability may vary",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Wild Alaska Silver Salmon Chargrilled",
+      "description": "Chargrilled and topped with sundried tomato-basil butter.",
+      "price_cents": 3900,
+      "price_note": "Chef Special — availability may vary",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Petrale Sole Almondine",
+      "description": "Oregon Coast petrale sole, sourdough crusted and pan fried with amaretto almond butter. Served with almond basmati rice pilaf and seasonal vegetables.",
+      "price_cents": 2900,
+      "price_note": "Chef Special — availability may vary",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Sunset Dinner — Northwest Salmon Duet",
+      "description": "3-course prix fixe (Mon–Fri until 5:30 PM). Alder planked Northwest salmon and shrimp with citrus butter. Served with almond basmati rice pilaf and seasonal vegetables. Includes choice of appetizer (Jumbo Cocktail Shrimp, Clam Chowder, or Caesar Salad) and choice of dessert (Burnt Cream, Bailey's Irish Cream Chocolate Mousse, or Peach French Cake).",
+      "price_cents": 3500,
+      "price_note": "3-course prix fixe price",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Sunset Dinner — Roasted Garlic Prawns",
+      "description": "3-course prix fixe (Mon–Fri until 5:30 PM). Butterflied prawns roasted with garlic butter and topped with fresh lemon and gremolata. Includes choice of appetizer and dessert.",
+      "price_cents": 3500,
+      "price_note": "3-course prix fixe price",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Sunset Dinner — Top Sirloin",
+      "description": "3-course prix fixe (Mon–Fri until 5:30 PM). Petite top sirloin grilled to your liking, served with roasted yellow potatoes and seasonal vegetables. Includes choice of appetizer and dessert.",
+      "price_cents": 3500,
+      "price_note": "3-course prix fixe price",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Sunset Dinner — Portabello Mushroom",
+      "description": "3-course prix fixe (Mon–Fri until 5:30 PM). Rosemary olive oil and tamari glazed with zucchini, blistered tomato and roasted corn. Served with champ potatoes and seasonal vegetables. Includes choice of appetizer and dessert.",
+      "price_cents": 3500,
+      "price_note": "3-course prix fixe price",
+      "dietary_tags": [
+        "VEG"
+      ],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "entree",
+      "name": "Sunset Dinner — Petrale Sole Almondine",
+      "description": "3-course prix fixe (Mon–Fri until 5:30 PM). Oregon Coast petrale sole, sourdough crusted and pan fried with amaretto almond butter. Served with rice and seasonal vegetables. Includes choice of appetizer and dessert.",
+      "price_cents": 3500,
+      "price_note": "3-course prix fixe price",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "salad",
+      "name": "Sunset Dinner — Crispy Calamari Salad",
+      "description": "3-course prix fixe (Mon–Fri until 5:30 PM). Crispy calamari, mixed greens, cucumber, garbanzo beans and salami tossed with creamy roasted garlic dressing. Includes choice of appetizer and dessert.",
+      "price_cents": 3500,
+      "price_note": "3-course prix fixe price",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Burnt Cream",
+      "description": "Creamy, rich custard dessert with a perfectly caramelized sugar crust.",
+      "price_cents": null,
+      "price_note": "Included in Sunset Dinner 3-course prix fixe; à la carte price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Bailey's Irish Cream Chocolate Mousse",
+      "description": "Smooth, velvety chocolate mousse combined with creamy Bailey's Irish Cream. Topped with homemade whipped cream and chocolate shavings.",
+      "price_cents": null,
+      "price_note": "Included in Sunset Dinner 3-course prix fixe; à la carte price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    },
+    {
+      "course_type": "dessert",
+      "name": "Peach French Cake",
+      "description": "Served with vanilla ice cream.",
+      "price_cents": null,
+      "price_note": "Included in Sunset Dinner 3-course prix fixe; à la carte price not listed",
+      "dietary_tags": [],
+      "key_ingredients": [],
+      "weight_score": null,
+      "richness_score": null
+    }
+  ],
+  "beverages": []
+}
