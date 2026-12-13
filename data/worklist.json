@@ -70,20 +70,6 @@
     "signal": "ok"
   },
   {
-    "name": "Spinasse",
-    "url": "https://spinasse.com",
-    "cuisine": "Italian",
-    "neighborhood": "Capitol Hill",
-    "city": "Seattle",
-    "tags": "romantic;cozy;chef-driven",
-    "vibe_notes": "Handmade pasta in a warm, intimate dining room",
-    "already_in_catalog": true,
-    "http_status": 200,
-    "final_url": "https://spinasse.com/",
-    "state": "live",
-    "signal": "ok"
-  },
-  {
     "name": "Artusi",
     "url": "https://artusibar.com",
     "cuisine": "Italian / Cocktail Bar",
